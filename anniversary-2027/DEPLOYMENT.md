@@ -4,7 +4,7 @@
 
 | Where | What | Status |
 | --- | --- | --- |
-| **https://anniversary.ll.land/** | **The site's home.** Served from the mirror repository `michalptacnik/anniversary` on GitHub Pages, exactly like christmas.ll.land and fasto.ll.land | **Pending three manual steps (below).** Until they are done, the domain still shows the 2026 site on SiteGround |
+| **https://anniversary.ll.land/** | **The site's home.** Served from the mirror repository `liberland/anniversary` on GitHub Pages, exactly like christmas.ll.land and fasto.ll.land | **Pending three manual steps (below).** Until they are done, the domain still shows the 2026 site on SiteGround |
 | **https://liberlandlimited.com/anniversary/** | `.github/workflows/deploy-pages.yml` serves the full site here until anniversary.ll.land answers `/version.txt` with a commit hash. After that, this path becomes a redirect to anniversary.ll.land automatically | Live (preview, `noindex`) |
 
 ## Moving anniversary.ll.land to the new site
@@ -15,7 +15,7 @@ The repository side is ready. These three steps need GitHub and DNS access:
    take a full backup there (Site Tools → Backups, or files + database export). Also make a static copy, e.g.
    `wget --mirror --page-requisites --convert-links https://anniversary.ll.land/`. Decide whether it stays reachable,
    for example at `2026.anniversary.ll.land`.
-2. **Create the mirror repository** `michalptacnik/anniversary` (public, like `michalptacnik/christmas`):
+2. **Create the mirror repository** `liberland/anniversary` (public, like `liberland/christmas`):
    - Add [`deploy/mirror-deploy.yml`](deploy/mirror-deploy.yml) as `.github/workflows/deploy.yml`, and a `CNAME`
      file containing `anniversary.ll.land`.
    - Settings → Pages → Source: **GitHub Actions**. Custom domain: `anniversary.ll.land`.
@@ -24,7 +24,7 @@ The repository side is ready. These three steps need GitHub and DNS access:
    From then on it checks `anniversary-2027/` on `master` every 5 minutes and redeploys on change. The deployed
    commit is in `/version.txt`.
 3. **DNS:** at the ll.land DNS provider, replace the `anniversary` A record (35.214.195.209) with a
-   **CNAME `anniversary` → `michalptacnik.github.io`**, the same as `christmas` and `fasto`. Then, in
+   **CNAME `anniversary` → `liberland.github.io`**, the same as `christmas` and `fasto`. Then, in
    Settings → Pages, tick **Enforce HTTPS** once the certificate has been issued (minutes to an hour).
 
 Within about 5 minutes of the next push to `master` (or a manual run of *Deploy to GitHub Pages*),
