@@ -28,7 +28,19 @@ jobs:
           mkdir -p _site
           cp -r liberland-limited/. _site/
           cp -r new-site _site/candidate
-          cp -r votula _site/votula
+          # Votula lives at https://votula.ll.land (liberland/votula); /votula only redirects there, page by page.
+          mkdir -p _site/votula
+          for p in index brand builders company docs llm property protocol; do
+            if [ "$p" = index ]; then t=""; else t="$p.html"; fi
+            url="https://votula.ll.land/$t"
+            cat > "_site/votula/$p.html" <<EOF
+          <!doctype html><html lang="en"><head><meta charset="utf-8"><title>Votula</title>
+          <meta name="robots" content="noindex"><link rel="canonical" href="$url">
+          <script>location.replace("$url"+location.search+location.hash)</script>
+          <meta http-equiv="refresh" content="0; url=$url"></head>
+          <body><a href="$url">votula.ll.land</a></body></html>
+          EOF
+          done
           cp -r build-what-was-removed _site/fund
           # LiberCom (Liberland × Atli eSIM). Static, no build step; preview at /mobile until libercom.ll.land.
           cp -r libercom _site/mobile
