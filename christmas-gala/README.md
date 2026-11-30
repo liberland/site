@@ -155,7 +155,7 @@ node scripts/og-image.mjs   # regenerate the 1200×630 social image (after a pro
 
 ## Deployment
 
-- **Home: https://christmas.ll.land/** — `michalptacnik/christmas` mirrors this folder there (like
+- **Home: https://christmas.ll.land/** — `liberland/christmas` mirrors this folder there (like
   Fasto): every 5 minutes it checks whether `christmas-gala/` changed on `master`, builds it with
   `SITE_URL=https://christmas.ll.land/ BASE_PATH=/` and publishes it on GitHub Pages; the deployed commit
   is in `/version.txt`.
