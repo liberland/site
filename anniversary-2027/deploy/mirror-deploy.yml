@@ -1,5 +1,5 @@
 # COPY OF THE MIRROR WORKFLOW — this file is not run here. Put it in the mirror repository
-# (michalptacnik/anniversary) as .github/workflows/deploy.yml. See anniversary-2027/DEPLOYMENT.md.
+# (liberland/anniversary) as .github/workflows/deploy.yml. See anniversary-2027/DEPLOYMENT.md.
 
 name: Deploy anniversary.ll.land
 
