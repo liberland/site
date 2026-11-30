@@ -51,7 +51,7 @@ jobs:
           cp -r liberland-sign _site/form
           rm -rf _site/form/tests _site/form/tools _site/form/lib _site/form/package.json _site/form/playwright.config.js
           # Liberland Grand Christmas Gala 2026. Its home is https://christmas.ll.land (mirrored from
-          # christmas-gala/ by michalptacnik/christmas). Until that domain answers, keep serving the full
+          # christmas-gala/ by liberland/christmas). Until that domain answers, keep serving the full
           # page here; once it does, /christmas becomes a redirect to it (same pattern as Fasto).
           if curl -fsS --max-time 20 https://christmas.ll.land/version.txt >/dev/null 2>&1; then
             # English at /christmas/, Simplified Chinese at /christmas/zh/ -> the same pages there.
@@ -70,7 +70,7 @@ jobs:
             cp -r christmas-gala/dist _site/christmas
           fi
           # Liberland 12th Anniversary 2027. Its home is https://anniversary.ll.land (mirrored from anniversary-2027/
-          # by michalptacnik/anniversary). Until that domain serves the new site — its /version.txt holds a commit
+          # by liberland/anniversary). Until that domain serves the new site — its /version.txt holds a commit
           # hash, which the 2026 site there never does — keep serving the full page here; then /anniversary
           # becomes a redirect to it (same pattern as Christmas and Fasto).
           if curl -fsS --max-time 20 https://anniversary.ll.land/version.txt 2>/dev/null | grep -qE '^[0-9a-f]{40}$'; then
@@ -87,7 +87,7 @@ jobs:
           fi
           # Test preview of the reformy.cz /o-spolku/ page (noindex; production is reformy.cz).
           python3 reformy-cz/build_test_page.py _site/reformy
-          # Fasto lives at https://fasto.ll.land (mirrored from fasto/ by michalptacnik/fasto).
+          # Fasto lives at https://fasto.ll.land (mirrored from fasto/ by liberland/fasto).
           # Keep the files here, but turn the pages into redirects to the same path there.
           for p in "" en/ hr/ admin/; do
             url="https://fasto.ll.land/$p"
