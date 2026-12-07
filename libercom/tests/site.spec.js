@@ -1,5 +1,4 @@
 // LiberCom landing page. Run: npm install && npm test
-// Set OFFLINE=1 to skip the one test that loads Atli's real widget over the network.
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -8,275 +7,158 @@ const AxeBuilder = require('@axe-core/playwright').default;
 
 const ROOT = path.resolve(__dirname, '..');
 const CONFIG_SRC = fs.readFileSync(path.join(ROOT, 'config.js'), 'utf8');
+const sandbox = { window: {} };
+vm.runInNewContext(CONFIG_SRC, sandbox);
+const CONFIG = sandbox.window.LIBERCOM_CONFIG;
+const G = CONFIG.globalPlan;
+const planUrl = plan => `${G.purchaseUrl}?destination=${plan.destination}&referral=${G.code}`;
+const FREE_URL = `${CONFIG.freeData.url}?referral=${CONFIG.freeData.referral}`;
 
-function loadConfig(src = CONFIG_SRC) {
-  const sandbox = { window: {} };
-  vm.runInNewContext(src, sandbox);
-  return sandbox.window.LIBERCOM_CONFIG;
-}
-const CONFIG = loadConfig();
-const GP_URL = `${CONFIG.globalPlus.productUrl}?${CONFIG.globalPlus.referralParam}=${CONFIG.globalPlus.code}`;
-
-/** Serve config.js with some fields changed, to test other launch states. */
+/** Serve config.js with some fields changed, to test other states. */
 async function withConfig(page, patch) {
   const src = `${CONFIG_SRC}\n;(${patch.toString()})(window.LIBERCOM_CONFIG);`;
   await page.route('**/config.js', route => route.fulfill({ contentType: 'text/javascript', body: src }));
 }
 
-/** Keep Atli's real widget out of tests that are not about it. */
-async function stubWidget(page, body = '') {
-  await page.route(CONFIG.widget.scriptUrl, route => route.fulfill({ contentType: 'text/javascript', body }));
-}
-
-/** Errors from this page only: the widget iframe carries Atli's own trackers. */
 function watchErrors(page) {
   const errors = [];
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
-  page.on('console', m => {
-    if (m.type() !== 'error') return;
-    const where = (m.location() && m.location().url) || '';
-    if (where && !where.startsWith('http://localhost')) return;
-    errors.push(`console: ${m.text()}`);
-  });
-  page.on('response', r => {
-    if (r.url().startsWith('http://localhost') && r.status() >= 400) errors.push(`${r.status()} ${r.url()}`);
-  });
+  page.on('console', m => { if (m.type() === 'error') errors.push(`console: ${m.text()}`); });
+  page.on('response', r => { if (r.status() >= 400) errors.push(`${r.status()} ${r.url()}`); });
   return errors;
 }
 
 test.describe('configuration', () => {
-  test('codes and the Global Plus product URL live only in config.js', () => {
+  test('codes, plan ids and Atli URLs live only in config.js', () => {
     for (const file of ['index.html', 'app.js', 'styles.css']) {
       const src = fs.readFileSync(path.join(ROOT, file), 'utf8');
-      expect(src, file).not.toContain(CONFIG.globalPlus.code);
       expect(src, file).not.toMatch(/\bLIBERLAND(GLOBAL)?\b/);
-      expect(src, file).not.toContain('esim-global-plus');
-      expect(src, file).not.toContain('/embed.js');
+      expect(src, file).not.toContain('/my/');
+      for (const plan of G.plans) expect(src, file).not.toContain(plan.destination);
     }
   });
 
-  test('the citizen link stays off until Atli supplies one, and the two codes stay separate', () => {
-    expect(CONFIG.citizenData.status).toBe('coming-soon');
-    expect(CONFIG.citizenData.redemptionUrl).toBe('');
-    expect(CONFIG.widget.referral).toBe('LIBERLAND');
-    expect(CONFIG.globalPlus.code).toBe('LIBERLANDGLOBAL');
+  test('the page offers 30 GB and 50 GB global plans and the free 1 GB', () => {
+    expect(G.plans.map(p => `${p.dataGb}/${p.days}`)).toEqual(['30/365', '50/365']);
+    expect(CONFIG.freeData).toMatchObject({ enabled: true, dataGb: 1 });
     expect(CONFIG.site.canonicalUrl).toBeNull();
   });
 });
 
-test.describe('page at /mobile/', () => {
-  test.beforeEach(async ({ page }) => { await stubWidget(page); });
-
-  test('loads with every asset under the base path and no errors', async ({ page }) => {
+test.describe('page', () => {
+  test('loads at /mobile/ with every asset and no errors', async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto('./');
     await expect(page).toHaveURL(/\/mobile\/$/);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Stay connected\.\s*Wherever freedom takes\syou\./);
     await page.evaluate(() => document.fonts.ready);
-    const assets = await page.evaluate(() => ({
-      images: [...document.images].map(i => ({ src: i.currentSrc, ok: i.complete && i.naturalWidth > 0 })),
-      fonts: [...document.fonts].filter(f => f.status === 'loaded').map(f => `${f.family} ${f.weight} ${f.style}`),
-      css: [...document.styleSheets].map(s => s.href),
-    }));
-    for (const img of assets.images) {
+    const images = await page.evaluate(() => [...document.images].map(i => ({ src: i.currentSrc, ok: i.complete && i.naturalWidth > 0 })));
+    for (const img of images) {
       expect(img.ok, img.src).toBe(true);
       expect(img.src).toContain('/mobile/assets/');
     }
-    expect(assets.fonts.length).toBeGreaterThanOrEqual(3);
-    expect(assets.css).toContain('http://localhost:3747/mobile/styles.css');
     expect(errors).toEqual([]);
   });
 
-  test('/mobile without a slash redirects and still works', async ({ page }) => {
+  test('/mobile without a slash redirects, and the files also work at a domain root', async ({ page }) => {
     const res = await page.goto('http://localhost:3747/mobile');
     expect(res.status()).toBe(200);
     await expect(page).toHaveURL('http://localhost:3747/mobile/');
-    await expect(page.locator('#global-plus .code-value')).toHaveText(CONFIG.globalPlus.code);
-  });
-
-  test('the same files work at a domain root (libercom.ll.land)', async ({ page }) => {
-    const errors = watchErrors(page);
     await page.goto('http://localhost:3747/');
-    await expect(page.locator('#global-plus .code-value')).toHaveText(CONFIG.globalPlus.code);
-    expect(await page.locator('img.brand-shield').first().evaluate(i => i.naturalWidth)).toBeGreaterThan(0);
-    expect(errors).toEqual([]);
+    await expect(page.locator('[data-plan]')).toHaveCount(2);
+    expect(await page.locator('img.brand-shield').evaluate(i => i.naturalWidth)).toBeGreaterThan(0);
   });
 
-  test('Global Plus card: facts, code and the referral link from config', async ({ page }) => {
+  test('exactly two options, each with big buttons', async ({ page }) => {
     await page.goto('./');
-    const card = page.locator('#global-plus');
-    await expect(card.locator('.offer-label')).toHaveText(/global connectivity/i);
-    await expect(card.locator('.offer-highlight')).toHaveText(/20%\s*off/i);
-    await expect(card.getByRole('heading', { level: 3 })).toHaveText('One eSIM. A world of possibilities.');
-    for (const fact of ['30 GB mobile data', 'Valid for 365 days from purchase', 'Coverage across 113 countries and territories',
-      'Single reusable eSIM', '20% discount with the Liberland referral offer']) {
-      await expect(card.locator('.feature-list')).toContainText(fact);
+    await expect(page.locator('.option')).toHaveCount(2);
+    await expect(page.locator('main a.btn')).toHaveCount(3);
+    for (const box of await page.locator('main a.btn').evaluateAll(as => as.map(a => a.getBoundingClientRect().height))) {
+      expect(box).toBeGreaterThanOrEqual(64);
     }
-    const cta = card.getByRole('link', { name: 'Get Global Plus — 20% Off' });
-    await expect(cta).toHaveAttribute('href', GP_URL);
-    expect(GP_URL).toBe('https://heyatli.com/esim-global-plus?referral=LIBERLANDGLOBAL');
+  });
+
+  test('option 1: free 1 GB for citizens and e-residents, same email as liberland.org', async ({ page }) => {
+    await page.goto('./');
+    const card = page.locator('#free');
+    await expect(card).toContainText('For Liberland citizens and e‑residents');
+    await expect(card.getByRole('heading', { level: 2 })).toHaveText(/1\sGB\s*free, worldwide/);
+    await expect(card).toContainText('the same email address you use on liberland.org');
+    const cta = card.getByRole('link', { name: 'Claim 1 GB free' });
+    await expect(cta).toHaveAttribute('href', FREE_URL);
+    expect(FREE_URL).toBe('https://heyatli.com/my/esims?referral=LIBERLAND');
     await expect(cta).toHaveAttribute('target', '_blank');
-    await expect(cta).toHaveAttribute('rel', 'sponsored noopener');
-    // No price is stated anywhere on the page.
-    expect(await page.locator('main').innerText()).not.toMatch(/[$€£]\s?\d/);
-  });
-
-  test('a changed code flows to the link, the card and the button text', async ({ page }) => {
-    await withConfig(page, c => { c.globalPlus.code = 'LIBERLAND'; c.globalPlus.discountPercent = 15; });
-    await page.goto('./');
-    await expect(page.locator('#global-plus .code-value')).toHaveText('LIBERLAND');
-    await expect(page.getByRole('link', { name: 'Get Global Plus — 15% Off' }))
-      .toHaveAttribute('href', 'https://heyatli.com/esim-global-plus?referral=LIBERLAND');
-  });
-
-  test('copy button copies the code', async ({ page, context, browserName }) => {
-    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
-    await page.goto('./');
-    await page.getByRole('button', { name: 'Copy code' }).click();
-    await expect(page.locator('[data-copy-label]')).toHaveText('Copied');
-    await expect(page.locator('[data-copy-status]')).toHaveText(`Code ${CONFIG.globalPlus.code} copied to the clipboard.`);
-    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(CONFIG.globalPlus.code);
-  });
-
-  test('citizen 1 GB: coming soon by default, no redemption link anywhere', async ({ page }) => {
-    await page.goto('./');
-    const card = page.locator('#citizen-benefit');
-    await expect(card).toHaveAttribute('data-state', 'coming-soon');
-    await expect(card.getByRole('heading', { level: 3 })).toHaveText('Your first 1 GB. On us.');
-    await expect(card).toContainText('Liberland citizens are eligible to claim 1 GB of complimentary travel data through our partnership with Atli.');
-    await expect(card).toContainText('Activation details will follow');
-    await expect(card.getByRole('link', { name: 'Claim Your Free Data' })).toHaveCount(0);
-    // No form, no inputs: nothing personal is collected.
+    await expect(cta).toHaveAttribute('rel', 'noopener');
+    // Nothing personal is collected on this page.
     await expect(page.locator('form, input, textarea, select')).toHaveCount(0);
-    const hero = page.locator('.hero [data-citizen-cta]');
-    await expect(hero).toHaveText(/Claim Your Free 1\sGB\s*Coming soon/);
-    await expect(hero).toHaveAttribute('href', '#citizen-benefit');
-    await expect(hero).not.toHaveAttribute('target', /.*/);
+  });
+
+  test('option 2: 30 GB and 50 GB buttons open Atli checkout with the plan and code', async ({ page }) => {
+    await page.goto('./');
+    const card = page.locator('#global');
+    await expect(card).toContainText('One eSIM for 113 countries and territories.');
+    for (const plan of G.plans) {
+      const btn = card.getByRole('link', { name: `Global plan: ${plan.dataGb} GB ${plan.days} days` });
+      await expect(btn).toHaveAttribute('href', planUrl(plan));
+      await expect(btn).toHaveAttribute('target', '_blank');
+      await expect(btn).toHaveAttribute('rel', 'sponsored noopener');
+    }
+    expect(planUrl(G.plans[0])).toBe('https://heyatli.com/my/purchase?destination=431da2e0-d5ee-4b51-bd43-cd2db5ae44c1&referral=LIBERLANDGLOBAL');
+    // No price and no discount promise on the page.
+    expect(await page.locator('main').innerText()).not.toMatch(/[$€£]\s?\d|% off/i);
+  });
+
+  test('plans and codes come from config', async ({ page }) => {
+    await withConfig(page, c => {
+      c.globalPlan.code = 'LIBERLAND';
+      c.globalPlan.plans = [{ dataGb: 15, days: 365, destination: 'abc' }];
+      c.freeData.dataGb = 2;
+    });
+    await page.goto('./');
+    await expect(page.locator('[data-plan]')).toHaveCount(1);
+    await expect(page.locator('[data-plan="15"]')).toHaveAttribute('href', 'https://heyatli.com/my/purchase?destination=abc&referral=LIBERLAND');
+    await expect(page.getByRole('link', { name: 'Claim 2 GB free' })).toBeVisible();
   });
 
   for (const [label, patch] of [
-    ['an empty URL', c => { c.citizenData.status = 'available'; c.citizenData.redemptionUrl = ''; }],
-    ['a plain-http URL', c => { c.citizenData.status = 'available'; c.citizenData.redemptionUrl = 'http://example.com/claim'; }],
-    ['a URL but status still coming-soon', c => { c.citizenData.redemptionUrl = 'https://example.com/claim'; }],
+    ['switched off', c => { c.freeData.enabled = false; }],
+    ['given a plain-http URL', c => { c.freeData.url = 'http://example.com/claim'; }],
+    ['given no URL', c => { c.freeData.url = ''; }],
   ]) {
-    test(`citizen 1 GB stays coming soon with ${label}`, async ({ page }) => {
+    test(`free 1 GB shows "Coming soon" when ${label}`, async ({ page }) => {
       await withConfig(page, patch);
       await page.goto('./');
-      await expect(page.locator('#citizen-benefit')).toHaveAttribute('data-state', 'coming-soon');
-      await expect(page.locator('a[href*="example.com"]')).toHaveCount(0);
+      await expect(page.locator('#free')).toHaveAttribute('data-state', 'coming-soon');
+      await expect(page.locator('[data-free-cta]')).toHaveCount(0);
+      await expect(page.locator('#free').getByText('Coming soon')).toBeVisible();
     });
   }
 
-  test('citizen 1 GB goes live once a verified https URL is configured', async ({ page }) => {
-    await withConfig(page, c => { c.citizenData.status = 'available'; c.citizenData.redemptionUrl = 'https://example.com/claim?c=1'; });
+  test('footer links and provider notice', async ({ page }) => {
     await page.goto('./');
-    await expect(page.locator('#citizen-benefit')).toHaveAttribute('data-state', 'available');
-    const claim = page.getByRole('link', { name: 'Claim Your Free Data' });
-    await expect(claim).toBeVisible();
-    await expect(claim).toHaveAttribute('href', 'https://example.com/claim?c=1');
-    const hero = page.locator('.hero [data-citizen-cta]');
-    await expect(hero).toHaveText('Claim Your Free 1 GB');
-    await expect(hero).toHaveAttribute('href', 'https://example.com/claim?c=1');
-    await expect(page.getByText('Coming soon').filter({ visible: true })).toHaveCount(0);
-  });
-
-  test('outbound links open safely', async ({ page }) => {
-    await page.goto('./');
-    const links = await page.locator('a[target="_blank"]').evaluateAll(as => as.map(a => ({ href: a.href, rel: a.rel })));
-    expect(links.length).toBeGreaterThan(5);
-    for (const l of links) {
-      expect(l.rel, l.href).toContain('noopener');
-      expect(l.href, l.href).toMatch(/^https:\/\//);
-    }
     for (const href of ['https://liberland.org/', 'https://heyatli.com/', 'https://heyatli.com/terms', 'https://heyatli.com/privacy']) {
-      await expect(page.locator(`footer a[href="${href}"]`).first()).toBeVisible();
+      await expect(page.locator(`footer a[href="${href}"]`)).toHaveAttribute('rel', 'noopener noreferrer');
     }
     await expect(page.locator('footer')).toContainText('Connectivity services and eSIM plans are provided by Atli and its network partners.');
-    await expect(page.locator('footer')).toContainText('Powered by');
   });
 
-  test('how it works: three steps and the device note', async ({ page }) => {
+  test('no horizontal overflow, keyboard reaches every button', async ({ page }) => {
     await page.goto('./');
-    await expect(page.locator('.step-title')).toHaveText(['Choose your plan', 'Install your eSIM', 'Stay connected']);
-    await expect(page.locator('#how')).toContainText('An eSIM-compatible, carrier-unlocked device is required. Coverage and plan conditions vary.');
-  });
-
-  test('no horizontal overflow and the first tab stop is the skip link', async ({ page }) => {
-    await page.goto('./');
-    const { sw, iw } = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
-    expect(sw).toBeLessThanOrEqual(iw);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.keyboard.press('Tab');
-    await expect(page.locator(':focus')).toHaveText('Skip to content');
-  });
-
-  test('reduced motion stops the animations', async ({ browser }) => {
-    const context = await browser.newContext({ reducedMotion: 'reduce' });
-    const page = await context.newPage();
-    await stubWidget(page);
-    await page.goto('http://localhost:3747/mobile/');
-    expect(await page.locator('.routes-flow path').first().evaluate(el => getComputedStyle(el).animationName)).toBe('none');
-    expect(await page.locator('.hero-title').evaluate(el => getComputedStyle(el.parentElement.firstElementChild).animationName)).toBe('none');
-    await context.close();
+    await expect(page.locator(':focus')).toHaveText('Skip to the options');
+    const reached = [];
+    for (let i = 0; i < 4; i++) {
+      await page.keyboard.press('Tab');
+      reached.push(await page.evaluate(() => document.activeElement.innerText.replace(/\s+/g, ' ').trim()));
+    }
+    expect(reached.slice(0, 3)).toEqual(['Claim 1 GB free', 'Global plan: 30 GB 365 days', 'Global plan: 50 GB 365 days'].map(t => expect.stringContaining(t.replace('Global plan: ', ''))));
   });
 
   test('no automatically detectable accessibility violations', async ({ page }) => {
     await page.goto('./');
     await page.evaluate(() => document.fonts.ready);
-    // The widget lives in Atli's cross-origin iframe; this audits our page.
-    const results = await new AxeBuilder({ page }).exclude('#atli-esim-widget').analyze();
+    const results = await new AxeBuilder({ page }).analyze();
     expect(results.violations.map(v => `${v.id}: ${v.nodes.length} × ${v.help}`)).toEqual([]);
-  });
-});
-
-test.describe('Atli widget', () => {
-  test('falls back to a link when the script cannot load', async ({ page }) => {
-    await page.route(CONFIG.widget.scriptUrl, route => route.abort());
-    await page.goto('./');
-    const fallback = page.locator('[data-widget-fallback]');
-    await expect(fallback).toBeVisible();
-    await expect(fallback.getByRole('link', { name: 'Browse plans on heyatli.com' }))
-      .toHaveAttribute('href', `https://heyatli.com/?referral=${CONFIG.widget.referral}`);
-    await expect(page.locator('[data-widget-frame]')).toHaveAttribute('data-state', 'failed');
-  });
-
-  test('falls back when the script loads but the widget never answers', async ({ page }) => {
-    await withConfig(page, c => { c.widget.fallbackAfterMs = 1500; });
-    await stubWidget(page, '/* loads, mounts nothing */');
-    await page.goto('./');
-    await page.locator('#plans').scrollIntoViewIfNeeded();
-    await expect(page.locator('[data-widget-fallback]')).toBeVisible({ timeout: 8000 });
-  });
-
-  test('loads Atli’s real widget once, with the supplied settings', async ({ page }) => {
-    test.skip(!!process.env.OFFLINE, 'OFFLINE=1');
-    const errors = watchErrors(page);
-    await page.goto('./');
-    await page.locator('#plans').scrollIntoViewIfNeeded();
-    await expect(page.locator('[data-widget-frame]')).toHaveAttribute('data-state', 'ready', { timeout: 30000 });
-    await expect(page.locator(`script[src="${CONFIG.widget.scriptUrl}"]`)).toHaveCount(1);
-    await expect(page.locator('#atli-esim-widget iframe')).toHaveCount(1);
-    expect(await page.evaluate(() => window.HeyAtli.instances.length)).toBe(1);
-    const src = new URL(await page.locator('#atli-esim-widget iframe').getAttribute('src'));
-    expect(src.origin + src.pathname).toBe('https://embed.heyatli.com/embed/');
-    expect(src.searchParams.get('referral')).toBe('LIBERLAND');
-    expect(src.searchParams.get('theme')).toBe('light');
-    expect(src.searchParams.get('theme_priority')).toBe('widget');
-    expect(src.searchParams.get('css')).toBe('https://embed.heyatli.com/themes/liberty.css');
-    await expect(page.locator('[data-widget-fallback]')).toBeHidden();
-    // Fits the screen: the iframe is no wider than its frame, and the page does not scroll sideways.
-    const fit = await page.evaluate(() => {
-      const f = document.querySelector('#atli-esim-widget iframe').getBoundingClientRect();
-      const box = document.querySelector('[data-widget-frame]').getBoundingClientRect();
-      return { inside: f.left >= box.left - 1 && f.right <= box.right + 1, h: f.height, overflow: document.documentElement.scrollWidth > innerWidth };
-    });
-    expect(fit.inside).toBe(true);
-    // The first resize arrives before the plan list has rendered; wait for the full height.
-    await expect.poll(() => page.locator('#atli-esim-widget iframe').evaluate(f => f.getBoundingClientRect().height), { timeout: 20000 })
-      .toBeGreaterThan(400);
-    expect(fit.overflow).toBe(false);
-    // The frame shows Atli's plan list and the widget's referral banner.
-    const widget = page.frameLocator('#atli-esim-widget iframe');
-    await expect(widget.getByText('LIBERLAND', { exact: true }).first()).toBeVisible({ timeout: 20000 });
-    expect(errors).toEqual([]);
   });
 });

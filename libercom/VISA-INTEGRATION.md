@@ -4,7 +4,7 @@
 been changed. Whoever maintains it can add the link below.
 
 **Label:** LiberCom — Global eSIM Connectivity
-**Description:** Enjoy global mobile connectivity and exclusive eSIM benefits for Liberland citizens.
+**Description:** Free 1 GB of global mobile data for Liberland citizens and e-residents, and a global eSIM plan.
 **URL:** `https://liberlandlimited.com/mobile/` during the preview, then `https://libercom.ll.land/`. Once that
 domain is live, `/mobile/` will redirect to it, so the preview URL keeps working.
 
@@ -13,7 +13,7 @@ Minimal HTML, to restyle with the visa site's own classes:
 ```html
 <a href="https://liberlandlimited.com/mobile/" target="_blank" rel="noopener">
   <strong>LiberCom — Global eSIM Connectivity</strong>
-  <span>Enjoy global mobile connectivity and exclusive eSIM benefits for Liberland citizens.</span>
+  <span>Free 1 GB of global mobile data for Liberland citizens and e-residents, and a global eSIM plan.</span>
 </a>
 ```
 
