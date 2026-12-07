@@ -1,0 +1,45 @@
+{
+  "importerVersion": "1.0.0",
+  "importedAt": "2026-12-07",
+  "referencePeriod": "2025 (sloupec „Skutečnost 2025“)",
+  "source": {
+    "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf",
+    "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+    "sha256": "45b3587ab615c22a8928e38c9c195dbe7ec58012d31fbf79d5e733186049cb7f",
+    "bytes": 3236438
+  },
+  "recordCounts": {
+    "chapters": 27,
+    "payroll": 27,
+    "orgUnits": 1,
+    "employees": 27,
+    "programmes": 6,
+    "context": 3
+  },
+  "valueChecksums": {
+    "chaptersTotalKc": 741273370370,
+    "payrollTotalKc": 38347253376,
+    "employeesTotal": 48041,
+    "programmesTotalKc": 1460333000,
+    "stateTotalExpenditureKc": 2371774562840
+  },
+  "outputFiles": [
+    {
+      "file": "data/official/budget-2025.json",
+      "sha256": "a1e55af6ddfa91970fb51c45934981dcada237d912260ca22a8cc060ded76f1c"
+    },
+    {
+      "file": "data/official/payroll-2025.json",
+      "sha256": "d5e83ae0f069b911d8185b3da5badda3ed17085d10705412db52bcc19bc4b156"
+    },
+    {
+      "file": "data/official/programmes-2025.json",
+      "sha256": "aee34c3324f47adac46c2f1f762ebc4d1acd7e6fee5d8a0c178ac127a8ad9941"
+    }
+  ],
+  "knownLimitations": [
+    "Importér zpracovává pouze vybraný vzorek 27 kapitol, 6 programů a 1 organizační složku z PDF státního závěrečného účtu.",
+    "Nejde o import otevřených dat MONITOR; ten je navržen jako další krok (viz README).",
+    "Parsování závisí na rozložení PDF; při změně dokumentu importér selže místo tichého chybného výsledku."
+  ]
+}

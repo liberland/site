@@ -1,0 +1,54 @@
+{
+  "kind": "synthetic",
+  "note": "Výhradně syntetické příklady. Nejde o seznam skutečných prodejných budov. Oficiální přehled dislokace státního majetku: ÚZSVM (https://www.uzsvm.gov.cz/dislokace).",
+  "properties": [
+    {
+      "id": "SYN-BUD-01",
+      "kind": "synthetic",
+      "name": "Administrativní budova A (syntetická), Vzorová 1, Demov",
+      "legalTitle": "Vlastnictví ČR, příslušnost hospodařit: syntetický úřad (předpoklad)",
+      "currentUse": "Kanceláře úřadu, 120 pracovních míst (syntetické)",
+      "surplus": "predpoklad-nepotrebna",
+      "marketValue": 26000000,
+      "saleCosts": 2000000,
+      "relocationCosts": 4000000,
+      "newRentAnnual": 0,
+      "avoidedOperatingAnnual": 0,
+      "expectedSaleDate": "2027-09-30",
+      "verification": "synteticky-priklad",
+      "note": "Čistý jednorázový výnos 20 mil. Kč odpovídá testovacímu příkladu zadání. Provozní náklady modelově beze změny."
+    },
+    {
+      "id": "SYN-BUD-02",
+      "kind": "synthetic",
+      "name": "Školicí středisko B (syntetické), Lesní 5, Ukázkov",
+      "legalTitle": "Vlastnictví ČR (předpoklad, neověřeno)",
+      "currentUse": "Občasné školení zaměstnanců",
+      "surplus": "neovereno",
+      "marketValue": null,
+      "saleCosts": null,
+      "relocationCosts": 0,
+      "newRentAnnual": 0,
+      "avoidedOperatingAnnual": 1200000,
+      "expectedSaleDate": null,
+      "verification": "synteticky-priklad",
+      "note": "Tržní hodnota neznámá — ukázka neznámé hodnoty, která se nenahrazuje nulou."
+    },
+    {
+      "id": "SYN-BUD-03",
+      "kind": "synthetic",
+      "name": "Pobočka C (syntetická), Náměstí 3, Příkladov",
+      "legalTitle": "Vlastnictví ČR (předpoklad)",
+      "currentUse": "Kontaktní pracoviště pro veřejnost",
+      "surplus": "predpoklad-nepotrebna",
+      "marketValue": 14000000,
+      "saleCosts": 1000000,
+      "relocationCosts": 1500000,
+      "newRentAnnual": 900000,
+      "avoidedOperatingAnnual": 1100000,
+      "expectedSaleDate": "2028-03-31",
+      "verification": "synteticky-priklad",
+      "note": "Agenda se přesune do pronajatých prostor — nový nájem snižuje opakovaný přínos."
+    }
+  ]
+}
