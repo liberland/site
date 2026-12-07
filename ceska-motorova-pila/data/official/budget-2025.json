@@ -1,0 +1,802 @@
+{
+  "stateTotalExpenditure": 2371774562840,
+  "context": [
+    {
+      "id": "ctx-prijmy-2025",
+      "name": "Příjmy státního rozpočtu celkem",
+      "amount": 2081089369650,
+      "referenceYear": 2025,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "kontext-bilance",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=3",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 1: Úhrnná bilance příjmů a výdajů státního rozpočtu",
+        "page": 3,
+        "column": "Skutečnost 31.12.2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Historický údaj, nikoliv prognóza."
+      ]
+    },
+    {
+      "id": "ctx-vydaje-2025",
+      "name": "Výdaje státního rozpočtu celkem",
+      "amount": 2371774562840,
+      "referenceYear": 2025,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "kontext-bilance",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=3",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 1: Úhrnná bilance příjmů a výdajů státního rozpočtu",
+        "page": 3,
+        "column": "Skutečnost 31.12.2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Historický údaj, nikoliv prognóza."
+      ]
+    },
+    {
+      "id": "ctx-saldo-2025",
+      "name": "Saldo státního rozpočtu",
+      "amount": -290685193190,
+      "referenceYear": 2025,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "kontext-bilance",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=3",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 1: Úhrnná bilance příjmů a výdajů státního rozpočtu",
+        "page": 3,
+        "column": "Skutečnost 31.12.2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Historický údaj, nikoliv prognóza."
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "kap-315",
+      "referenceYear": 2025,
+      "chapterCode": 315,
+      "name": "Ministerstvo životního prostředí",
+      "amount": 31550353610,
+      "currentExpenditure": 13959425600,
+      "capitalExpenditure": 17590928000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-317",
+      "referenceYear": 2025,
+      "chapterCode": 317,
+      "name": "Ministerstvo pro místní rozvoj",
+      "amount": 28265201540,
+      "currentExpenditure": 7047519640,
+      "capitalExpenditure": 21217681910,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-321",
+      "referenceYear": 2025,
+      "chapterCode": 321,
+      "name": "Grantová agentura České republiky",
+      "amount": 4648447840,
+      "currentExpenditure": 4602686000,
+      "capitalExpenditure": 45761840,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-322",
+      "referenceYear": 2025,
+      "chapterCode": 322,
+      "name": "Ministerstvo průmyslu a obchodu",
+      "amount": 52939290350,
+      "currentExpenditure": 42754443920,
+      "capitalExpenditure": 10184846420,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-327",
+      "referenceYear": 2025,
+      "chapterCode": 327,
+      "name": "Ministerstvo dopravy",
+      "amount": 136848916180,
+      "currentExpenditure": 45494453750,
+      "capitalExpenditure": 91354462430,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-328",
+      "referenceYear": 2025,
+      "chapterCode": 328,
+      "name": "Český telekomunikační úřad",
+      "amount": 4551942690,
+      "currentExpenditure": 4433750070,
+      "capitalExpenditure": 118192630,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-329",
+      "referenceYear": 2025,
+      "chapterCode": 329,
+      "name": "Ministerstvo zemědělství",
+      "amount": 62795203380,
+      "currentExpenditure": 51608704540,
+      "capitalExpenditure": 11186498840,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-333",
+      "referenceYear": 2025,
+      "chapterCode": 333,
+      "name": "Ministerstvo školství, mládeže a tělovýchovy",
+      "amount": 308430954290,
+      "currentExpenditure": 293247458350,
+      "capitalExpenditure": 15183495940,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-334",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "name": "Ministerstvo kultury",
+      "amount": 19953345910,
+      "currentExpenditure": 15589391690,
+      "capitalExpenditure": 4363954220,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-335",
+      "referenceYear": 2025,
+      "chapterCode": 335,
+      "name": "Ministerstvo zdravotnictví",
+      "amount": 18225751670,
+      "currentExpenditure": 8438833980,
+      "capitalExpenditure": 9786917680,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-336",
+      "referenceYear": 2025,
+      "chapterCode": 336,
+      "name": "Ministerstvo spravedlnosti",
+      "amount": 40917836430,
+      "currentExpenditure": 39597130730,
+      "capitalExpenditure": 1320705710,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-343",
+      "referenceYear": 2025,
+      "chapterCode": 343,
+      "name": "Úřad pro ochranu osobních údajů",
+      "amount": 172853660,
+      "currentExpenditure": 168290590,
+      "capitalExpenditure": 4563080,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-344",
+      "referenceYear": 2025,
+      "chapterCode": 344,
+      "name": "Úřad průmyslového vlastnictví",
+      "amount": 224047750,
+      "currentExpenditure": 221318020,
+      "capitalExpenditure": 2729730,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-345",
+      "referenceYear": 2025,
+      "chapterCode": 345,
+      "name": "Český statistický úřad",
+      "amount": 1338832410,
+      "currentExpenditure": 1254653990,
+      "capitalExpenditure": 84178410,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-346",
+      "referenceYear": 2025,
+      "chapterCode": 346,
+      "name": "Český úřad zeměměřický a katastrální",
+      "amount": 4266217900,
+      "currentExpenditure": 4023594540,
+      "capitalExpenditure": 242623360,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-349",
+      "referenceYear": 2025,
+      "chapterCode": 349,
+      "name": "Energetický regulační úřad",
+      "amount": 334267940,
+      "currentExpenditure": 320153720,
+      "capitalExpenditure": 14114220,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-353",
+      "referenceYear": 2025,
+      "chapterCode": 353,
+      "name": "Úřad pro ochranu hospodářské soutěže",
+      "amount": 353031270,
+      "currentExpenditure": 300593250,
+      "capitalExpenditure": 52438010,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-355",
+      "referenceYear": 2025,
+      "chapterCode": 355,
+      "name": "Ústav pro studium totalitních režimů",
+      "amount": 222148010,
+      "currentExpenditure": 220271430,
+      "capitalExpenditure": 1876590,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-358",
+      "referenceYear": 2025,
+      "chapterCode": 358,
+      "name": "Ústavní soud",
+      "amount": 251956610,
+      "currentExpenditure": 238535250,
+      "capitalExpenditure": 13421360,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-359",
+      "referenceYear": 2025,
+      "chapterCode": 359,
+      "name": "Úřad Národní rozpočtové rady",
+      "amount": 28861040,
+      "currentExpenditure": 27774460,
+      "capitalExpenditure": 1086580,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-362",
+      "referenceYear": 2025,
+      "chapterCode": 362,
+      "name": "Národní sportovní agentura",
+      "amount": 7947859070,
+      "currentExpenditure": 6636708040,
+      "capitalExpenditure": 1311151030,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-364",
+      "referenceYear": 2025,
+      "chapterCode": 364,
+      "name": "Digitální a informační agentura",
+      "amount": 2927507590,
+      "currentExpenditure": 2614496340,
+      "capitalExpenditure": 313011250,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-374",
+      "referenceYear": 2025,
+      "chapterCode": 374,
+      "name": "Správa státních hmotných rezerv",
+      "amount": 5101077200,
+      "currentExpenditure": 4629393790,
+      "capitalExpenditure": 471683410,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-375",
+      "referenceYear": 2025,
+      "chapterCode": 375,
+      "name": "Státní úřad pro jadernou bezpečnost",
+      "amount": 540784880,
+      "currentExpenditure": 508987610,
+      "capitalExpenditure": 31797270,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-377",
+      "referenceYear": 2025,
+      "chapterCode": 377,
+      "name": "Technologická agentura České republiky",
+      "amount": 7098749760,
+      "currentExpenditure": 7084606540,
+      "capitalExpenditure": 14143220,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-378",
+      "referenceYear": 2025,
+      "chapterCode": 378,
+      "name": "Národní úřad pro kybernetickou a informační bezpečnost",
+      "amount": 691001640,
+      "currentExpenditure": 562278830,
+      "capitalExpenditure": 128722810,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    },
+    {
+      "id": "kap-381",
+      "referenceYear": 2025,
+      "chapterCode": 381,
+      "name": "Nejvyšší kontrolní úřad",
+      "amount": 646929750,
+      "currentExpenditure": 617230580,
+      "capitalExpenditure": 29699160,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "vydaje-kapitoly-celkem",
+      "parentId": null,
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=32",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 7: Celkové výdaje státního rozpočtu podle kapitol",
+        "page": 32,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v tis. Kč se 2 desetinnými místy, převedeno na celé Kč (přesnost 10 Kč).",
+      "limitations": [
+        "Výdaje celé rozpočtové kapitoly, nikoliv vlastní administrativní výdaje úřadu.",
+        "Zahrnuje transfery, investice, dotace a další kategorie."
+      ]
+    }
+  ]
+}

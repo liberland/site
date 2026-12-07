@@ -1,0 +1,35 @@
+// Hodnoty předané v zadání (tabulky 7 a 11, Kč). Slouží jako nezávislá křížová kontrola importu.
+export const BRIEF_CHAPTERS: [number, string, number, number][] = [
+  [315, 'Ministerstvo životního prostředí', 31550353610, 1287381340],
+  [317, 'Ministerstvo pro místní rozvoj', 28265201540, 659703896],
+  [321, 'Grantová agentura ČR', 4648447840, 62961564],
+  [322, 'Ministerstvo průmyslu a obchodu', 52939290350, 1154395097],
+  [327, 'Ministerstvo dopravy', 136848916180, 713603096],
+  [328, 'Český telekomunikační úřad', 4551942690, 345236633],
+  [329, 'Ministerstvo zemědělství', 62795203380, 2968764235],
+  [333, 'Ministerstvo školství, mládeže a tělovýchovy', 308430954290, 1195827120],
+  [334, 'Ministerstvo kultury', 19953345910, 205779440],
+  [335, 'Ministerstvo zdravotnictví', 18225751670, 2074869889],
+  [336, 'Ministerstvo spravedlnosti', 40917836430, 22123676769],
+  [343, 'Úřad pro ochranu osobních údajů', 172853660, 75964798],
+  [344, 'Úřad průmyslového vlastnictví', 224047750, 125879532],
+  [345, 'Český statistický úřad', 1338832410, 762960812],
+  [346, 'Český úřad zeměměřický a katastrální', 4266217900, 2467872649],
+  [349, 'Energetický regulační úřad', 334267940, 187500869],
+  [353, 'Úřad pro ochranu hospodářské soutěže', 353031270, 178842968],
+  [355, 'Ústav pro studium totalitních režimů', 222148010, 129797115],
+  [358, 'Ústavní soud', 251956610, 138829583],
+  [359, 'Úřad Národní rozpočtové rady', 28861040, 15562806],
+  [362, 'Národní sportovní agentura', 7947859070, 56777628],
+  [364, 'Digitální a informační agentura', 2927507590, 284357859],
+  [374, 'Správa státních hmotných rezerv', 5101077200, 218663897],
+  [375, 'Státní úřad pro jadernou bezpečnost', 540784880, 165650329],
+  [377, 'Technologická agentura ČR', 7098749760, 103230528],
+  [378, 'Národní úřad pro kybernetickou a informační bezpečnost', 691001640, 259017236],
+  [381, 'Nejvyšší kontrolní úřad', 646929750, 384145688],
+]
+export const BRIEF_PROGRAMMES: [string, number][] = [
+  ['Z3409', 196040000], ['Z3408', 784653000], ['Z3407', 400000000],
+  ['Z3410', 43743000], ['Z1506', 22912000], ['Z1509', 12985000],
+]
+export const BRIEF_DESU_PAYROLL = 74593317

@@ -1,0 +1,166 @@
+{
+  "programmes": [
+    {
+      "id": "prog-Z3409",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "programmeCode": "Z3409",
+      "name": "Podpora festivalů profesionálního umění",
+      "officialName": "Program státní podpory festivalů profesionálního umění",
+      "amount": 196040000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "program-dotace",
+      "parentId": "kap-334",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=58",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 12: Výdaje kapitol státního rozpočtu na programové financování",
+        "page": 58,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v celých tis. Kč (přesnost 1 000 Kč).",
+      "limitations": [
+        "Již zahrnuto ve výdajích kapitoly — nepřičítat podruhé.",
+        "Historické čerpání neznamená pokračování programu ve stejné výši."
+      ]
+    },
+    {
+      "id": "prog-Z3408",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "programmeCode": "Z3408",
+      "name": "Kulturní aktivity",
+      "officialName": "Kulturní aktivity",
+      "amount": 784653000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "program-dotace",
+      "parentId": "kap-334",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=58",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 12: Výdaje kapitol státního rozpočtu na programové financování",
+        "page": 58,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v celých tis. Kč (přesnost 1 000 Kč).",
+      "limitations": [
+        "Již zahrnuto ve výdajích kapitoly — nepřičítat podruhé.",
+        "Historické čerpání neznamená pokračování programu ve stejné výši."
+      ]
+    },
+    {
+      "id": "prog-Z3407",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "programmeCode": "Z3407",
+      "name": "Podpora profesionálních divadel, orchestrů a pěveckých sborů",
+      "officialName": "Program státní podpory profesionálních divadel a stálých profesionálních symfonických orchestrů a pěveckých sborů",
+      "amount": 400000000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "program-dotace",
+      "parentId": "kap-334",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=58",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 12: Výdaje kapitol státního rozpočtu na programové financování",
+        "page": 58,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v celých tis. Kč (přesnost 1 000 Kč).",
+      "limitations": [
+        "Již zahrnuto ve výdajích kapitoly — nepřičítat podruhé.",
+        "Historické čerpání neznamená pokračování programu ve stejné výši."
+      ]
+    },
+    {
+      "id": "prog-Z3410",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "programmeCode": "Z3410",
+      "name": "Veřejné informační služby knihoven",
+      "officialName": "Veřejné informační služby knihoven",
+      "amount": 43743000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "program-dotace",
+      "parentId": "kap-334",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=59",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 12: Výdaje kapitol státního rozpočtu na programové financování",
+        "page": 59,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v celých tis. Kč (přesnost 1 000 Kč).",
+      "limitations": [
+        "Již zahrnuto ve výdajích kapitoly — nepřičítat podruhé.",
+        "Historické čerpání neznamená pokračování programu ve stejné výši."
+      ]
+    },
+    {
+      "id": "prog-Z1506",
+      "referenceYear": 2025,
+      "chapterCode": 315,
+      "programmeCode": "Z1506",
+      "name": "Podpora projektů nestátních neziskových organizací",
+      "officialName": "Program na podporu projektů nestátních neziskových organizací",
+      "amount": 22912000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "program-dotace",
+      "parentId": "kap-315",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=54",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 12: Výdaje kapitol státního rozpočtu na programové financování",
+        "page": 54,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v celých tis. Kč (přesnost 1 000 Kč).",
+      "limitations": [
+        "Již zahrnuto ve výdajích kapitoly — nepřičítat podruhé.",
+        "Historické čerpání neznamená pokračování programu ve stejné výši."
+      ]
+    },
+    {
+      "id": "prog-Z1509",
+      "referenceYear": 2025,
+      "chapterCode": 315,
+      "programmeCode": "Z1509",
+      "name": "Příspěvek zoologickým zahradám",
+      "officialName": "Příspěvek zoologickým zahradám",
+      "amount": 12985000,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "program-dotace",
+      "parentId": "kap-315",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=54",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 12: Výdaje kapitol státního rozpočtu na programové financování",
+        "page": 54,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Zdroj v celých tis. Kč (přesnost 1 000 Kč).",
+      "limitations": [
+        "Již zahrnuto ve výdajích kapitoly — nepřičítat podruhé.",
+        "Historické čerpání neznamená pokračování programu ve stejné výši."
+      ]
+    }
+  ]
+}

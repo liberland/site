@@ -1,0 +1,278 @@
+{
+  "kind": "editorial",
+  "note": "Redakční shrnutí agend a právních omezení připravené pro MVP. Nejde o oficiální údaj ani o úplný výčet; před politickým použitím ověřte proti statutům a zákonům.",
+  "institutions": {
+    "kap-315": {
+      "shortName": "MŽP",
+      "agendas": "Ochrana životního prostředí, vod, ovzduší a přírody; operační program Životní prostředí; Státní fond životního prostředí; inspekce (ČIŽP, AOPK).",
+      "legalConstraints": "Kompetenční zákon č. 2/1969 Sb.; složkové zákony o ochraně životního prostředí; vazba na evropské fondy a závazky.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-317": {
+      "shortName": "MMR",
+      "agendas": "Regionální rozvoj, bydlení, cestovní ruch, stavební právo a územní plánování, řízení evropských fondů (IROP).",
+      "legalConstraints": "Kompetenční zákon; koordinace evropských fondů; stavební zákon (od 2027 vzniká Úřad rozvoje území ČR).",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-321": {
+      "shortName": "GA ČR",
+      "agendas": "Účelová podpora základního výzkumu formou grantových projektů.",
+      "legalConstraints": "Zákon č. 130/2002 Sb., o podpoře výzkumu, experimentálního vývoje a inovací.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "agentura"
+    },
+    "kap-322": {
+      "shortName": "MPO",
+      "agendas": "Průmysl, energetika, obchod, podpora podnikání; inspekce (ČOI, SEI, Puncovní úřad aj.).",
+      "legalConstraints": "Kompetenční zákon; energetický zákon; programy podpory podnikání s víceletými závazky.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-327": {
+      "shortName": "MD",
+      "agendas": "Dopravní politika; investice do dopravní infrastruktury (SFDI); drážní, letecké a plavební úřady; DESÚ (do 31. 12. 2026).",
+      "legalConstraints": "Kompetenční zákon; zákony o drahách, letectví a pozemních komunikacích; mezinárodní závazky.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-328": {
+      "shortName": "ČTÚ",
+      "agendas": "Regulace elektronických komunikací a poštovních služeb, správa kmitočtového spektra.",
+      "legalConstraints": "Zákon č. 127/2005 Sb.; nezávislý regulátor podle práva EU (Evropský kodex elektronických komunikací).",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "regulator"
+    },
+    "kap-329": {
+      "shortName": "MZe",
+      "agendas": "Zemědělská politika, lesy, vody, potravinová bezpečnost; Státní pozemkový úřad, Státní veterinární správa, inspekce.",
+      "legalConstraints": "Kompetenční zákon; společná zemědělská politika EU; veterinární a potravinové právo.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-333": {
+      "shortName": "MŠMT",
+      "agendas": "Regionální a vysoké školství, výzkum, mládež a sport; z kapitoly se financují mimo jiné platy pedagogů regionálního školství.",
+      "legalConstraints": "Školský zákon č. 561/2004 Sb.; zákon o vysokých školách; většinu kapitoly tvoří transfery na vzdělávání (základní veřejná služba).",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-334": {
+      "shortName": "MK",
+      "agendas": "Kulturní politika, památková péče, podpora umění, knihoven a médií; příspěvkové organizace (národní instituce).",
+      "legalConstraints": "Kompetenční zákon; zákon o státní památkové péči; zákon o knihovnách.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-335": {
+      "shortName": "MZd",
+      "agendas": "Zdravotní politika, ochrana veřejného zdraví (krajské hygienické stanice), SÚKL, přímo řízené organizace.",
+      "legalConstraints": "Kompetenční zákon; zákon o ochraně veřejného zdraví; zákon o léčivech.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ministerstvo"
+    },
+    "kap-336": {
+      "shortName": "MSp",
+      "agendas": "Soudy, státní zastupitelství a vězeňství — výkon soudní moci a trestní justice.",
+      "legalConstraints": "Ústava ČR (hlava čtvrtá); zákon o soudech a soudcích; jde o chráněnou základní funkci státu.",
+      "legallyMandatory": true,
+      "protectedFunction": true,
+      "group": "ministerstvo"
+    },
+    "kap-343": {
+      "shortName": "ÚOOÚ",
+      "agendas": "Dozor nad ochranou osobních údajů, svobodný přístup k informacím.",
+      "legalConstraints": "GDPR vyžaduje nezávislý dozorový úřad; zákon č. 110/2019 Sb.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "regulator"
+    },
+    "kap-344": {
+      "shortName": "ÚPV",
+      "agendas": "Patenty, ochranné známky, užitné a průmyslové vzory.",
+      "legalConstraints": "Zákon o patentech a vynálezech; mezinárodní smlouvy (PCT, EPC, Madridský systém).",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustredni-urad"
+    },
+    "kap-345": {
+      "shortName": "ČSÚ",
+      "agendas": "Státní statistická služba, sčítání lidu, volební statistika.",
+      "legalConstraints": "Zákon č. 89/1995 Sb., o státní statistické službě; nařízení EU o evropské statistice.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustredni-urad"
+    },
+    "kap-346": {
+      "shortName": "ČÚZK",
+      "agendas": "Katastr nemovitostí, zeměměřictví, základní registr území (RÚIAN).",
+      "legalConstraints": "Katastrální zákon č. 256/2013 Sb.; zákon o základních registrech.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustredni-urad"
+    },
+    "kap-349": {
+      "shortName": "ERÚ",
+      "agendas": "Regulace cen a podmínek v energetice, licence, ochrana spotřebitele.",
+      "legalConstraints": "Energetický zákon; nezávislý regulátor podle práva EU.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "regulator"
+    },
+    "kap-353": {
+      "shortName": "ÚOHS",
+      "agendas": "Ochrana hospodářské soutěže, dozor nad zadáváním veřejných zakázek a veřejnou podporou.",
+      "legalConstraints": "Zákon o ochraně hospodářské soutěže; zákon o zadávání veřejných zakázek; právo EU.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "regulator"
+    },
+    "kap-355": {
+      "shortName": "ÚSTR",
+      "agendas": "Výzkum a dokumentace období nesvobody; Archiv bezpečnostních složek.",
+      "legalConstraints": "Zákon č. 181/2007 Sb.; zpřístupňování archivních fondů.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustredni-urad"
+    },
+    "kap-358": {
+      "shortName": "ÚS",
+      "agendas": "Ochrana ústavnosti — ústavní soudnictví.",
+      "legalConstraints": "Ústava ČR, čl. 83 a násl.; zrušení není možné bez změny Ústavy. Chráněná základní funkce.",
+      "legallyMandatory": true,
+      "protectedFunction": true,
+      "group": "ustavni-organ"
+    },
+    "kap-359": {
+      "shortName": "ÚNRR",
+      "agendas": "Sekretariát Národní rozpočtové rady — nezávislé hodnocení fiskální politiky.",
+      "legalConstraints": "Zákon č. 23/2017 Sb., o pravidlech rozpočtové odpovědnosti; směrnice EU o rozpočtových rámcích.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustredni-urad"
+    },
+    "kap-362": {
+      "shortName": "NSA",
+      "agendas": "Státní podpora sportu: dotační programy pro sportovní kluby, svazy a sportovní infrastrukturu.",
+      "legalConstraints": "Zákon č. 115/2001 Sb., o podpoře sportu. Agendu lze legislativně převést (např. zpět na MŠMT).",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "agentura"
+    },
+    "kap-364": {
+      "shortName": "DIA",
+      "agendas": "Digitalizace veřejné správy, základní registry, eGovernment, Portál občana.",
+      "legalConstraints": "Zákon č. 471/2022 Sb.; zákon o základních registrech; provoz kritických systémů eGovernmentu.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "agentura"
+    },
+    "kap-374": {
+      "shortName": "SSHR",
+      "agendas": "Státní hmotné rezervy, krizové zásoby ropy a dalších komodit.",
+      "legalConstraints": "Zákon č. 97/1993 Sb.; zákon o nouzových zásobách ropy; závazky vůči EU a IEA. Krizová připravenost.",
+      "legallyMandatory": true,
+      "protectedFunction": true,
+      "group": "ustredni-urad"
+    },
+    "kap-375": {
+      "shortName": "SÚJB",
+      "agendas": "Dozor nad jadernou bezpečností a radiační ochranou.",
+      "legalConstraints": "Atomový zákon č. 263/2016 Sb.; mezinárodní závazky (MAAE, Euratom). Chráněná funkce.",
+      "legallyMandatory": true,
+      "protectedFunction": true,
+      "group": "regulator"
+    },
+    "kap-377": {
+      "shortName": "TA ČR",
+      "agendas": "Účelová podpora aplikovaného výzkumu a inovací (programy TA ČR).",
+      "legalConstraints": "Zákon č. 130/2002 Sb.; víceleté smluvní závazky vůči příjemcům.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "agentura"
+    },
+    "kap-378": {
+      "shortName": "NÚKIB",
+      "agendas": "Kybernetická bezpečnost státu, dozor nad poskytovateli služeb.",
+      "legalConstraints": "Zákon o kybernetické bezpečnosti; směrnice NIS2. Bezpečnost státu — chráněná funkce.",
+      "legallyMandatory": true,
+      "protectedFunction": true,
+      "group": "ustredni-urad"
+    },
+    "kap-381": {
+      "shortName": "NKÚ",
+      "agendas": "Kontrola hospodaření se státním majetkem a plnění státního rozpočtu.",
+      "legalConstraints": "Ústava ČR, čl. 97 — ústavní orgán; zrušení vyžaduje změnu Ústavy.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustavni-organ"
+    },
+    "org-desu": {
+      "shortName": "DESÚ",
+      "agendas": "Stavební úřad pro vyhrazené dopravní a energetické stavby; součást kapitoly 327.",
+      "legalConstraints": "Zákon č. 215/2026 Sb., čl. II: zaniká 31. 12. 2026, agenda přechází na Úřad rozvoje území ČR.",
+      "legallyMandatory": true,
+      "protectedFunction": false,
+      "group": "ustredni-urad"
+    },
+    "prog-Z3409": {
+      "shortName": "Festivaly",
+      "agendas": "Dotace festivalům profesionálního umění.",
+      "legalConstraints": "Dotační program; ukončení může narazit na již vydaná rozhodnutí a víceleté závazky. Ukončení programu ≠ zrušení instituce.",
+      "legallyMandatory": false,
+      "protectedFunction": false,
+      "group": "program"
+    },
+    "prog-Z3408": {
+      "shortName": "Kulturní aktivity",
+      "agendas": "Dotace na kulturní aktivity (projektové dotace v různých oborech).",
+      "legalConstraints": "Dotační program; ukončení může narazit na již vydaná rozhodnutí a víceleté závazky. Ukončení programu ≠ zrušení instituce.",
+      "legallyMandatory": false,
+      "protectedFunction": false,
+      "group": "program"
+    },
+    "prog-Z3407": {
+      "shortName": "Divadla a orchestry",
+      "agendas": "Program státní podpory profesionálních divadel, orchestrů a pěveckých sborů.",
+      "legalConstraints": "Dotační program; ukončení může narazit na již vydaná rozhodnutí a víceleté závazky. Ukončení programu ≠ zrušení instituce.",
+      "legallyMandatory": false,
+      "protectedFunction": false,
+      "group": "program"
+    },
+    "prog-Z3410": {
+      "shortName": "Knihovny",
+      "agendas": "Program Veřejné informační služby knihoven.",
+      "legalConstraints": "Dotační program; ukončení může narazit na již vydaná rozhodnutí a víceleté závazky. Ukončení programu ≠ zrušení instituce.",
+      "legallyMandatory": false,
+      "protectedFunction": false,
+      "group": "program"
+    },
+    "prog-Z1506": {
+      "shortName": "NNO (MŽP)",
+      "agendas": "Program na podporu projektů nestátních neziskových organizací v resortu MŽP.",
+      "legalConstraints": "Dotační program; ukončení může narazit na již vydaná rozhodnutí a víceleté závazky. Ukončení programu ≠ zrušení instituce.",
+      "legallyMandatory": false,
+      "protectedFunction": false,
+      "group": "program"
+    },
+    "prog-Z1509": {
+      "shortName": "Zoo",
+      "agendas": "Příspěvek zoologickým zahradám.",
+      "legalConstraints": "Dotační program; ukončení může narazit na již vydaná rozhodnutí a víceleté závazky. Ukončení programu ≠ zrušení instituce.",
+      "legallyMandatory": false,
+      "protectedFunction": false,
+      "group": "program"
+    }
+  }
+}

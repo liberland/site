@@ -1,0 +1,1284 @@
+{
+  "kind": "political-assumption",
+  "criteria": [
+    {
+      "key": "legalNecessityLow",
+      "label": "Nízká právní nezbytnost agendy",
+      "help": "5 = agenda není vyžadována Ústavou, právem EU ani mezinárodní smlouvou."
+    },
+    {
+      "key": "citizenImpactLow",
+      "label": "Nízký negativní dopad na občany",
+      "help": "5 = omezení by občany téměř nezasáhlo."
+    },
+    {
+      "key": "duplication",
+      "label": "Doložená duplicita",
+      "help": "5 = duplicita je doložena (audit, NKÚ, analýza). Bez doložení zůstává neznámé."
+    },
+    {
+      "key": "poorResults",
+      "label": "Doložené nedostatečné výsledky",
+      "help": "5 = nedostatečné výsledky jsou doloženy. Bez doložení zůstává neznámé."
+    },
+    {
+      "key": "cheaperAlternative",
+      "label": "Dostupnost levnější alternativy",
+      "help": "5 = existuje zjevně levnější způsob zajištění agendy."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "stihly-stat",
+      "name": "Štíhlý stát",
+      "description": "Politický profil zaměřený na zjednodušení státu, omezení byrokracie a dotací. Nejde o objektivní audit hospodárnosti. Kritéria „doložená duplicita“ a „doložené nedostatečné výsledky“ zůstávají bez doložení neznámá.",
+      "weights": {
+        "legalNecessityLow": 25,
+        "citizenImpactLow": 25,
+        "duplication": 20,
+        "poorResults": 15,
+        "cheaperAlternative": 15
+      },
+      "assessments": {
+        "kap-315": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Většina agend vyplývá ze zákonů a práva EU.",
+            "citizenImpactLow": "Podpůrné agendy ministerstva se občanů dotýkají nepřímo.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílené služby (IT, nákup, HR) mohou být levnější."
+          }
+        },
+        "kap-317": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje. Stavební agenda přechází od 2027 na Úřad rozvoje území.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Koordinace evropských fondů je povinná.",
+            "citizenImpactLow": "Bydlení a fondy mají přímý dopad; podpůrné agendy menší.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílené služby, digitalizace řízení fondů."
+          }
+        },
+        "kap-321": {
+          "category": "vysoka",
+          "categoryReason": "Možnost organizačního sloučení administrativy grantových agentur (GA ČR, TA ČR).",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 4
+          },
+          "explanations": {
+            "legalNecessityLow": "Podpora výzkumu je zákonná, forma agentury nikoliv.",
+            "citizenImpactLow": "Příjemci by zaznamenali změnu procesu, ne nutně objemu podpory.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílená administrativa grantů s TA ČR."
+          }
+        },
+        "kap-322": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Energetika a inspekce jsou zákonné.",
+            "citizenImpactLow": "Podpora podnikání má přímé příjemce.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílené služby a digitalizace dotací."
+          }
+        },
+        "kap-327": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje. Kapitola je z velké části investiční.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 2,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dopravní úřady vyplývají ze zákonů a mezinárodních závazků.",
+            "citizenImpactLow": "Investice do dopravy mají přímý dopad.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílené služby, sloučení menších dopravních úřadů."
+          }
+        },
+        "kap-328": {
+          "category": "opatrna",
+          "categoryReason": "Profil Štíhlý stát: opatrná priorita — nezávislý regulátor nebo orgán s významnými zákonnými povinnostmi.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Nezávislý regulátor vyžaduje právo EU.",
+            "citizenImpactLow": "Regulace se občanů dotýká nepřímo.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sloučení regulátorů je možné jen při zachování nezávislosti."
+          }
+        },
+        "kap-329": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "SZP EU a veterinární dozor jsou povinné.",
+            "citizenImpactLow": "Dotace zemědělcům mají přímé příjemce.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sloučení inspekcí (ČZPI, ÚKZÚZ, SVS) je možné posoudit."
+          }
+        },
+        "kap-333": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje. Platy učitelů a regionální školství jsou chráněnou základní službou.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 1,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Vzdělávání je ústavní právo.",
+            "citizenImpactLow": "Školství má zásadní dopad na občany.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Úspory jen v podpůrných agendách ministerstva."
+          }
+        },
+        "kap-334": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje. Dotační programy kultury jsou hodnoceny samostatně.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Památková péče je zákonná; podpora umění je převážně dobrovolná.",
+            "citizenImpactLow": "Dopad na kulturní instituce a publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílené služby; přezkum dotačních programů."
+          }
+        },
+        "kap-335": {
+          "category": "vysoka",
+          "categoryReason": "Přezkum podpůrných agend a organizace ministerstva, nikoliv zrušení základních služeb, které kapitola financuje.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 2,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Ochrana veřejného zdraví je zákonná.",
+            "citizenImpactLow": "Hygiena a léčiva mají přímý dopad.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Digitalizace hygienických agend."
+          }
+        },
+        "kap-336": {
+          "category": "chranena",
+          "categoryReason": "Chráněná základní funkce státu. Soudnictví.",
+          "scores": {
+            "legalNecessityLow": 0,
+            "citizenImpactLow": 0,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 1
+          },
+          "explanations": {
+            "legalNecessityLow": "Soudní moc je ústavní.",
+            "citizenImpactLow": "Zásadní dopad na práva občanů.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Úspory jen v digitalizaci a podpůrných agendách."
+          }
+        },
+        "kap-343": {
+          "category": "stredni",
+          "categoryReason": "Přezkum organizační formy menší instituce.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 4,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Nezávislý dozorový úřad vyžaduje GDPR.",
+            "citizenImpactLow": "Malý přímý dopad na většinu občanů.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílené služby s jinými malými úřady."
+          }
+        },
+        "kap-344": {
+          "category": "stredni",
+          "categoryReason": "Přezkum organizační formy a digitalizace.",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 4,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Ochrana průmyslového vlastnictví vyplývá z mezinárodních smluv.",
+            "citizenImpactLow": "Dopad hlavně na přihlašovatele.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Automatizace rešerší a evidence."
+          }
+        },
+        "kap-345": {
+          "category": "stredni",
+          "categoryReason": "Digitalizace a automatizace statistických služeb.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 4,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Státní statistika je povinná podle práva EU.",
+            "citizenImpactLow": "Občané ji využívají nepřímo.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Využití administrativních dat místo šetření."
+          }
+        },
+        "kap-346": {
+          "category": "stredni",
+          "categoryReason": "Digitalizace a automatizace administrativních služeb katastru.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 2,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 4
+          },
+          "explanations": {
+            "legalNecessityLow": "Katastr je zákonná evidence práv.",
+            "citizenImpactLow": "Katastr přímo používají vlastníci nemovitostí.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Automatizace zápisů a vyřizování."
+          }
+        },
+        "kap-349": {
+          "category": "opatrna",
+          "categoryReason": "Profil Štíhlý stát: opatrná priorita — nezávislý regulátor nebo orgán s významnými zákonnými povinnostmi.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Nezávislý regulátor vyžaduje právo EU.",
+            "citizenImpactLow": "Regulace cen energií má nepřímý dopad.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sloučení regulátorů jen při zachování nezávislosti."
+          }
+        },
+        "kap-353": {
+          "category": "opatrna",
+          "categoryReason": "Profil Štíhlý stát: opatrná priorita — nezávislý regulátor nebo orgán s významnými zákonnými povinnostmi.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Dozor nad soutěží a zakázkami vyžaduje právo EU.",
+            "citizenImpactLow": "Dopad hlavně na firmy a zadavatele.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Omezený prostor."
+          }
+        },
+        "kap-355": {
+          "category": "stredni",
+          "categoryReason": "Přezkum organizační formy menší instituce.",
+          "scores": {
+            "legalNecessityLow": 3,
+            "citizenImpactLow": 4,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Ústav je zřízen zákonem, agenda není ústavní povinností.",
+            "citizenImpactLow": "Malý přímý dopad.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sloučení archivní agendy s Národním archivem lze posoudit."
+          }
+        },
+        "kap-358": {
+          "category": "chranena",
+          "categoryReason": "Chráněná základní funkce státu. Ústavní soudnictví.",
+          "scores": {
+            "legalNecessityLow": 0,
+            "citizenImpactLow": 0,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 0
+          },
+          "explanations": {
+            "legalNecessityLow": "Ústavní orgán.",
+            "citizenImpactLow": "Ochrana základních práv.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Neexistuje."
+          }
+        },
+        "kap-359": {
+          "category": "stredni",
+          "categoryReason": "Malá nezávislá instituce s povinností podle práva EU.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 4,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 1
+          },
+          "explanations": {
+            "legalNecessityLow": "Nezávislou fiskální instituci vyžaduje právo EU.",
+            "citizenImpactLow": "Minimální přímý dopad.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Výdaje jsou již velmi nízké."
+          }
+        },
+        "kap-362": {
+          "category": "vysoka",
+          "categoryReason": "Dotační agentura: vysoká priorita přezkumu dotačních programů a organizační formy.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 4
+          },
+          "explanations": {
+            "legalNecessityLow": "Podpora sportu je zákonná, samostatná agentura nikoliv.",
+            "citizenImpactLow": "Dopad na sportovní kluby a svazy podle rozsahu změny.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Převod administrativy zpět na ministerstvo nebo sdílené služby."
+          }
+        },
+        "kap-364": {
+          "category": "stredni",
+          "categoryReason": "Digitalizace a sdílení podpůrné infrastruktury; DIA je zároveň nástrojem reformy.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 2
+          },
+          "explanations": {
+            "legalNecessityLow": "Provoz základních registrů je zákonný.",
+            "citizenImpactLow": "Výpadek eGovernmentu by měl velký dopad.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Úspory spíše v jiných úřadech díky DIA."
+          }
+        },
+        "kap-374": {
+          "category": "chranena",
+          "categoryReason": "Chráněná základní funkce státu. Krizová připravenost.",
+          "scores": {
+            "legalNecessityLow": 0,
+            "citizenImpactLow": 1,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 1
+          },
+          "explanations": {
+            "legalNecessityLow": "Nouzové zásoby vyžaduje právo EU a závazky IEA.",
+            "citizenImpactLow": "Zásadní v krizi.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Omezený prostor."
+          }
+        },
+        "kap-375": {
+          "category": "chranena",
+          "categoryReason": "Chráněná základní funkce státu. Jaderná bezpečnost.",
+          "scores": {
+            "legalNecessityLow": 0,
+            "citizenImpactLow": 0,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 0
+          },
+          "explanations": {
+            "legalNecessityLow": "Atomový zákon a mezinárodní závazky.",
+            "citizenImpactLow": "Bezpečnost obyvatel.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Neexistuje."
+          }
+        },
+        "kap-377": {
+          "category": "vysoka",
+          "categoryReason": "Možnost organizačního sloučení administrativy grantových agentur (GA ČR, TA ČR).",
+          "scores": {
+            "legalNecessityLow": 2,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 4
+          },
+          "explanations": {
+            "legalNecessityLow": "Podpora výzkumu je zákonná, forma agentury nikoliv.",
+            "citizenImpactLow": "Příjemci by zaznamenali změnu procesu.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Sdílená administrativa grantů s GA ČR."
+          }
+        },
+        "kap-378": {
+          "category": "chranena",
+          "categoryReason": "Chráněná základní funkce státu. Bezpečnost.",
+          "scores": {
+            "legalNecessityLow": 0,
+            "citizenImpactLow": 1,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 1
+          },
+          "explanations": {
+            "legalNecessityLow": "Kybernetická bezpečnost podle NIS2.",
+            "citizenImpactLow": "Bezpečnost státu a služeb.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Omezený prostor."
+          }
+        },
+        "kap-381": {
+          "category": "opatrna",
+          "categoryReason": "Ústavní orgán s významnými zákonnými povinnostmi.",
+          "scores": {
+            "legalNecessityLow": 0,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 1
+          },
+          "explanations": {
+            "legalNecessityLow": "Ústava ČR, čl. 97.",
+            "citizenImpactLow": "Nepřímý, ale významný dopad (kontrola hospodaření).",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Omezený prostor."
+          }
+        },
+        "org-desu": {
+          "category": "stredni",
+          "categoryReason": "Organizační změna je již stanovena zákonem č. 215/2026 Sb.",
+          "scores": {
+            "legalNecessityLow": 1,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Agenda je zákonná a přechází na nástupce.",
+            "citizenImpactLow": "Žadatelé o povolení vyhrazených staveb.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Digitalizace řízení."
+          }
+        },
+        "prog-Z3409": {
+          "category": "vysoka",
+          "categoryReason": "Profil Štíhlý stát: dotační programy mají vysokou prioritu přezkumu.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dotační program není přímou zákonnou povinností (ověřit konkrétní zákonné vazby).",
+            "citizenImpactLow": "Dopad na příjemce dotací a jejich publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Jiné zdroje financování (vlastní příjmy, kraje, obce, soukromé zdroje) — předpoklad."
+          }
+        },
+        "prog-Z3408": {
+          "category": "vysoka",
+          "categoryReason": "Profil Štíhlý stát: dotační programy mají vysokou prioritu přezkumu.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dotační program není přímou zákonnou povinností (ověřit konkrétní zákonné vazby).",
+            "citizenImpactLow": "Dopad na příjemce dotací a jejich publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Jiné zdroje financování (vlastní příjmy, kraje, obce, soukromé zdroje) — předpoklad."
+          }
+        },
+        "prog-Z3407": {
+          "category": "vysoka",
+          "categoryReason": "Profil Štíhlý stát: dotační programy mají vysokou prioritu přezkumu.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dotační program není přímou zákonnou povinností (ověřit konkrétní zákonné vazby).",
+            "citizenImpactLow": "Dopad na příjemce dotací a jejich publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Jiné zdroje financování (vlastní příjmy, kraje, obce, soukromé zdroje) — předpoklad."
+          }
+        },
+        "prog-Z3410": {
+          "category": "vysoka",
+          "categoryReason": "Profil Štíhlý stát: dotační programy mají vysokou prioritu přezkumu.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dotační program není přímou zákonnou povinností (ověřit konkrétní zákonné vazby).",
+            "citizenImpactLow": "Dopad na příjemce dotací a jejich publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Jiné zdroje financování (vlastní příjmy, kraje, obce, soukromé zdroje) — předpoklad."
+          }
+        },
+        "prog-Z1506": {
+          "category": "vysoka",
+          "categoryReason": "Profil Štíhlý stát: dotační programy mají vysokou prioritu přezkumu.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dotační program není přímou zákonnou povinností (ověřit konkrétní zákonné vazby).",
+            "citizenImpactLow": "Dopad na příjemce dotací a jejich publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Jiné zdroje financování (vlastní příjmy, kraje, obce, soukromé zdroje) — předpoklad."
+          }
+        },
+        "prog-Z1509": {
+          "category": "vysoka",
+          "categoryReason": "Profil Štíhlý stát: dotační programy mají vysokou prioritu přezkumu.",
+          "scores": {
+            "legalNecessityLow": 4,
+            "citizenImpactLow": 3,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": 3
+          },
+          "explanations": {
+            "legalNecessityLow": "Dotační program není přímou zákonnou povinností (ověřit konkrétní zákonné vazby).",
+            "citizenImpactLow": "Dopad na příjemce dotací a jejich publikum.",
+            "duplication": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "poorResults": "Nedoloženo — bez auditu nebo analýzy nehodnoceno.",
+            "cheaperAlternative": "Jiné zdroje financování (vlastní příjmy, kraje, obce, soukromé zdroje) — předpoklad."
+          }
+        }
+      }
+    },
+    {
+      "id": "neutralni",
+      "name": "Neutrální",
+      "description": "Bez předvyplněných politických hodnocení. Uživatel hodnotí sám.",
+      "weights": {
+        "legalNecessityLow": 25,
+        "citizenImpactLow": 25,
+        "duplication": 20,
+        "poorResults": 15,
+        "cheaperAlternative": 15
+      },
+      "assessments": {
+        "kap-315": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-317": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-321": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-322": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-327": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-328": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-329": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-333": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-334": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-335": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-336": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-343": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-344": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-345": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-346": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-349": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-353": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-355": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-358": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-359": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-362": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-364": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-374": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-375": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-377": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-378": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "kap-381": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "org-desu": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "prog-Z3409": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "prog-Z3408": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "prog-Z3407": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "prog-Z3410": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "prog-Z1506": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        },
+        "prog-Z1509": {
+          "category": "nehodnoceno",
+          "categoryReason": "Neutrální režim: bez předvyplněných politických hodnocení.",
+          "scores": {
+            "legalNecessityLow": null,
+            "citizenImpactLow": null,
+            "duplication": null,
+            "poorResults": null,
+            "cheaperAlternative": null
+          },
+          "explanations": {
+            "legalNecessityLow": "Neutrální režim — nehodnoceno.",
+            "citizenImpactLow": "Neutrální režim — nehodnoceno.",
+            "duplication": "Neutrální režim — nehodnoceno.",
+            "poorResults": "Neutrální režim — nehodnoceno.",
+            "cheaperAlternative": "Neutrální režim — nehodnoceno."
+          }
+        }
+      }
+    }
+  ]
+}

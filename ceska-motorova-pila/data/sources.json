@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "id": "szu-2025-g",
+      "kind": "official",
+      "title": "Tabulková část k návrhu státního závěrečného účtu ČR za rok 2025 (MF ČR)",
+      "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf",
+      "used": "Tabulky 1, 7, 10, 11, 12 — sloupec „Skutečnost 2025“."
+    },
+    {
+      "id": "szu-2025-landing",
+      "kind": "official",
+      "title": "Vládní návrh státního závěrečného účtu ČR za rok 2025",
+      "url": "https://mf.gov.cz/cs/rozpoctova-politika/statni-rozpocet/plneni-statniho-rozpoctu/2025/vladni-navrh-statniho-zaverecneho-uctu-ceske-repub-63848",
+      "used": "Kontext dokumentu."
+    },
+    {
+      "id": "monitor",
+      "kind": "official",
+      "title": "MONITOR — otevřená data MF",
+      "url": "https://data.mf.gov.cz/topics/monitor",
+      "used": "Plánovaný budoucí zdroj úplného importu (zatím neimplementováno)."
+    },
+    {
+      "id": "zak-215-2026",
+      "kind": "legal",
+      "title": "Zákon č. 215/2026 Sb. (e-Sbírka)",
+      "url": "https://e-sbirka.gov.cz/sb/2026/215",
+      "used": "Případ DESÚ → Úřad rozvoje území ČR, čl. II."
+    },
+    {
+      "id": "zak-215-2026-zpl",
+      "kind": "legal",
+      "title": "Zákon č. 215/2026 Sb., čl. II (zakonyprolidi.cz)",
+      "url": "https://www.zakonyprolidi.cz/cs/2026-215#cl2",
+      "used": "Znění přechodných ustanovení."
+    },
+    {
+      "id": "sz-283-2021",
+      "kind": "legal",
+      "title": "Zákon č. 283/2021 Sb., stavební zákon, § 184",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283#p184",
+      "used": "Modelový kontrolní seznam stavebního archivu."
+    },
+    {
+      "id": "sr-500-2004",
+      "kind": "legal",
+      "title": "Zákon č. 500/2004 Sb., správní řád",
+      "url": "https://www.zakonyprolidi.cz/cs/2004-500",
+      "used": "Obecné náležitosti podání."
+    },
+    {
+      "id": "uzsvm-dislokace",
+      "kind": "official",
+      "title": "ÚZSVM — dislokace státního majetku",
+      "url": "https://www.uzsvm.gov.cz/dislokace",
+      "used": "Výchozí oficiální zdroj pro modul nemovitostí (konkrétní nemovitosti zatím neimportovány)."
+    },
+    {
+      "id": "zak-219-2000",
+      "kind": "legal",
+      "title": "Zákon č. 219/2000 Sb., o majetku ČR (§ 14, § 19b, § 22)",
+      "url": "https://www.zakonyprolidi.cz/cs/2000-219",
+      "used": "Právní rámec nakládání s nepotřebným majetkem."
+    }
+  ]
+}

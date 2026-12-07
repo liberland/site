@@ -1,0 +1,345 @@
+{
+  "kind": "synthetic",
+  "caseId": "DEMO-2026-001",
+  "title": "Novostavba rodinného domu — Vzorov u Demova (fiktivní)",
+  "assumptions": [
+    "Všechny osoby, firmy, pozemky a adresy jsou fiktivní. Nejde o skutečné osobní údaje.",
+    "Modelový případ: novostavba rodinného domu v zastavěném území, běžné řízení, stavebník je vlastníkem pozemku, bez EIA, bez výjimek.",
+    "Kontrolní seznam vychází z § 184 zákona č. 283/2021 Sb. ve znění dostupném 7. 12. 2026 (zakonyprolidi.cz). Nejde o univerzální kontrolní seznam pro všechna stavební řízení; požadavky závisejí na konkrétním záměru a časové verzi předpisu.",
+    "Výsledkem je příprava podkladů pro úředníka, nikoliv vydání rozhodnutí. Nic se nepodává žádnému správnímu orgánu."
+  ],
+  "legalSources": [
+    {
+      "label": "Zákon č. 283/2021 Sb., stavební zákon, § 184",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283#p184"
+    },
+    {
+      "label": "Zákon č. 500/2004 Sb., správní řád",
+      "url": "https://www.zakonyprolidi.cz/cs/2004-500"
+    }
+  ],
+  "documents": [
+    {
+      "id": "D01",
+      "type": "zadost",
+      "title": "Žádost o povolení záměru",
+      "date": "2026-10-05",
+      "issuer": "Demo Stavebník A (fiktivní osoba)",
+      "facts": {
+        "parcela": "1287/14",
+        "ku": "Vzorov u Demova (fiktivní)",
+        "stavebnik": "Demo Stavebník A (fiktivní osoba)"
+      },
+      "paragraphs": [
+        "Žádost o povolení záměru podle § 184 stavebního zákona č. 283/2021 Sb. Spisová značka DEMO-2026-001.",
+        "Stavebník: Demo Stavebník A (fiktivní osoba), adresa Fiktivní 12, Demov. Kontaktní e-mail: stavebnik@example.invalid.",
+        "Záměr: novostavba rodinného domu s jedním nadzemním podlažím a podkrovím, zastavěná plocha 142 m², na pozemku parc. č. 1287/14 v katastrálním území Vzorov u Demova (fiktivní).",
+        "Účel stavby: bydlení. Doba provádění: 18 měsíců od nabytí právní moci povolení. Nejde o dočasnou stavbu.",
+        "Napojení na technickou infrastrukturu: nová přípojka elektřiny ze sítě nízkého napětí, přípojka vodovodu a splaškové kanalizace do veřejné sítě.",
+        "Stavebník žádá o povolení v běžném řízení (nikoliv ve zrychleném řízení). Plánovací smlouva nebyla uzavřena.",
+        "Přílohy: dokumentace pro povolení záměru, doklad o vlastnictví pozemku, výpis z digitální technické mapy, vyjádření vlastníků technické infrastruktury."
+      ]
+    },
+    {
+      "id": "D02",
+      "type": "dokumentace",
+      "title": "Dokumentace pro povolení záměru (souhrnná technická zpráva)",
+      "date": "2026-09-20",
+      "issuer": "Ing. arch. Demo Projektant (fiktivní, autorizace DEMO-0000)",
+      "facts": {
+        "parcela": "1287/14",
+        "ku": "Vzorov u Demova (fiktivní)",
+        "zastavena_plocha": "142 m²"
+      },
+      "paragraphs": [
+        "Souhrnná technická zpráva k novostavbě rodinného domu na pozemku parc. č. 1287/14, k. ú. Vzorov u Demova (fiktivní).",
+        "Stavba je navržena jako zděná, nepodsklepená, se sedlovou střechou. Výška hřebene 8,4 m nad upraveným terénem. Zastavěná plocha 142 m².",
+        "Vzdálenost od hranic sousedních pozemků je nejméně 3,5 m. Odstavná stání: dvě na vlastním pozemku.",
+        "Elektroinstalace: nová přípojka NN z distribuční sítě, elektroměrový rozvaděč na hranici pozemku. Připojení podléhá podmínkám provozovatele distribuční soustavy.",
+        "Vodovod a kanalizace: přípojka vodovodu DN 32 a splašková kanalizace DN 150 do veřejného řadu. Dešťové vody budou zasakovány na pozemku.",
+        "Požárně bezpečnostní řešení: rodinný dům je samostatný požární úsek; odstupové vzdálenosti vyhovují."
+      ]
+    },
+    {
+      "id": "D03",
+      "type": "udaje-o-pozemku",
+      "title": "Údaje o pozemku (syntetický výpis z katastru)",
+      "date": "2026-09-02",
+      "issuer": "Syntetický zdroj — nejde o výpis z katastru nemovitostí",
+      "facts": {
+        "parcela": "1287/14",
+        "ku": "Vzorov u Demova (fiktivní)",
+        "vlastnik": "Demo Stavebník A (fiktivní osoba)",
+        "druh": "orná půda → zastavitelná plocha dle ÚP (fiktivní)"
+      },
+      "paragraphs": [
+        "Pozemek parc. č. 1287/14, katastrální území Vzorov u Demova (fiktivní), výměra 912 m², druh pozemku: zahrada.",
+        "Vlastník: Demo Stavebník A (fiktivní osoba), podíl 1/1. Omezení vlastnického práva: věcné břemeno vedení distribuční sítě elektřiny podél severní hranice.",
+        "Pozemek leží v zastavěném území obce podle územního plánu Demova (fiktivní)."
+      ]
+    },
+    {
+      "id": "D04",
+      "type": "pravo-k-pozemku",
+      "title": "Doklad o právu k pozemku (kupní smlouva — výtah)",
+      "date": "2025-06-14",
+      "issuer": "Fiktivní smluvní strany",
+      "facts": {
+        "parcela": "1287/14",
+        "ku": "Vzorov u Demova (fiktivní)",
+        "vlastnik": "Demo Stavebník A (fiktivní osoba)"
+      },
+      "paragraphs": [
+        "Kupní smlouva, kterou Demo Stavebník A (fiktivní osoba) jako kupující nabyl vlastnické právo k pozemku parc. č. 1287/14 v k. ú. Vzorov u Demova (fiktivní).",
+        "Vklad vlastnického práva byl povolen dne 30. 6. 2025 (fiktivní údaj). Kupní cena není pro řízení podstatná a je vynechána."
+      ]
+    },
+    {
+      "id": "D05",
+      "type": "predchozi-rozhodnuti",
+      "title": "Předchozí rozhodnutí o dělení pozemku",
+      "date": "2024-11-18",
+      "issuer": "Stavební úřad Demov (fiktivní)",
+      "facts": {
+        "parcela": "1287/14",
+        "ku": "Vzorov u Demova (fiktivní)"
+      },
+      "paragraphs": [
+        "Rozhodnutí o dělení pozemku: z původního pozemku parc. č. 1287/1 se oddělují pozemky parc. č. 1287/13 a 1287/14.",
+        "Podmínka: přístup k nově vzniklým pozemkům je zajištěn z místní komunikace parc. č. 2001.",
+        "Rozhodnutí nabylo právní moci dne 20. 12. 2024 (fiktivní údaj)."
+      ]
+    },
+    {
+      "id": "D06",
+      "type": "vypis-dtm",
+      "title": "Výpis z digitální technické mapy (syntetický)",
+      "date": "2026-09-10",
+      "issuer": "Syntetický výstup — nejde o skutečnou DTM",
+      "facts": {
+        "parcela": "1287/14",
+        "vlastnici_infrastruktury": "Demo Distribuce elektřiny, a.s.; Demo Vodárny a kanalizace, a.s."
+      },
+      "paragraphs": [
+        "V zájmovém území pozemku parc. č. 1287/14 jsou evidovány tyto sítě technické infrastruktury:",
+        "1) Distribuční síť elektřiny NN — vlastník Demo Distribuce elektřiny, a.s. (fiktivní).",
+        "2) Vodovodní řad a splašková kanalizace — vlastník Demo Vodárny a kanalizace, a.s. (fiktivní).",
+        "Plynovodní ani telekomunikační síť nejsou v zájmovém území evidovány."
+      ]
+    },
+    {
+      "id": "D07",
+      "type": "vyjadreni-vodovod",
+      "title": "Vyjádření vlastníka vodovodu a kanalizace",
+      "date": "2026-09-25",
+      "issuer": "Demo Vodárny a kanalizace, a.s. (fiktivní)",
+      "facts": {
+        "parcela": "1287/14",
+        "vlastnik_site": "Demo Vodárny a kanalizace, a.s."
+      },
+      "paragraphs": [
+        "K žádosti o vyjádření k napojení novostavby rodinného domu na pozemku parc. č. 1287/14: souhlasíme s napojením na vodovodní řad DN 100 a splaškovou kanalizaci DN 250.",
+        "Podmínky: přípojky budou provedeny odbornou firmou, před záhozem bude přizvána naše kontrola. Vyjádření platí 2 roky."
+      ]
+    }
+  ],
+  "pendingDocuments": [
+    {
+      "id": "D08",
+      "type": "vyjadreni-elektro",
+      "title": "Vyjádření vlastníka distribuční sítě elektřiny",
+      "date": "2026-11-02",
+      "issuer": "Demo Distribuce elektřiny, a.s. (fiktivní)",
+      "facts": {
+        "parcela": "1287/14",
+        "vlastnik_site": "Demo Distribuce elektřiny, a.s."
+      },
+      "paragraphs": [
+        "Vyjádření k připojení odběrného místa — novostavba rodinného domu, pozemek parc. č. 1287/14, k. ú. Vzorov u Demova (fiktivní).",
+        "S připojením souhlasíme. Rezervovaný příkon 3×25 A. Elektroměrový rozvaděč bude umístěn na hranici pozemku a přístupný z veřejného prostranství.",
+        "V ochranném pásmu stávajícího vedení NN podél severní hranice nelze umisťovat stavby ani vysazovat stromy. Vyjádření platí 1 rok."
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "id": "C1",
+      "label": "Žádost se základními údaji o záměru a pozemku",
+      "basis": "§ 184 odst. 1 písm. a), b) SZ",
+      "docType": "zadost",
+      "kind": "document"
+    },
+    {
+      "id": "C2",
+      "label": "Dokumentace pro povolení záměru",
+      "basis": "§ 184 odst. 2 písm. a) SZ",
+      "docType": "dokumentace",
+      "kind": "document"
+    },
+    {
+      "id": "C3",
+      "label": "Souhlas vlastníka pozemku",
+      "basis": "§ 184 odst. 2 písm. c) SZ",
+      "docType": null,
+      "kind": "not-required",
+      "reason": "Model: stavebník je vlastníkem pozemku (doloženo dokladem o právu k pozemku). Úředník ověří."
+    },
+    {
+      "id": "C4",
+      "label": "Doklad o právu k pozemku",
+      "basis": "Modelový podklad k ověření vlastnictví (srov. § 184 odst. 2 písm. c) SZ)",
+      "docType": "pravo-k-pozemku",
+      "kind": "document"
+    },
+    {
+      "id": "C5",
+      "label": "Vyjádření vlastníků technické infrastruktury uvedených v DTM",
+      "basis": "§ 184 odst. 2 písm. f) SZ",
+      "docType": null,
+      "kind": "infrastructure"
+    },
+    {
+      "id": "C6",
+      "label": "Vyjádření či závazná stanoviska dotčených orgánů",
+      "basis": "§ 184 odst. 2 písm. e) SZ",
+      "docType": null,
+      "kind": "human",
+      "reason": "Model předpokládá, že samostatné stanovisko není vyžadováno. Musí posoudit úředník podle konkrétního záměru."
+    },
+    {
+      "id": "C7",
+      "label": "Plánovací smlouva, souhlas účastníků (zrychlené řízení), EIA, výjimky",
+      "basis": "§ 184 odst. 2 písm. b), d), g), h) SZ",
+      "docType": null,
+      "kind": "not-required",
+      "reason": "Model: plánovací smlouva nebyla uzavřena, běžné řízení, záměr nepodléhá EIA, výjimky se nežádají."
+    },
+    {
+      "id": "C8",
+      "label": "Shoda parcelního čísla ve všech podkladech",
+      "basis": "Kontrola konzistence (pravidlo aplikace)",
+      "docType": null,
+      "kind": "consistency",
+      "fact": "parcela"
+    },
+    {
+      "id": "C9",
+      "label": "Shoda stavebníka a vlastníka pozemku",
+      "basis": "Kontrola konzistence (pravidlo aplikace)",
+      "docType": null,
+      "kind": "owner-match"
+    }
+  ],
+  "humanReview": [
+    "Soulad záměru s územním plánem a cíli a úkoly územního plánování.",
+    "Odborné posouzení dokumentace (požadavky na výstavbu, odstupy, požární bezpečnost).",
+    "Ověření oprávnění projektanta (autorizace) a úplnosti dokumentace podle prováděcí vyhlášky.",
+    "Zda záměr nevyžaduje stanovisko dotčeného orgánu (ochrana ZPF, památková péče, hygiena apod.).",
+    "Okruh účastníků řízení a doručování.",
+    "Platnost a podmínky jednotlivých vyjádření.",
+    "Vydání rozhodnutí — výhradně odpovědnost úřední osoby."
+  ],
+  "synonyms": [
+    [
+      "pozemek",
+      "parcela",
+      "parc"
+    ],
+    [
+      "vlastnik",
+      "majitel"
+    ],
+    [
+      "elektrina",
+      "elektro",
+      "proud",
+      "distribuce",
+      "nn",
+      "elektricka",
+      "pripojka elektriny"
+    ],
+    [
+      "sit",
+      "infrastruktura",
+      "rozvod",
+      "vedeni"
+    ],
+    [
+      "dokumentace",
+      "projekt",
+      "vykres",
+      "technicka zprava"
+    ],
+    [
+      "kanalizace",
+      "splaskova",
+      "odpad"
+    ],
+    [
+      "vodovod",
+      "voda"
+    ],
+    [
+      "stavebnik",
+      "zadatel",
+      "investor"
+    ],
+    [
+      "dum",
+      "stavba",
+      "budova",
+      "rodinny"
+    ],
+    [
+      "rozhodnuti",
+      "povoleni"
+    ],
+    [
+      "vyjadreni",
+      "stanovisko",
+      "souhlas"
+    ],
+    [
+      "smlouva",
+      "kupni"
+    ]
+  ],
+  "exampleQueries": [
+    "Kde je vyjádření k elektřině?",
+    "Kdo je vlastníkem pozemku?",
+    "dělení pozemku",
+    "přípojka vody a kanalizace",
+    "výška hřebene"
+  ],
+  "intentRules": [
+    {
+      "id": "vlastnictvi",
+      "pattern": "vlastn|majitel|komu patri",
+      "alsoRequires": "pozem|parcel",
+      "boostTypes": [
+        "udaje-o-pozemku",
+        "pravo-k-pozemku"
+      ],
+      "explanation": "Dotaz na vlastnictví pozemku → přednost mají údaje o pozemku a doklad o právu k pozemku."
+    },
+    {
+      "id": "elektro",
+      "pattern": "elektr|proud|distribuc",
+      "alsoRequires": "",
+      "boostTypes": [
+        "vyjadreni-elektro",
+        "vypis-dtm"
+      ],
+      "explanation": "Dotaz na elektřinu → přednost má vyjádření distributora a výpis z DTM."
+    },
+    {
+      "id": "voda",
+      "pattern": "vod|kanaliz",
+      "alsoRequires": "",
+      "boostTypes": [
+        "vyjadreni-vodovod"
+      ],
+      "explanation": "Dotaz na vodu či kanalizaci → přednost má vyjádření vodáren."
+    }
+  ]
+}

@@ -1,0 +1,1355 @@
+{
+  "chapters": [
+    {
+      "id": "plat-315",
+      "referenceYear": 2025,
+      "chapterCode": 315,
+      "name": "Platy a OPPP v OSS — kapitola 315",
+      "amount": 1287381340,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-315",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-317",
+      "referenceYear": 2025,
+      "chapterCode": 317,
+      "name": "Platy a OPPP v OSS — kapitola 317",
+      "amount": 659703896,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-317",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-321",
+      "referenceYear": 2025,
+      "chapterCode": 321,
+      "name": "Platy a OPPP v OSS — kapitola 321",
+      "amount": 62961564,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-321",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-322",
+      "referenceYear": 2025,
+      "chapterCode": 322,
+      "name": "Platy a OPPP v OSS — kapitola 322",
+      "amount": 1154395097,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-322",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-327",
+      "referenceYear": 2025,
+      "chapterCode": 327,
+      "name": "Platy a OPPP v OSS — kapitola 327",
+      "amount": 713603096,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-327",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-328",
+      "referenceYear": 2025,
+      "chapterCode": 328,
+      "name": "Platy a OPPP v OSS — kapitola 328",
+      "amount": 345236633,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-328",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-329",
+      "referenceYear": 2025,
+      "chapterCode": 329,
+      "name": "Platy a OPPP v OSS — kapitola 329",
+      "amount": 2968764235,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-329",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-333",
+      "referenceYear": 2025,
+      "chapterCode": 333,
+      "name": "Platy a OPPP v OSS — kapitola 333",
+      "amount": 1195827120,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-333",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-334",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "name": "Platy a OPPP v OSS — kapitola 334",
+      "amount": 205779440,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-334",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-335",
+      "referenceYear": 2025,
+      "chapterCode": 335,
+      "name": "Platy a OPPP v OSS — kapitola 335",
+      "amount": 2074869889,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-335",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-336",
+      "referenceYear": 2025,
+      "chapterCode": 336,
+      "name": "Platy a OPPP v OSS — kapitola 336",
+      "amount": 22123676769,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-336",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-343",
+      "referenceYear": 2025,
+      "chapterCode": 343,
+      "name": "Platy a OPPP v OSS — kapitola 343",
+      "amount": 75964798,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-343",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-344",
+      "referenceYear": 2025,
+      "chapterCode": 344,
+      "name": "Platy a OPPP v OSS — kapitola 344",
+      "amount": 125879532,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-344",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-345",
+      "referenceYear": 2025,
+      "chapterCode": 345,
+      "name": "Platy a OPPP v OSS — kapitola 345",
+      "amount": 762960812,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-345",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-346",
+      "referenceYear": 2025,
+      "chapterCode": 346,
+      "name": "Platy a OPPP v OSS — kapitola 346",
+      "amount": 2467872649,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-346",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-349",
+      "referenceYear": 2025,
+      "chapterCode": 349,
+      "name": "Platy a OPPP v OSS — kapitola 349",
+      "amount": 187500869,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-349",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-353",
+      "referenceYear": 2025,
+      "chapterCode": 353,
+      "name": "Platy a OPPP v OSS — kapitola 353",
+      "amount": 178842968,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-353",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-355",
+      "referenceYear": 2025,
+      "chapterCode": 355,
+      "name": "Platy a OPPP v OSS — kapitola 355",
+      "amount": 129797115,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-355",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-358",
+      "referenceYear": 2025,
+      "chapterCode": 358,
+      "name": "Platy a OPPP v OSS — kapitola 358",
+      "amount": 138829583,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-358",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-359",
+      "referenceYear": 2025,
+      "chapterCode": 359,
+      "name": "Platy a OPPP v OSS — kapitola 359",
+      "amount": 15562806,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-359",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-362",
+      "referenceYear": 2025,
+      "chapterCode": 362,
+      "name": "Platy a OPPP v OSS — kapitola 362",
+      "amount": 56777628,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-362",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-364",
+      "referenceYear": 2025,
+      "chapterCode": 364,
+      "name": "Platy a OPPP v OSS — kapitola 364",
+      "amount": 284357859,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-364",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-374",
+      "referenceYear": 2025,
+      "chapterCode": 374,
+      "name": "Platy a OPPP v OSS — kapitola 374",
+      "amount": 218663897,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-374",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-375",
+      "referenceYear": 2025,
+      "chapterCode": 375,
+      "name": "Platy a OPPP v OSS — kapitola 375",
+      "amount": 165650329,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-375",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-377",
+      "referenceYear": 2025,
+      "chapterCode": 377,
+      "name": "Platy a OPPP v OSS — kapitola 377",
+      "amount": 103230528,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-377",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-378",
+      "referenceYear": 2025,
+      "chapterCode": 378,
+      "name": "Platy a OPPP v OSS — kapitola 378",
+      "amount": 259017236,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-378",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    },
+    {
+      "id": "plat-381",
+      "referenceYear": 2025,
+      "chapterCode": 381,
+      "name": "Platy a OPPP v OSS — kapitola 381",
+      "amount": 384145688,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "kap-381",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=48",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a ostatní platby za provedenou práci v OSS celkem",
+        "page": 48,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Pouze platy a ostatní platby za provedenou práci v organizačních složkách státu.",
+        "Nezahrnuje povinné pojistné placené zaměstnavatelem ani zaměstnance příspěvkových organizací."
+      ]
+    }
+  ],
+  "orgUnits": [
+    {
+      "id": "org-desu",
+      "referenceYear": 2025,
+      "chapterCode": 327,
+      "name": "Dopravní a energetický stavební úřad",
+      "amount": 74593317,
+      "unit": "CZK",
+      "kind": "official",
+      "expenditureType": "platy-oppp-oss",
+      "parentId": "plat-327",
+      "isAggregate": false,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=44",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 11: Platy a OPPP v jednotlivých organizačních složkách státu",
+        "page": 44,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Celé Kč.",
+      "limitations": [
+        "Součást platů kapitoly 327; nepřičítat k nim podruhé."
+      ]
+    }
+  ],
+  "employees": [
+    {
+      "id": "zam-315",
+      "referenceYear": 2025,
+      "chapterCode": 315,
+      "name": "Počet zaměstnanců OSS — kapitola 315",
+      "amount": 1926,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-315",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-317",
+      "referenceYear": 2025,
+      "chapterCode": 317,
+      "name": "Počet zaměstnanců OSS — kapitola 317",
+      "amount": 815,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-317",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-321",
+      "referenceYear": 2025,
+      "chapterCode": 321,
+      "name": "Počet zaměstnanců OSS — kapitola 321",
+      "amount": 60,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-321",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-322",
+      "referenceYear": 2025,
+      "chapterCode": 322,
+      "name": "Počet zaměstnanců OSS — kapitola 322",
+      "amount": 1622,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-322",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-327",
+      "referenceYear": 2025,
+      "chapterCode": 327,
+      "name": "Počet zaměstnanců OSS — kapitola 327",
+      "amount": 910,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-327",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-328",
+      "referenceYear": 2025,
+      "chapterCode": 328,
+      "name": "Počet zaměstnanců OSS — kapitola 328",
+      "amount": 523,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-328",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-329",
+      "referenceYear": 2025,
+      "chapterCode": 329,
+      "name": "Počet zaměstnanců OSS — kapitola 329",
+      "amount": 5082,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-329",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-333",
+      "referenceYear": 2025,
+      "chapterCode": 333,
+      "name": "Počet zaměstnanců OSS — kapitola 333",
+      "amount": 1599,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-333",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-334",
+      "referenceYear": 2025,
+      "chapterCode": 334,
+      "name": "Počet zaměstnanců OSS — kapitola 334",
+      "amount": 267,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-334",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-335",
+      "referenceYear": 2025,
+      "chapterCode": 335,
+      "name": "Počet zaměstnanců OSS — kapitola 335",
+      "amount": 3228,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-335",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-336",
+      "referenceYear": 2025,
+      "chapterCode": 336,
+      "name": "Počet zaměstnanců OSS — kapitola 336",
+      "amount": 23133,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-336",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-343",
+      "referenceYear": 2025,
+      "chapterCode": 343,
+      "name": "Počet zaměstnanců OSS — kapitola 343",
+      "amount": 106,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-343",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-344",
+      "referenceYear": 2025,
+      "chapterCode": 344,
+      "name": "Počet zaměstnanců OSS — kapitola 344",
+      "amount": 188,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-344",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-345",
+      "referenceYear": 2025,
+      "chapterCode": 345,
+      "name": "Počet zaměstnanců OSS — kapitola 345",
+      "amount": 1222,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-345",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-346",
+      "referenceYear": 2025,
+      "chapterCode": 346,
+      "name": "Počet zaměstnanců OSS — kapitola 346",
+      "amount": 4612,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-346",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-349",
+      "referenceYear": 2025,
+      "chapterCode": 349,
+      "name": "Počet zaměstnanců OSS — kapitola 349",
+      "amount": 255,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-349",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-353",
+      "referenceYear": 2025,
+      "chapterCode": 353,
+      "name": "Počet zaměstnanců OSS — kapitola 353",
+      "amount": 247,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-353",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-355",
+      "referenceYear": 2025,
+      "chapterCode": 355,
+      "name": "Počet zaměstnanců OSS — kapitola 355",
+      "amount": 242,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-355",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-358",
+      "referenceYear": 2025,
+      "chapterCode": 358,
+      "name": "Počet zaměstnanců OSS — kapitola 358",
+      "amount": 125,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-358",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-359",
+      "referenceYear": 2025,
+      "chapterCode": 359,
+      "name": "Počet zaměstnanců OSS — kapitola 359",
+      "amount": 12,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-359",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-362",
+      "referenceYear": 2025,
+      "chapterCode": 362,
+      "name": "Počet zaměstnanců OSS — kapitola 362",
+      "amount": 72,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-362",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-364",
+      "referenceYear": 2025,
+      "chapterCode": 364,
+      "name": "Počet zaměstnanců OSS — kapitola 364",
+      "amount": 269,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-364",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-374",
+      "referenceYear": 2025,
+      "chapterCode": 374,
+      "name": "Počet zaměstnanců OSS — kapitola 374",
+      "amount": 376,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-374",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-375",
+      "referenceYear": 2025,
+      "chapterCode": 375,
+      "name": "Počet zaměstnanců OSS — kapitola 375",
+      "amount": 205,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-375",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-377",
+      "referenceYear": 2025,
+      "chapterCode": 377,
+      "name": "Počet zaměstnanců OSS — kapitola 377",
+      "amount": 144,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-377",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-378",
+      "referenceYear": 2025,
+      "chapterCode": 378,
+      "name": "Počet zaměstnanců OSS — kapitola 378",
+      "amount": 365,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-378",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    },
+    {
+      "id": "zam-381",
+      "referenceYear": 2025,
+      "chapterCode": 381,
+      "name": "Počet zaměstnanců OSS — kapitola 381",
+      "amount": 436,
+      "unit": "osoby",
+      "kind": "official",
+      "expenditureType": "pocet-zamestnancu-oss",
+      "parentId": "kap-381",
+      "isAggregate": true,
+      "source": {
+        "url": "https://mf.gov.cz/assets/attachments/2026-04-30_G-Tabulkova-cast.pdf#page=40",
+        "document": "Tabulková část k návrhu státního závěrečného účtu České republiky za rok 2025 (MF ČR, 30. 4. 2026)",
+        "table": "Tabulka č. 10: Počet zaměstnanců v organizačních složkách státu celkem",
+        "page": 40,
+        "column": "Skutečnost 2025"
+      },
+      "verification": "overeno-importem",
+      "precision": "Počet zaměstnanců tak, jak je uveden v tabulce (zaokrouhleno na celé osoby).",
+      "limitations": [
+        "Pouze organizační složky státu; nezahrnuje příspěvkové organizace."
+      ]
+    }
+  ]
+}
