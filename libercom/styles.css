@@ -98,17 +98,52 @@ h1, h2, p { margin: 0; }
 .btn-light:hover { transform: translateY(-1px); background: #fff; }
 
 .plan-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: auto; }
-.btn-plan { min-height: 92px; flex-wrap: wrap; column-gap: .4em; row-gap: 2px; align-content: center; }
-.plan-size { width: 100%; font: 500 1.9rem/1 var(--serif); }
-.plan-days { font-size: .9375rem; font-weight: 600; opacity: .75; }
-.btn-plan .icon { width: .95em; height: .95em; opacity: .75; }
+.btn-plan { min-height: 120px; flex-wrap: wrap; column-gap: .4em; row-gap: 4px; align-content: center; padding-block: 16px; }
+.plan-size { width: 100%; font: 500 2rem/1 var(--serif); }
+.plan-price { width: 100%; font: 600 1.375rem/1.1 var(--sans); letter-spacing: -.01em; }
+.plan-days { font-size: .875rem; font-weight: 600; opacity: .7; }
+.btn-plan .icon { width: .9em; height: .9em; opacity: .7; }
+.price-note { margin-top: 14px; color: var(--faint); font-size: .8125rem; text-align: center; }
 
 .pill { display: inline-flex; padding: .3em .7em; border-radius: 999px; margin-right: .4em; color: var(--gold-soft); background: rgba(226, 194, 107, .12); border: 1px solid var(--gold-line); font: 600 .75rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; }
 .soon { margin-top: auto; padding: 20px; border: 1px solid var(--line); border-radius: 18px; color: var(--muted); }
 
-.device-note { padding-block: 8px 56px; text-align: center; color: var(--faint); font-size: .9375rem; }
+.device-note { padding-block: 4px 48px; text-align: center; color: var(--faint); font-size: .9375rem; }
 .noscript-note { grid-column: 1 / -1; padding: 16px 20px; border: 1px solid var(--gold-line); border-radius: 14px; text-align: center; color: var(--muted); }
 .noscript-note a { color: var(--gold-soft); }
+
+/* Panel — Atli's plan finder */
+.panel { padding-bottom: 64px; }
+.panel-head { display: flex; align-items: center; gap: 16px; max-width: 980px; margin: 0 auto 22px; }
+.panel-head .option-num { position: static; flex: none; }
+.panel-title { font: 500 clamp(1.5rem, 2.6vw, 1.9rem)/1.15 var(--serif); color: #fff; }
+.panel-lede { margin-top: 4px; color: var(--muted); }
+.widget-frame {
+  position: relative; max-width: 980px; margin-inline: auto; min-height: 420px;
+  padding: clamp(6px, 1.4vw, 14px); border-radius: 26px; background: #fff;
+  box-shadow: 0 0 0 1px var(--gold-line), 0 50px 100px -40px rgba(0, 0, 0, .75);
+}
+.widget-mount { position: relative; z-index: 1; border-radius: 20px; overflow: hidden; }
+.widget-mount iframe { max-width: 100%; }
+.widget-skeleton { position: absolute; inset: clamp(6px, 1.4vw, 14px); z-index: 0; display: grid; align-content: start; gap: 14px; padding: 24px; }
+.widget-frame[data-state="ready"] .widget-skeleton,
+.widget-frame[data-state="failed"] .widget-skeleton,
+.widget-frame[data-state="failed"] .widget-mount { display: none; }
+.sk { display: block; height: 56px; border-radius: 12px; background: #eef2f6; }
+.sk-search { height: 52px; }
+.sk-tabs { height: 38px; width: 60%; }
+.sk.short { width: 70%; }
+@media (prefers-reduced-motion: no-preference) {
+  .sk { background: linear-gradient(90deg, #eef2f6 0%, #f7f9fb 40%, #eef2f6 80%); background-size: 200% 100%; animation: shimmer 1.6s linear infinite; }
+}
+@keyframes shimmer { to { background-position: -200% 0; } }
+.widget-fallback { position: relative; z-index: 2; display: grid; justify-items: center; gap: 10px; padding: 48px 24px; text-align: center; color: #0b1f2a; }
+.fallback-title { font: 500 1.375rem/1.3 var(--serif); }
+.fallback-text { color: #3c5566; max-width: 30em; }
+.widget-fallback .btn { width: auto; margin-top: 10px; min-height: 60px; }
+.widget-fallback :focus-visible { outline-color: #17305a; }
+.btn-navy { color: #fff; background: var(--navy-800); }
+.btn-navy:hover { background: #17305a; }
 
 /* Footer */
 .site-footer { padding-block: 36px 32px; border-top: 1px solid var(--line); background: var(--navy-950); }
@@ -120,6 +155,7 @@ h1, h2, p { margin: 0; }
 
 @media (max-width: 760px) {
   .options { grid-template-columns: 1fr; }
+  .widget-frame { min-height: 380px; margin-inline: calc(var(--gutter) * -0.5); }
   .header-inner { height: 64px; }
   .header-partner span { display: none; }
 }

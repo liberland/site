@@ -1,11 +1,13 @@
 # LiberCom — Liberland mobile data, in partnership with Atli
 
-One page, two options, big buttons:
+One page, three numbered parts, big buttons:
 
-1. **1 GB free, worldwide** for Liberland citizens and e-residents. They sign in to Atli with the same email
+1. **Global plan** for everyone: a **30 GB ($64.99)** and a **50 GB ($99.99)** button, each valid 365 days in 113
+   countries and territories. Each opens Atli's checkout with that plan selected.
+2. **1 GB free, worldwide** for Liberland citizens and e-residents. They sign in to Atli with the same email
    address they use on liberland.org.
-2. **Global plan** for everyone: a **30 GB** and a **50 GB** button, each valid 365 days in 113 countries and
-   territories. Each opens Atli's checkout with that plan selected.
+3. **The panel**: Atli's embedded plan finder, for local and regional plans. A link to heyatli.com replaces it if
+   it does not load.
 
 LiberCom is a gateway, not a network operator: sign-in, checkout, eSIM delivery and support are Atli's. The page
 collects nothing.
@@ -28,21 +30,37 @@ All codes, links and plan ids live in `config.js`. A test fails if one is copied
 | `freeData.dataGb` | `1` | "1 GB" in the heading and button |
 | `globalPlan.purchaseUrl` | `https://heyatli.com/my/purchase` | Atli's checkout |
 | `globalPlan.code` | `LIBERLANDGLOBAL` | Added to each plan button as `&referral=` |
-| `globalPlan.plans` | 30 GB and 50 GB, 365 days | One big button each: `purchaseUrl?destination=<id>&referral=<code>` |
+| `globalPlan.plans` | 30 GB $64.99, 50 GB $99.99, 365 days | One big button each, with its price: `purchaseUrl?destination=<id>&referral=<code>` |
+| `globalPlan.currency`, `pricesCheckedOn` | `USD`, `2026-12-07` | Price format, and when the prices were last checked |
 | `globalPlan.destinations` | `113` | "One eSIM for 113 countries and territories" |
+| `widget.enabled` | `true` | `false` removes the panel (and never loads Atli's script) |
+| `widget.scriptUrl`, `widget.cssUrl` | `embed.heyatli.com/embed.js`, `/themes/liberty.css` | The panel's loader and Atli's "Liberty" theme |
+| `widget.referral` | `LIBERLAND` | The panel's referral code, also used on its fallback link |
+| `widget.fallbackAfterMs` | `15000` | How long the panel may stay silent on screen before the fallback link shows |
 | `brand.*` | LiberCom, Atli, footer URLs | Wordmark and footer links |
 | `site.canonicalUrl` | `null` | Set when libercom.ll.land serves this site |
 
-To add a plan (Atli also sells 15 GB and 200 GB for 365 days), copy its id from the "Buy" link on
-heyatli.com/esim-global-plus (`/my/purchase?destination=<id>`) into `globalPlan.plans`.
+To add a plan (Atli also sells 15 GB for $54.99 and 200 GB for $259.99, both 365 days), copy its id from the
+"Buy" link on heyatli.com/esim-global-plus (`/my/purchase?destination=<id>`) into `globalPlan.plans`.
+
+### Prices
+
+The prices are typed into `config.js`, so they go stale if Atli changes them. `npm test` includes a live check
+that compares every configured plan's id, size, validity, price and currency with the JSON-LD on
+heyatli.com/esim-global-plus. Run it before editing prices, and after Atli announces a change.
 
 ## What was checked (7 Dec 2026)
+
+- **Prices:** heyatli.com lists Global Plus 30 GB · 365 days at **$64.99** and 50 GB · 365 days at **$99.99**. The
+  page labels them "as listed by Atli" and says checkout shows the final price.
+- **Panel:** the real `embed.js` loads once and mounts one iframe with `referral=LIBERLAND` and the Liberty theme.
+  It renders Atli's plan list with the `LIBERLAND` banner and fits phone widths.
 
 - **Plan buttons:** both links answer 200. In a browser they open Atli's checkout with "Global Plus 30 GB · 365d"
   or "50 GB · 365d" selected and the `LIBERLANDGLOBAL` code attached. No purchase was made.
 - **Discount:** the checkout showed the full list price before an email was entered, and heyatli.com now records
-  `LIBERLANDGLOBAL` as a *referral*. On 25 Nov it recorded it as a *voucher*. So the page no longer promises a
-  discount or shows a price.
+  `LIBERLANDGLOBAL` as a *referral*. On 25 Nov it recorded it as a *voucher*. So the page shows list prices and
+  promises no discount.
 - **Free 1 GB:** `https://heyatli.com/my/esims?referral=LIBERLAND` answers 200 and shows Atli's sign-in. Whether
   the 1 GB appears after signing in with a liberland.org email could not be tested: that needs a real citizen or
   e-resident account. Atli has no Liberland-specific page (`/liberland`, `/redeem`, `/claim` and similar are 404).
@@ -55,7 +73,7 @@ heyatli.com/esim-global-plus (`/my/purchase?destination=<id>`) into `globalPlan.
 | `assets/atli-logo-on-dark.svg` | Atli media kit (atlitravel.notion.site), "Atli Horizontal - Light.svg", unmodified |
 | `assets/fonts/*` | Playfair Display and Archivo (SIL OFL 1.1) |
 
-The page makes no third-party requests.
+Apart from the panel (Atli's script and iframe), the page makes no third-party requests.
 
 ## Run and test
 
@@ -66,8 +84,10 @@ npm install && npm test   # Playwright, desktop + Pixel 7
 ```
 
 `tests/server.js` behaves like GitHub Pages: `/mobile` redirects to `/mobile/`, and missing files return 404. The
-tests check the exact URLs of all three buttons, the "Coming soon" states, both base paths, the button sizes,
-keyboard order, overflow, and an axe accessibility audit.
+tests check the order of the three parts, the exact URLs and prices of all three buttons, the "Coming soon"
+states, the panel (real, blocked, silent, switched off), both base paths, the button sizes, keyboard order,
+overflow, an axe accessibility audit, and the live price check. `OFFLINE=1 npm test` skips the two networked
+tests.
 
 ## Deployment
 

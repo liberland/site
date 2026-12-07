@@ -2,7 +2,8 @@
  * LiberCom page behaviour. Reads window.LIBERCOM_CONFIG (config.js) and:
  *   1. fills every [data-bind] with a config value and every [data-href] with a link,
  *   2. points the free-data button at Atli, or shows "Coming soon" if it is off,
- *   3. builds one big button per Global Plus plan.
+ *   3. builds one big button per Global Plus plan, with its price,
+ *   4. loads Atli's plan finder ("the panel") once, with a fallback link.
  * No framework, no build step, ES5 so it parses everywhere.
  */
 (function () {
@@ -69,7 +70,7 @@
     document.head.appendChild(link);
   }
 
-  /* ---- 2. Option 1: free data -------------------------------------------- */
+  /* ---- 2. Option 2: free data -------------------------------------------- */
 
   var freeUrl = free.enabled === true ? withParams(httpsUrl(free.url), [['referral', free.referral]]) : null;
   var freeCard = document.querySelector('[data-free]');
@@ -83,7 +84,16 @@
   });
   each('[data-free-soon]', function (el) { el.hidden = !!freeUrl; });
 
-  /* ---- 3. Option 2: one button per plan ---------------------------------- */
+  /* ---- 3. Option 1: one button per plan, with its price ----------------- */
+
+  function formatPrice(amount, currency) {
+    if (typeof amount !== 'number' || !isFinite(amount) || !currency) return '';
+    try {
+      return new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(amount);
+    } catch (e) {
+      return currency + ' ' + amount.toFixed(2);
+    }
+  }
 
   var purchaseUrl = httpsUrl(global.purchaseUrl);
   var plans = global.plans || [];
@@ -107,13 +117,102 @@
       var size = document.createElement('span');
       size.className = 'plan-size';
       size.textContent = plan.dataGb + ' GB';
+      a.appendChild(size);
+      var price = formatPrice(plan.price, global.currency);
+      if (price) {
+        var cost = document.createElement('span');
+        cost.className = 'plan-price';
+        cost.textContent = price;
+        a.appendChild(cost);
+      }
       var days = document.createElement('span');
       days.className = 'plan-days';
       days.textContent = plan.days ? plan.days + ' days' : '';
-      a.appendChild(size);
       a.appendChild(days);
       a.insertAdjacentHTML('beforeend', '<svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><path d="M7 13 13 7m0 0H8m5 0v5"/></svg>');
       box.appendChild(a);
     }
   });
+
+  each('[data-price-note]', function (el) {
+    var any = false;
+    for (var i = 0; i < plans.length; i++) if (formatPrice(plans[i].price, global.currency)) any = true;
+    el.hidden = !any;
+  });
+
+  /* ---- 4. The panel: Atli's plan finder ---------------------------------- */
+
+  var widget = config.widget || {};
+  var section = document.querySelector('[data-widget-section]');
+  var frame = document.querySelector('[data-widget-frame]');
+  var fallback = document.querySelector('[data-widget-fallback]');
+  var status = document.querySelector('[data-widget-status]');
+  var scriptUrl = httpsUrl(widget.scriptUrl);
+
+  each('[data-widget-link]', function (el) {
+    var href = withParams(httpsUrl(brand.partnerUrl) || 'https://heyatli.com/', [['referral', widget.referral]]);
+    if (href) el.setAttribute('href', href);
+  });
+
+  function setWidgetState(state) {
+    if (!frame || frame.getAttribute('data-state') === 'ready') return;
+    frame.setAttribute('data-state', state);
+    if (fallback) fallback.hidden = state !== 'failed';
+    if (status && state === 'ready') status.textContent = 'eSIM plans loaded.';
+    if (status && state === 'failed') status.textContent = 'The plan finder could not be loaded. A link to Atli’s website is shown instead.';
+  }
+
+  function mountWidget() {
+    if (!frame) return;
+    if (!scriptUrl) { setWidgetState('failed'); return; }
+
+    // The frame posts 'atli:resize' once it has rendered: our "it works" signal.
+    var origin = new URL(scriptUrl).origin;
+    window.addEventListener('message', function (event) {
+      if (event.origin !== origin) return;
+      var data = event.data;
+      if (data && typeof data === 'object' && data.type === 'atli:resize') setWidgetState('ready');
+    });
+
+    // Load once, even if this file were somehow included twice.
+    if (window.HeyAtli || document.querySelector('script[data-atli-widget]')) return;
+
+    var script = document.createElement('script');
+    script.src = scriptUrl;
+    script.async = true;
+    script.setAttribute('data-atli-widget', '');
+    script.setAttribute('data-target', '#atli-esim-widget');
+    script.setAttribute('data-title', 'Atli eSIM plans by destination');
+    if (widget.theme) script.setAttribute('data-theme', widget.theme);
+    if (widget.themePriority) script.setAttribute('data-theme-priority', widget.themePriority);
+    if (widget.referral) script.setAttribute('data-referral', widget.referral);
+    var cssUrl = httpsUrl(widget.cssUrl);
+    if (cssUrl) script.setAttribute('data-css', cssUrl);
+    script.onerror = function () { setWidgetState('failed'); };
+    document.body.appendChild(script);
+
+    // The iframe is lazy, so the clock only starts once the panel is near the screen.
+    var wait = Number(widget.fallbackAfterMs) || 15000;
+    function startClock() {
+      setTimeout(function () {
+        if (frame.getAttribute('data-state') !== 'ready') setWidgetState('failed');
+      }, wait);
+    }
+    if ('IntersectionObserver' in window) {
+      var seen = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) { seen.disconnect(); startClock(); return; }
+        }
+      }, { rootMargin: '200px 0px' });
+      seen.observe(frame);
+    } else {
+      startClock();
+    }
+  }
+
+  if (widget.enabled === false) {
+    if (section && section.parentNode) section.parentNode.removeChild(section);
+  } else {
+    mountWidget();
+  }
 })();
