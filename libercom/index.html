@@ -20,6 +20,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/playfair-display-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://embed.heyatli.com">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.className = 'js';</script>
 <script src="config.js" defer></script>
@@ -44,7 +45,7 @@
 <main>
   <section class="intro container" aria-labelledby="title">
     <h1 id="title" class="title">Stay connected. <em>Wherever freedom takes&nbsp;you.</em></h1>
-    <p class="lede">Mobile data on an eSIM, in partnership with Atli. Pick one of two options.</p>
+    <p class="lede">Mobile data on an eSIM, in partnership with Atli. Choose a global plan, claim your free data, or find a plan for any destination.</p>
   </section>
 
   <section class="container options" id="options" aria-label="Options">
@@ -53,9 +54,21 @@
         <a href="https://heyatli.com/" rel="noopener noreferrer">heyatli.com</a>.</p>
     </noscript>
 
-    <!-- Option 1 -->
-    <article class="option option-free needs-js" id="free" aria-labelledby="free-title" data-free data-state="available">
+    <!-- Option 1 — global plan, with prices -->
+    <article class="option option-global needs-js" id="global" aria-labelledby="global-title">
       <p class="option-num">1</p>
+      <p class="option-for">For everyone</p>
+      <h2 id="global-title" class="option-title"><span class="big">Global plan</span></h2>
+      <p class="option-text">One eSIM for <span data-bind="globalPlan.destinations"></span> countries and territories. Valid for a year.</p>
+
+      <!-- app.js adds one big button per plan in config.globalPlan.plans -->
+      <div class="plan-buttons" data-plan-buttons></div>
+      <p class="price-note" data-price-note>Prices in <span data-bind="globalPlan.currency"></span>, as listed by Atli. Checkout shows the final price.</p>
+    </article>
+
+    <!-- Option 2 — free data -->
+    <article class="option option-free needs-js" id="free" aria-labelledby="free-title" data-free data-state="available">
+      <p class="option-num">2</p>
       <p class="option-for">For Liberland citizens and e‑residents</p>
       <h2 id="free-title" class="option-title"><span class="big"><span data-bind="freeData.dataGb"></span>&nbsp;GB</span> free, worldwide</h2>
       <p class="option-text">Sign in to Atli with <strong>the same email address you use on liberland.org</strong>.</p>
@@ -66,20 +79,41 @@
       </a>
       <p class="soon" data-free-soon hidden><span class="pill">Coming soon</span> Details will follow here.</p>
     </article>
-
-    <!-- Option 2 -->
-    <article class="option option-global needs-js" id="global" aria-labelledby="global-title">
-      <p class="option-num">2</p>
-      <p class="option-for">For everyone</p>
-      <h2 id="global-title" class="option-title"><span class="big">Global plan</span></h2>
-      <p class="option-text">One eSIM for <span data-bind="globalPlan.destinations"></span> countries and territories. Valid for a year.</p>
-
-      <!-- app.js adds one big button per plan in config.globalPlan.plans -->
-      <div class="plan-buttons" data-plan-buttons></div>
-    </article>
   </section>
 
   <p class="container device-note">You need a phone that supports eSIM and is not locked to one carrier. Atli shows you how to install the eSIM after checkout.</p>
+
+  <!-- 3 — Atli's plan finder ("the panel") -->
+  <section class="container panel" id="plans" aria-labelledby="plans-title" data-widget-section>
+    <header class="panel-head">
+      <p class="option-num" aria-hidden="true">3</p>
+      <div>
+        <h2 id="plans-title" class="panel-title">Find a plan for your destination</h2>
+        <p class="panel-lede">Local and regional eSIM plans from Atli.</p>
+      </div>
+    </header>
+
+    <div class="widget-frame" data-widget-frame data-state="loading">
+      <div id="atli-esim-widget" class="widget-mount"></div>
+      <div class="widget-skeleton" aria-hidden="true">
+        <span class="sk sk-search"></span>
+        <span class="sk sk-tabs"></span>
+        <span class="sk"></span>
+        <span class="sk"></span>
+        <span class="sk short"></span>
+      </div>
+      <p class="sr-only" role="status" aria-live="polite" data-widget-status>Loading eSIM plans from Atli…</p>
+      <div class="widget-fallback" data-widget-fallback hidden>
+        <p class="fallback-title">The plan finder could not be loaded here.</p>
+        <p class="fallback-text">You can browse the same eSIM plans on Atli’s website.</p>
+        <a class="btn btn-navy" data-widget-link target="_blank" rel="sponsored noopener">
+          <span>Browse plans on heyatli.com</span>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><path d="M7 13 13 7m0 0H8m5 0v5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">

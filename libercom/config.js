@@ -15,7 +15,7 @@ window.LIBERCOM_CONFIG = {
     liberlandUrl: 'https://liberland.org/'
   },
 
-  // Option 1 — free data for Liberland citizens and e-residents.
+  // Option 2 — free data for Liberland citizens and e-residents.
   // They sign in to Atli with the same email address they use on liberland.org.
   freeData: {
     // false shows "Coming soon" instead of the button.
@@ -27,18 +27,35 @@ window.LIBERCOM_CONFIG = {
     referral: 'LIBERLAND'
   },
 
-  // Option 2 — Atli Global Plus. One button per plan, straight to Atli's
+  // Option 1 — Atli Global Plus. One button per plan, straight to Atli's
   // checkout with the plan selected:
   //   purchaseUrl + '?destination=' + plan.destination + '&referral=' + code
   // Plan ids come from heyatli.com/esim-global-plus (checked 7 Dec 2026).
+  // Prices are Atli's list prices from the same page. Atli can change them:
+  // re-check before editing (README → "Prices"), and update pricesCheckedOn.
   globalPlan: {
     purchaseUrl: 'https://heyatli.com/my/purchase',
     code: 'LIBERLANDGLOBAL',
     destinations: 113,
+    currency: 'USD',
+    pricesCheckedOn: '2026-12-07',
     plans: [
-      { dataGb: 30, days: 365, destination: '431da2e0-d5ee-4b51-bd43-cd2db5ae44c1' },
-      { dataGb: 50, days: 365, destination: '34b2fe89-207f-45a2-a7d0-0dfd1429961c' }
+      { dataGb: 30, days: 365, price: 64.99, destination: '431da2e0-d5ee-4b51-bd43-cd2db5ae44c1' },
+      { dataGb: 50, days: 365, price: 99.99, destination: '34b2fe89-207f-45a2-a7d0-0dfd1429961c' }
     ]
+  },
+
+  // Section 3 — Atli's embeddable plan finder ("the panel").
+  widget: {
+    enabled: true,
+    scriptUrl: 'https://embed.heyatli.com/embed.js',
+    // Atli's "Liberty" partner theme, made after liberland.org.
+    cssUrl: 'https://embed.heyatli.com/themes/liberty.css',
+    referral: 'LIBERLAND',
+    theme: 'light',
+    themePriority: 'widget',
+    // A link to Atli replaces the panel if it has not answered after this long in view.
+    fallbackAfterMs: 15000
   },
 
   site: {

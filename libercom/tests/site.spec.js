@@ -20,11 +20,24 @@ async function withConfig(page, patch) {
   await page.route('**/config.js', route => route.fulfill({ contentType: 'text/javascript', body: src }));
 }
 
+/** Keep Atli's real panel out of tests that are not about it. */
+async function stubWidget(page, body = '') {
+  await page.route(CONFIG.widget.scriptUrl, route => route.fulfill({ contentType: 'text/javascript', body }));
+}
+
+const priceText = plan => `$${plan.price.toFixed(2)}`;
+const planName = plan => `Global plan: ${plan.dataGb} GB ${priceText(plan)} ${plan.days} days`;
+
 function watchErrors(page) {
   const errors = [];
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
-  page.on('console', m => { if (m.type() === 'error') errors.push(`console: ${m.text()}`); });
-  page.on('response', r => { if (r.status() >= 400) errors.push(`${r.status()} ${r.url()}`); });
+  page.on('console', m => {
+    if (m.type() !== 'error') return;
+    const where = (m.location() && m.location().url) || '';
+    if (where && !where.startsWith('http://localhost')) return; // Atli's iframe has its own trackers
+    errors.push(`console: ${m.text()}`);
+  });
+  page.on('response', r => { if (r.url().startsWith('http://localhost') && r.status() >= 400) errors.push(`${r.status()} ${r.url()}`); });
   return errors;
 }
 
@@ -34,18 +47,23 @@ test.describe('configuration', () => {
       const src = fs.readFileSync(path.join(ROOT, file), 'utf8');
       expect(src, file).not.toMatch(/\bLIBERLAND(GLOBAL)?\b/);
       expect(src, file).not.toContain('/my/');
+      expect(src, file).not.toContain('/embed.js');
+      expect(src, file).not.toMatch(/64\.99|99\.99/);
       for (const plan of G.plans) expect(src, file).not.toContain(plan.destination);
     }
   });
 
-  test('the page offers 30 GB and 50 GB global plans and the free 1 GB', () => {
-    expect(G.plans.map(p => `${p.dataGb}/${p.days}`)).toEqual(['30/365', '50/365']);
+  test('the page offers 30 GB and 50 GB global plans with prices, the free 1 GB, and the panel', () => {
+    expect(G.plans.map(p => `${p.dataGb}/${p.days}/${p.price}`)).toEqual(['30/365/64.99', '50/365/99.99']);
+    expect(G.currency).toBe('USD');
+    expect(CONFIG.widget).toMatchObject({ enabled: true, referral: 'LIBERLAND' });
     expect(CONFIG.freeData).toMatchObject({ enabled: true, dataGb: 1 });
     expect(CONFIG.site.canonicalUrl).toBeNull();
   });
 });
 
 test.describe('page', () => {
+  test.beforeEach(async ({ page }) => { await stubWidget(page); });
   test('loads at /mobile/ with every asset and no errors', async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto('./');
@@ -69,11 +87,15 @@ test.describe('page', () => {
     expect(await page.locator('img.brand-shield').evaluate(i => i.naturalWidth)).toBeGreaterThan(0);
   });
 
-  test('exactly two options, each with big buttons', async ({ page }) => {
+  test('order: 1 global plan, 2 free data, 3 the panel, with big buttons', async ({ page }) => {
     await page.goto('./');
-    await expect(page.locator('.option')).toHaveCount(2);
-    await expect(page.locator('main a.btn')).toHaveCount(3);
-    for (const box of await page.locator('main a.btn').evaluateAll(as => as.map(a => a.getBoundingClientRect().height))) {
+    const order = await page.evaluate(() => [...document.querySelectorAll('#global, #free, #plans')].map(e => e.id));
+    expect(order).toEqual(['global', 'free', 'plans']);
+    await expect(page.locator('#global .option-num')).toHaveText('1');
+    await expect(page.locator('#free .option-num')).toHaveText('2');
+    await expect(page.locator('#plans .option-num')).toHaveText('3');
+    await expect(page.locator('.options a.btn')).toHaveCount(3);
+    for (const box of await page.locator('.options a.btn').evaluateAll(as => as.map(a => a.getBoundingClientRect().height))) {
       expect(box).toBeGreaterThanOrEqual(64);
     }
   });
@@ -93,30 +115,35 @@ test.describe('page', () => {
     await expect(page.locator('form, input, textarea, select')).toHaveCount(0);
   });
 
-  test('option 2: 30 GB and 50 GB buttons open Atli checkout with the plan and code', async ({ page }) => {
+  test('option 1: 30 GB and 50 GB buttons with prices open Atli checkout with the plan and code', async ({ page }) => {
     await page.goto('./');
     const card = page.locator('#global');
     await expect(card).toContainText('One eSIM for 113 countries and territories.');
     for (const plan of G.plans) {
-      const btn = card.getByRole('link', { name: `Global plan: ${plan.dataGb} GB ${plan.days} days` });
+      const btn = card.getByRole('link', { name: planName(plan) });
+      await expect(btn.locator('.plan-price')).toHaveText(priceText(plan));
       await expect(btn).toHaveAttribute('href', planUrl(plan));
       await expect(btn).toHaveAttribute('target', '_blank');
       await expect(btn).toHaveAttribute('rel', 'sponsored noopener');
     }
     expect(planUrl(G.plans[0])).toBe('https://heyatli.com/my/purchase?destination=431da2e0-d5ee-4b51-bd43-cd2db5ae44c1&referral=LIBERLANDGLOBAL');
-    // No price and no discount promise on the page.
-    expect(await page.locator('main').innerText()).not.toMatch(/[$€£]\s?\d|% off/i);
+    await expect(card.getByText('$64.99', { exact: true })).toBeVisible();
+    await expect(card.getByText('$99.99', { exact: true })).toBeVisible();
+    await expect(card).toContainText('Prices in USD, as listed by Atli. Checkout shows the final price.');
+    // No discount promise anywhere.
+    expect(await page.locator('main').innerText()).not.toMatch(/% off|discount/i);
   });
 
   test('plans and codes come from config', async ({ page }) => {
     await withConfig(page, c => {
       c.globalPlan.code = 'LIBERLAND';
-      c.globalPlan.plans = [{ dataGb: 15, days: 365, destination: 'abc' }];
+      c.globalPlan.plans = [{ dataGb: 15, days: 365, price: 54.99, destination: 'abc' }];
       c.freeData.dataGb = 2;
     });
     await page.goto('./');
     await expect(page.locator('[data-plan]')).toHaveCount(1);
     await expect(page.locator('[data-plan="15"]')).toHaveAttribute('href', 'https://heyatli.com/my/purchase?destination=abc&referral=LIBERLAND');
+    await expect(page.locator('[data-plan="15"] .plan-price')).toHaveText('$54.99');
     await expect(page.getByRole('link', { name: 'Claim 2 GB free' })).toBeVisible();
   });
 
@@ -152,13 +179,83 @@ test.describe('page', () => {
       await page.keyboard.press('Tab');
       reached.push(await page.evaluate(() => document.activeElement.innerText.replace(/\s+/g, ' ').trim()));
     }
-    expect(reached.slice(0, 3)).toEqual(['Claim 1 GB free', 'Global plan: 30 GB 365 days', 'Global plan: 50 GB 365 days'].map(t => expect.stringContaining(t.replace('Global plan: ', ''))));
+    expect(reached.slice(0, 3)).toEqual([
+      expect.stringContaining('30 GB'), expect.stringContaining('50 GB'), expect.stringContaining('Claim 1 GB free'),
+    ]);
   });
 
   test('no automatically detectable accessibility violations', async ({ page }) => {
     await page.goto('./');
     await page.evaluate(() => document.fonts.ready);
-    const results = await new AxeBuilder({ page }).analyze();
+    const results = await new AxeBuilder({ page }).exclude('#atli-esim-widget').analyze();
     expect(results.violations.map(v => `${v.id}: ${v.nodes.length} × ${v.help}`)).toEqual([]);
+  });
+});
+
+test.describe('the panel (Atli plan finder)', () => {
+  test('falls back to a link when the script cannot load', async ({ page }) => {
+    await page.route(CONFIG.widget.scriptUrl, route => route.abort());
+    await page.goto('./');
+    const fallback = page.locator('[data-widget-fallback]');
+    await expect(fallback).toBeVisible();
+    await expect(fallback.getByRole('link', { name: 'Browse plans on heyatli.com' }))
+      .toHaveAttribute('href', `https://heyatli.com/?referral=${CONFIG.widget.referral}`);
+  });
+
+  test('falls back when the script loads but never answers', async ({ page }) => {
+    await withConfig(page, c => { c.widget.fallbackAfterMs = 1500; });
+    await stubWidget(page, '/* loads, mounts nothing */');
+    await page.goto('./');
+    await page.locator('#plans').scrollIntoViewIfNeeded();
+    await expect(page.locator('[data-widget-fallback]')).toBeVisible({ timeout: 8000 });
+  });
+
+  test('can be switched off in config', async ({ page }) => {
+    await withConfig(page, c => { c.widget.enabled = false; });
+    let requested = false;
+    await page.route(CONFIG.widget.scriptUrl, route => { requested = true; return route.abort(); });
+    await page.goto('./');
+    await expect(page.locator('#plans')).toHaveCount(0);
+    expect(requested).toBe(false);
+  });
+
+  test('loads Atli’s real panel once, with the Liberland settings', async ({ page }) => {
+    test.skip(!!process.env.OFFLINE, 'OFFLINE=1');
+    const errors = watchErrors(page);
+    await page.goto('./');
+    await page.locator('#plans').scrollIntoViewIfNeeded();
+    await expect(page.locator('[data-widget-frame]')).toHaveAttribute('data-state', 'ready', { timeout: 30000 });
+    await expect(page.locator(`script[src="${CONFIG.widget.scriptUrl}"]`)).toHaveCount(1);
+    await expect(page.locator('#atli-esim-widget iframe')).toHaveCount(1);
+    const src = new URL(await page.locator('#atli-esim-widget iframe').getAttribute('src'));
+    expect(src.origin + src.pathname).toBe('https://embed.heyatli.com/embed/');
+    expect(src.searchParams.get('referral')).toBe('LIBERLAND');
+    expect(src.searchParams.get('css')).toBe('https://embed.heyatli.com/themes/liberty.css');
+    await expect.poll(() => page.locator('#atli-esim-widget iframe').evaluate(f => f.getBoundingClientRect().height), { timeout: 20000 })
+      .toBeGreaterThan(400);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await expect(page.frameLocator('#atli-esim-widget iframe').getByText('LIBERLAND', { exact: true }).first()).toBeVisible({ timeout: 20000 });
+    expect(errors).toEqual([]);
+  });
+});
+
+test.describe('Atli, live', () => {
+  test('config prices and plan ids still match heyatli.com', async ({ request }) => {
+    test.skip(!!process.env.OFFLINE, 'OFFLINE=1');
+    const html = await (await request.get('https://heyatli.com/esim-global-plus')).text();
+    const offers = [];
+    for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      try {
+        const d = JSON.parse(m[1]);
+        for (const item of [].concat(d)) if (item.offers && item.offers.offers) offers.push(...item.offers.offers);
+      } catch (e) { /* not the JSON-LD we need */ }
+    }
+    for (const plan of G.plans) {
+      const offer = offers.find(o => o.sku === plan.destination);
+      expect(offer, `${plan.dataGb} GB plan id on heyatli.com`).toBeTruthy();
+      expect(offer.name).toBe(`${plan.dataGb} GB · ${plan.days} days`);
+      expect(Number(offer.price), `${plan.dataGb} GB price: update config.js if Atli changed it`).toBe(plan.price);
+      expect(offer.priceCurrency).toBe(G.currency);
+    }
   });
 });
