@@ -12,7 +12,9 @@ window.LIBERCOM_CONFIG = {
     partnerUrl: 'https://heyatli.com/',
     partnerTermsUrl: 'https://heyatli.com/terms',
     partnerPrivacyUrl: 'https://heyatli.com/privacy',
-    liberlandUrl: 'https://liberland.org/'
+    liberlandUrl: 'https://liberland.org/',
+    // Shown in the footer.
+    registeredOffice: 'Liberty Island 1, Liberland'
   },
 
   // Option 2 — free data for Liberland citizens and e-residents.

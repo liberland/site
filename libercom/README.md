@@ -9,6 +9,9 @@ One page, three numbered parts, big buttons:
 3. **The panel**: Atli's embedded plan finder, for local and regional plans. A link to heyatli.com replaces it if
    it does not load.
 
+A side note under the options says we provide Starlink Wi‑Fi on Liberty Island (text only, no Starlink logo). The
+footer shows the registered office, Liberty Island 1.
+
 LiberCom is a gateway, not a network operator: sign-in, checkout, eSIM delivery and support are Atli's. The page
 collects nothing.
 
@@ -38,6 +41,7 @@ All codes, links and plan ids live in `config.js`. A test fails if one is copied
 | `widget.referral` | `LIBERLAND` | The panel's referral code, also used on its fallback link |
 | `widget.fallbackAfterMs` | `15000` | How long the panel may stay silent on screen before the fallback link shows |
 | `brand.*` | LiberCom, Atli, footer URLs | Wordmark and footer links |
+| `brand.registeredOffice` | `Liberty Island 1, Liberland` | "Registered office:" line in the footer |
 | `site.canonicalUrl` | `null` | Set when libercom.ll.land serves this site |
 
 To add a plan (Atli also sells 15 GB for $54.99 and 200 GB for $259.99, both 365 days), copy its id from the

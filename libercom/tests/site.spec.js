@@ -169,6 +169,28 @@ test.describe('page', () => {
     await expect(page.locator('footer')).toContainText('Connectivity services and eSIM plans are provided by Atli and its network partners.');
   });
 
+  test('side note: Starlink Wi-Fi on Liberty Island, between the options and the panel', async ({ page }) => {
+    await page.goto('./');
+    const note = page.locator('aside.side-note');
+    await expect(note).toBeVisible();
+    await expect(note).toContainText('We provide Starlink Wi‑Fi on Liberty Island.');
+    const order = await page.evaluate(() =>
+      ['#options', 'aside.side-note', '#plans'].map((s) => document.querySelector(s).getBoundingClientRect().top));
+    expect(order[0]).toBeLessThan(order[1]);
+    expect(order[1]).toBeLessThan(order[2]);
+  });
+
+  test('footer shows the registered office from config', async ({ page }) => {
+    await withConfig(page, c => { c.brand.registeredOffice = 'Test Office 9'; });
+    await page.goto('./');
+    await expect(page.locator('footer .footer-office')).toHaveText('Registered office: Test Office 9');
+  });
+
+  test('registered office defaults to Liberty Island 1', async ({ page }) => {
+    await page.goto('./');
+    await expect(page.locator('footer .footer-office')).toHaveText('Registered office: Liberty Island 1, Liberland');
+  });
+
   test('no horizontal overflow, keyboard reaches every button', async ({ page }) => {
     await page.goto('./');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

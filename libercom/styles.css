@@ -108,9 +108,21 @@ h1, h2, p { margin: 0; }
 .pill { display: inline-flex; padding: .3em .7em; border-radius: 999px; margin-right: .4em; color: var(--gold-soft); background: rgba(226, 194, 107, .12); border: 1px solid var(--gold-line); font: 600 .75rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; }
 .soon { margin-top: auto; padding: 20px; border: 1px solid var(--line); border-radius: 18px; color: var(--muted); }
 
-.device-note { padding-block: 4px 48px; text-align: center; color: var(--faint); font-size: .9375rem; }
+.device-note { padding-block: 4px 20px; text-align: center; color: var(--faint); font-size: .9375rem; }
 .noscript-note { grid-column: 1 / -1; padding: 16px 20px; border: 1px solid var(--gold-line); border-radius: 14px; text-align: center; color: var(--muted); }
 .noscript-note a { color: var(--gold-soft); }
+
+/* Side note — Starlink Wi-Fi */
+.side-note { display: flex; justify-content: center; padding-bottom: 48px; }
+.side-card {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 12px 20px; border-radius: 999px;
+  border: 1px solid var(--line); background: rgba(255, 255, 255, .035);
+  color: var(--muted); font-size: .9375rem;
+}
+.side-card strong { color: #fff; font-weight: 600; }
+.side-icon { width: 20px; height: 20px; color: var(--gold); stroke-width: 1.8; }
+.side-icon circle { fill: currentColor; stroke: none; }
 
 /* Panel — Atli's plan finder */
 .panel { padding-bottom: 64px; }
@@ -151,13 +163,16 @@ h1, h2, p { margin: 0; }
 .footer-links a { padding: 6px 0; color: var(--muted); font-size: .9375rem; text-decoration: none; }
 .footer-links a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .footer-notice { max-width: 760px; margin-top: 18px; color: var(--faint); font-size: .8125rem; }
-.footer-copy { margin-top: 10px; color: var(--faint); font-size: .8125rem; }
+.footer-office { margin-top: 10px; color: var(--muted); font-size: .8125rem; }
+.footer-copy { margin-top: 6px; color: var(--faint); font-size: .8125rem; }
 
 @media (max-width: 760px) {
   .options { grid-template-columns: 1fr; }
   .widget-frame { min-height: 380px; margin-inline: calc(var(--gutter) * -0.5); }
   .header-inner { height: 64px; }
   .header-partner span { display: none; }
+  .side-card { border-radius: 18px; align-items: flex-start; }
+  .side-icon { margin-top: 1px; }
 }
 @media (max-width: 360px) {
   .plan-buttons { grid-template-columns: 1fr; }
