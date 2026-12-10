@@ -44,7 +44,7 @@ All codes, links and plan ids live in `config.js`. A test fails if one is copied
 | `brand.*` | LiberCom, Atli, footer URLs | Wordmark and footer links |
 | `starlink.pricePerMonth`, `currency` | `30`, `EUR` | "€30 a month" in the Starlink note |
 | `starlink.photos` | treehouse photo | Up to 3 photos beside the note (`{ src, alt }`, files in this folder only) |
-| `brand.registeredOffice` | `Liberty Island 1, Liberland` | "Registered office:" line in the footer |
+| `brand.registeredOffice` | `LiberCom, Liberty Island 1, 1100 Liberland` | "Registered office:" line in the footer |
 | `site.canonicalUrl` | `null` | Set when libercom.ll.land serves this site |
 
 To add a plan (Atli also sells 15 GB for $54.99 and 200 GB for $259.99, both 365 days), copy its id from the
