@@ -54,8 +54,15 @@ jobs:
           EOF
           done
           cp -r build-what-was-removed _site/fund
-          # LiberCom (Liberland × Atli eSIM). Static, no build step; preview at /mobile until libercom.ll.land.
-          cp -r libercom _site/mobile
+          # LiberCom lives at https://libercom.ll.land (liberland/Libercom); /mobile only redirects there.
+          mkdir -p _site/mobile
+          cat > _site/mobile/index.html <<'EOF'
+          <!doctype html><html lang="en"><head><meta charset="utf-8"><title>LiberCom</title>
+          <meta name="robots" content="noindex"><link rel="canonical" href="https://libercom.ll.land/">
+          <script>location.replace("https://libercom.ll.land/"+location.search+location.hash)</script>
+          <meta http-equiv="refresh" content="0; url=https://libercom.ll.land/"></head>
+          <body><a href="https://libercom.ll.land/">libercom.ll.land</a></body></html>
+          EOF
           # Liberland eSignature for xNotary (static, no build step; vendor/sign-lib.js is committed).
           cp -r liberland-sign _site/form
           # Česká motorová pila (Vite build, relative base + hash routing) at /saw.
