@@ -167,6 +167,7 @@ test.describe('page', () => {
       await expect(page.locator(`footer a[href="${href}"]`)).toHaveAttribute('rel', 'noopener noreferrer');
     }
     await expect(page.locator('footer')).toContainText('Connectivity services and eSIM plans are provided by Atli and its network partners.');
+    await expect(page.locator('footer .footer-copy')).toHaveText(`© ${new Date().getFullYear()} LiberCom. In partnership with Atli.`);
   });
 
   test('side note: Starlink Wi-Fi on Liberty Island, between the options and the panel', async ({ page }) => {
