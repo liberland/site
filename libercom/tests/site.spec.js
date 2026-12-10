@@ -173,11 +173,29 @@ test.describe('page', () => {
     await page.goto('./');
     const note = page.locator('aside.side-note');
     await expect(note).toBeVisible();
-    await expect(note).toContainText('We provide Starlink Wi‑Fi on Liberty Island.');
+    await expect(note).toContainText('We provide Starlink Wi‑Fi on Liberty Island for €30\u00a0a\u00a0month, with a monthly utility bill.');
+    await expect(note.locator('[data-starlink-photos]')).toBeHidden();
     const order = await page.evaluate(() =>
       ['#options', 'aside.side-note', '#plans'].map((s) => document.querySelector(s).getBoundingClientRect().top));
     expect(order[0]).toBeLessThan(order[1]);
     expect(order[1]).toBeLessThan(order[2]);
+  });
+
+  test('Starlink price and photos come from config', async ({ page }) => {
+    await withConfig(page, c => {
+      c.starlink.pricePerMonth = 34.5;
+      c.starlink.photos = [
+        { src: 'assets/apple-touch-icon.png', alt: 'Treehouse' },
+        { src: 'https://example.com/x.jpg', alt: 'remote, ignored' },
+        { src: '../secret.png', alt: 'outside, ignored' },
+      ];
+    });
+    await page.goto('./');
+    const note = page.locator('aside.side-note');
+    await expect(note).toContainText('€34.50');
+    await expect(note.locator('img')).toHaveCount(1);
+    await expect(note.getByRole('img', { name: 'Treehouse' })).toBeVisible();
+    expect(await note.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
   });
 
   test('footer shows the registered office from config', async ({ page }) => {

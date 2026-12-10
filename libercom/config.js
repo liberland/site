@@ -47,6 +47,17 @@ window.LIBERCOM_CONFIG = {
     ]
   },
 
+  // Side note — our own Starlink Wi-Fi on Liberty Island, paid monthly.
+  // Subscribers get a monthly utility bill.
+  starlink: {
+    pricePerMonth: 30,
+    currency: 'EUR',
+    // Photos shown under the note. Put the files in assets/starlink/ and list them here, e.g.
+    //   { src: 'assets/starlink/treehouse-1.webp', alt: 'People on the treehouse on Liberty Island' }
+    // Empty: no photos, just the note.
+    photos: []
+  },
+
   // Section 3 — Atli's embeddable plan finder ("the panel").
   widget: {
     enabled: true,

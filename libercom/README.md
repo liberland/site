@@ -9,8 +9,9 @@ One page, three numbered parts, big buttons:
 3. **The panel**: Atli's embedded plan finder, for local and regional plans. A link to heyatli.com replaces it if
    it does not load.
 
-A side note under the options says we provide Starlink Wi‑Fi on Liberty Island (text only, no Starlink logo). The
-footer shows the registered office, Liberty Island 1.
+A side note under the options says we provide Starlink Wi‑Fi on Liberty Island for €30 a month, with a monthly
+utility bill (text only, no Starlink logo). Photos can be shown under it: put them in `assets/starlink/` and list
+them in `starlink.photos`. The footer shows the registered office, Liberty Island 1.
 
 LiberCom is a gateway, not a network operator: sign-in, checkout, eSIM delivery and support are Atli's. The page
 collects nothing.
@@ -41,6 +42,8 @@ All codes, links and plan ids live in `config.js`. A test fails if one is copied
 | `widget.referral` | `LIBERLAND` | The panel's referral code, also used on its fallback link |
 | `widget.fallbackAfterMs` | `15000` | How long the panel may stay silent on screen before the fallback link shows |
 | `brand.*` | LiberCom, Atli, footer URLs | Wordmark and footer links |
+| `starlink.pricePerMonth`, `currency` | `30`, `EUR` | "€30 a month" in the Starlink note |
+| `starlink.photos` | none yet | Up to 3 photos under the note (`{ src, alt }`, files in this folder only) |
 | `brand.registeredOffice` | `Liberty Island 1, Liberland` | "Registered office:" line in the footer |
 | `site.canonicalUrl` | `null` | Set when libercom.ll.land serves this site |
 

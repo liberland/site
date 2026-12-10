@@ -89,7 +89,9 @@
   function formatPrice(amount, currency) {
     if (typeof amount !== 'number' || !isFinite(amount) || !currency) return '';
     try {
-      return new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(amount);
+      var whole = amount % 1 === 0;
+      return new Intl.NumberFormat('en-US', { style: 'currency', currency: currency,
+        minimumFractionDigits: whole ? 0 : 2, maximumFractionDigits: 2 }).format(amount);
     } catch (e) {
       return currency + ' ' + amount.toFixed(2);
     }
@@ -138,6 +140,29 @@
     var any = false;
     for (var i = 0; i < plans.length; i++) if (formatPrice(plans[i].price, global.currency)) any = true;
     el.hidden = !any;
+  });
+
+  /* ---- Side note: Starlink Wi-Fi on Liberty Island ---------------------- */
+
+  var starlink = config.starlink || {};
+  var monthly = formatPrice(starlink.pricePerMonth, starlink.currency);
+  if (monthly) each('[data-starlink-price]', function (el) { el.textContent = monthly; });
+
+  // Only relative paths to this site's own files: the page loads nothing from elsewhere.
+  var photos = (starlink.photos || []).filter(function (p) {
+    return p && typeof p.src === 'string' && /^[\w./-]+$/.test(p.src) && p.src.indexOf('..') === -1;
+  });
+  each('[data-starlink-photos]', function (box) {
+    for (var i = 0; i < photos.length && i < 3; i++) {
+      var img = document.createElement('img');
+      img.src = photos[i].src;
+      img.alt = photos[i].alt || '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      box.appendChild(img);
+    }
+    box.hidden = !box.children.length;
+    if (!box.hidden && box.parentNode) box.parentNode.classList.add('has-photos');
   });
 
   /* ---- 4. The panel: Atli's plan finder ---------------------------------- */

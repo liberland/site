@@ -123,6 +123,10 @@ h1, h2, p { margin: 0; }
 .side-card strong { color: #fff; font-weight: 600; }
 .side-icon { width: 20px; height: 20px; color: var(--gold); stroke-width: 1.8; }
 .side-icon circle { fill: currentColor; stroke: none; }
+.side-note.has-photos { flex-direction: column; align-items: center; gap: 16px; }
+.side-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 960px; }
+.side-photos[hidden] { display: none; }
+.side-photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); }
 
 /* Panel — Atli's plan finder */
 .panel { padding-bottom: 64px; }
@@ -172,6 +176,7 @@ h1, h2, p { margin: 0; }
   .header-inner { height: 64px; }
   .header-partner span { display: none; }
   .side-card { border-radius: 18px; align-items: flex-start; }
+  .side-photos { grid-template-columns: 1fr; }
   .side-icon { margin-top: 1px; }
 }
 @media (max-width: 360px) {
