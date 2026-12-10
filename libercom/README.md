@@ -9,7 +9,7 @@ One page, three numbered parts, big buttons:
 3. **The panel**: Atli's embedded plan finder, for local and regional plans. A link to heyatli.com replaces it if
    it does not load.
 
-A side note under the options says LiberCom operates Starlink Wi‑Fi on Liberty Island for €30 a month, with a monthly
+A side note under the options says we provide Starlink Wi‑Fi on Liberty Island for €30 a month, with a monthly
 utility bill (text only, no Starlink logo), beside a photo of people on a treehouse on Liberty Island. Photos live
 in `assets/starlink/` and are listed in `starlink.photos`. The footer shows the registered office, Liberty Island 1.
 

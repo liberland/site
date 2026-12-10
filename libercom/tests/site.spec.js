@@ -167,13 +167,14 @@ test.describe('page', () => {
       await expect(page.locator(`footer a[href="${href}"]`)).toHaveAttribute('rel', 'noopener noreferrer');
     }
     await expect(page.locator('footer')).toContainText('Connectivity services and eSIM plans are provided by Atli and its network partners.');
+    await expect(page.locator('footer .footer-copy')).toHaveText(`© ${new Date().getFullYear()} LiberCom. In partnership with Atli.`);
   });
 
   test('side note: Starlink Wi-Fi on Liberty Island, between the options and the panel', async ({ page }) => {
     await page.goto('./');
     const note = page.locator('aside.side-note');
     await expect(note).toBeVisible();
-    await expect(note).toContainText('LiberCom operates Starlink Wi‑Fi on Liberty Island, for €30\u00a0a\u00a0month, with a monthly utility bill.');
+    await expect(note).toContainText('We provide Starlink Wi‑Fi on Liberty Island for €30\u00a0a\u00a0month, with a monthly utility bill.');
     const photo = note.getByRole('img', { name: 'People on a treehouse on Liberty Island, with the Liberland flag' });
     await expect(photo).toBeVisible();
     expect(await photo.evaluate(img => img.complete && img.naturalWidth)).toBeGreaterThan(0);
