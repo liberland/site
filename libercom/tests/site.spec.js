@@ -174,11 +174,20 @@ test.describe('page', () => {
     const note = page.locator('aside.side-note');
     await expect(note).toBeVisible();
     await expect(note).toContainText('We provide Starlink Wi‑Fi on Liberty Island for €30\u00a0a\u00a0month, with a monthly utility bill.');
-    await expect(note.locator('[data-starlink-photos]')).toBeHidden();
+    const photo = note.getByRole('img', { name: 'People on a treehouse on Liberty Island, with the Liberland flag' });
+    await expect(photo).toBeVisible();
+    expect(await photo.evaluate(img => img.complete && img.naturalWidth)).toBeGreaterThan(0);
     const order = await page.evaluate(() =>
       ['#options', 'aside.side-note', '#plans'].map((s) => document.querySelector(s).getBoundingClientRect().top));
     expect(order[0]).toBeLessThan(order[1]);
     expect(order[1]).toBeLessThan(order[2]);
+  });
+
+  test('Starlink note without photos stays a single line', async ({ page }) => {
+    await withConfig(page, c => { c.starlink.photos = []; });
+    await page.goto('./');
+    await expect(page.locator('[data-starlink-photos]')).toBeHidden();
+    await expect(page.locator('.side-card')).not.toHaveClass(/has-photos/);
   });
 
   test('Starlink price and photos come from config', async ({ page }) => {

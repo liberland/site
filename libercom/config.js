@@ -55,7 +55,9 @@ window.LIBERCOM_CONFIG = {
     // Photos shown under the note. Put the files in assets/starlink/ and list them here, e.g.
     //   { src: 'assets/starlink/treehouse-1.webp', alt: 'People on the treehouse on Liberty Island' }
     // Empty: no photos, just the note.
-    photos: []
+    photos: [
+      { src: 'assets/starlink/treehouse.webp', alt: 'People on a treehouse on Liberty Island, with the Liberland flag' }
+    ]
   },
 
   // Section 3 — Atli's embeddable plan finder ("the panel").

@@ -115,18 +115,20 @@ h1, h2, p { margin: 0; }
 /* Side note — Starlink Wi-Fi */
 .side-note { display: flex; justify-content: center; padding-bottom: 48px; }
 .side-card {
-  display: inline-flex; align-items: center; gap: 12px;
+  display: inline-flex; align-items: center; gap: 20px;
   padding: 12px 20px; border-radius: 999px;
   border: 1px solid var(--line); background: rgba(255, 255, 255, .035);
   color: var(--muted); font-size: .9375rem;
 }
-.side-card strong { color: #fff; font-weight: 600; }
-.side-icon { width: 20px; height: 20px; color: var(--gold); stroke-width: 1.8; }
+.side-card.has-photos { padding: 12px 28px 12px 12px; border-radius: 22px; max-width: 600px; font-size: 1.0625rem; }
+.side-card.has-photos .side-text { line-height: 1.5; }
+.side-text { display: flex; align-items: center; gap: 12px; margin: 0; }
+.side-text strong { color: #fff; font-weight: 600; }
+.side-icon { flex: none; width: 20px; height: 20px; color: var(--gold); stroke-width: 1.8; }
 .side-icon circle { fill: currentColor; stroke: none; }
-.side-note.has-photos { flex-direction: column; align-items: center; gap: 16px; }
-.side-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 960px; }
+.side-photos { display: flex; gap: 12px; flex: none; }
 .side-photos[hidden] { display: none; }
-.side-photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); }
+.side-photos img { display: block; width: 180px; height: auto; aspect-ratio: 93 / 100; object-fit: cover; border-radius: 14px; }
 
 /* Panel — Atli's plan finder */
 .panel { padding-bottom: 64px; }
@@ -175,9 +177,11 @@ h1, h2, p { margin: 0; }
   .widget-frame { min-height: 380px; margin-inline: calc(var(--gutter) * -0.5); }
   .header-inner { height: 64px; }
   .header-partner span { display: none; }
-  .side-card { border-radius: 18px; align-items: flex-start; }
-  .side-photos { grid-template-columns: 1fr; }
+  .side-card { border-radius: 18px; }
+  .side-card.has-photos { flex-direction: column; align-items: stretch; width: 100%; padding: 12px 12px 16px; gap: 14px; }
+  .side-text { align-items: flex-start; }
   .side-icon { margin-top: 1px; }
+  .side-photos img { width: 100%; aspect-ratio: 4 / 3; object-position: 50% 20%; }
 }
 @media (max-width: 360px) {
   .plan-buttons { grid-template-columns: 1fr; }
