@@ -86,10 +86,10 @@
 
   /* ---- 3. Option 1: one button per plan, with its price ----------------- */
 
-  function formatPrice(amount, currency) {
+  function formatPrice(amount, currency, cents) {
     if (typeof amount !== 'number' || !isFinite(amount) || !currency) return '';
     try {
-      var whole = amount % 1 === 0;
+      var whole = !cents && amount % 1 === 0;
       return new Intl.NumberFormat('en-US', { style: 'currency', currency: currency,
         minimumFractionDigits: whole ? 0 : 2, maximumFractionDigits: 2 }).format(amount);
     } catch (e) {
@@ -120,12 +120,20 @@
       size.className = 'plan-size';
       size.textContent = plan.dataGb + ' GB';
       a.appendChild(size);
-      var price = formatPrice(plan.price, global.currency);
-      if (price) {
+      var list = formatPrice(plan.price, global.currency, true);
+      var deal = plan.discountedPrice < plan.price ? formatPrice(plan.discountedPrice, global.currency, true) : '';
+      if (deal || list) {
         var cost = document.createElement('span');
         cost.className = 'plan-price';
-        cost.textContent = price;
+        cost.textContent = deal || list;
         a.appendChild(cost);
+      }
+      if (deal && list) {
+        var was = document.createElement('s');
+        was.className = 'plan-was';
+        was.innerHTML = '<span class="sr-only">instead of </span>';
+        was.appendChild(document.createTextNode(list));
+        a.appendChild(was);
       }
       var days = document.createElement('span');
       days.className = 'plan-days';
@@ -141,6 +149,14 @@
     for (var i = 0; i < plans.length; i++) if (formatPrice(plans[i].price, global.currency)) any = true;
     el.hidden = !any;
   });
+
+  // "With … % off" note: only when at least one plan shows a discounted price.
+  var discounted = false;
+  for (var d = 0; d < plans.length; d++) if (plans[d].discountedPrice < plans[d].price) discounted = true;
+  each(discounted ? '[data-price-list]' : '[data-price-deal]', function (el) {
+    if (el.parentNode) el.parentNode.removeChild(el);
+  });
+  each('[data-price-deal]', function (el) { el.hidden = false; });
 
   /* ---- Side note: Starlink Wi-Fi on Liberty Island ---------------------- */
 

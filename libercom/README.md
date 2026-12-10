@@ -2,8 +2,9 @@
 
 One page, three numbered parts, big buttons:
 
-1. **Global plan** for everyone: a **30 GB ($64.99)** and a **50 GB ($99.99)** button, each valid 365 days in 113
-   countries and territories. Each opens Atli's checkout with that plan selected.
+1. **Global plan** for everyone: a **30 GB ($52.00, was $64.99)** and a **50 GB ($80.00, was $99.99)** button, each
+   valid 365 days in 113 countries and territories. Each opens Atli's checkout with that plan and the code
+   `LIBERLANDGLOBAL` (20% off).
 2. **1 GB free, worldwide** for Liberland citizens and e-residents. They sign in to Atli with the same email
    address they use on liberland.org.
 3. **The panel**: Atli's embedded plan finder, for local and regional plans. A link to heyatli.com replaces it if
@@ -34,7 +35,8 @@ All codes, links and plan ids live in `config.js`. A test fails if one is copied
 | `freeData.dataGb` | `1` | "1 GB" in the heading and button |
 | `globalPlan.purchaseUrl` | `https://heyatli.com/my/purchase` | Atli's checkout |
 | `globalPlan.code` | `LIBERLANDGLOBAL` | Added to each plan button as `&referral=` |
-| `globalPlan.plans` | 30 GB $64.99, 50 GB $99.99, 365 days | One big button each, with its price: `purchaseUrl?destination=<id>&referral=<code>` |
+| `globalPlan.plans` | 30 GB $64.99 → $52.00, 50 GB $99.99 → $80.00, 365 days | One big button each, with its price: `purchaseUrl?destination=<id>&referral=<code>` |
+| `plans[].discountedPrice`, `globalPlan.discountPercent` | `52.00`, `80.00`; `20` | Big price on the button, with the list price struck through, and the "20% off" note. Remove `discountedPrice` to show list prices |
 | `globalPlan.currency`, `pricesCheckedOn` | `USD`, `2026-12-07` | Price format, and when the prices were last checked |
 | `globalPlan.destinations` | `113` | "One eSIM for 113 countries and territories" |
 | `widget.enabled` | `true` | `false` removes the panel (and never loads Atli's script) |
@@ -65,9 +67,9 @@ heyatli.com/esim-global-plus. Run it before editing prices, and after Atli annou
 
 - **Plan buttons:** both links answer 200. In a browser they open Atli's checkout with "Global Plus 30 GB · 365d"
   or "50 GB · 365d" selected and the `LIBERLANDGLOBAL` code attached. No purchase was made.
-- **Discount:** the checkout showed the full list price before an email was entered, and heyatli.com now records
-  `LIBERLANDGLOBAL` as a *referral*. On 25 Nov it recorded it as a *voucher*. So the page shows list prices and
-  promises no discount.
+- **Discount:** on 11 Dec 2026 Atli's checkout, signed in, showed Global Plus 30 GB · 365d at **$52.00** instead of
+  $64.99 with `LIBERLANDGLOBAL` applied (screenshot of a real checkout). That is 20% off. The 50 GB price of **$80.00**
+  is worked out the same way and has not been seen in checkout yet. Signed out, checkout shows the list price.
 - **Free 1 GB:** `https://heyatli.com/my/esims?referral=LIBERLAND` answers 200 and shows Atli's sign-in. Whether
   the 1 GB appears after signing in with a liberland.org email could not be tested: that needs a real citizen or
   e-resident account. Atli has no Liberland-specific page (`/liberland`, `/redeem`, `/claim` and similar are 404).
@@ -113,4 +115,4 @@ tests.
 
 1. Signing in at heyatli.com with a liberland.org email gives citizens and e-residents the 1 GB. Is
    `/my/esims` the right page to send them to, or do they have a better link?
-2. Does `LIBERLANDGLOBAL` still give a discount? If it does, the page can say so again.
+2. Confirm that 50 GB with `LIBERLANDGLOBAL` costs $80.00 at checkout.
