@@ -12,7 +12,9 @@ window.LIBERCOM_CONFIG = {
     partnerUrl: 'https://heyatli.com/',
     partnerTermsUrl: 'https://heyatli.com/terms',
     partnerPrivacyUrl: 'https://heyatli.com/privacy',
-    liberlandUrl: 'https://liberland.org/'
+    liberlandUrl: 'https://liberland.org/',
+    // Shown in the footer.
+    registeredOffice: 'Liberty Island 1, Liberland'
   },
 
   // Option 2 — free data for Liberland citizens and e-residents.
@@ -42,6 +44,19 @@ window.LIBERCOM_CONFIG = {
     plans: [
       { dataGb: 30, days: 365, price: 64.99, destination: '431da2e0-d5ee-4b51-bd43-cd2db5ae44c1' },
       { dataGb: 50, days: 365, price: 99.99, destination: '34b2fe89-207f-45a2-a7d0-0dfd1429961c' }
+    ]
+  },
+
+  // Side note — our own Starlink Wi-Fi on Liberty Island, paid monthly.
+  // Subscribers get a monthly utility bill.
+  starlink: {
+    pricePerMonth: 30,
+    currency: 'EUR',
+    // Photos shown under the note. Put the files in assets/starlink/ and list them here, e.g.
+    //   { src: 'assets/starlink/treehouse-1.webp', alt: 'People on the treehouse on Liberty Island' }
+    // Empty: no photos, just the note.
+    photos: [
+      { src: 'assets/starlink/treehouse.webp', alt: 'People on a treehouse on Liberty Island, with the Liberland flag' }
     ]
   },
 

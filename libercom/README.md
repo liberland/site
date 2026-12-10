@@ -9,6 +9,10 @@ One page, three numbered parts, big buttons:
 3. **The panel**: Atli's embedded plan finder, for local and regional plans. A link to heyatli.com replaces it if
    it does not load.
 
+A side note under the options says we provide Starlink Wi‑Fi on Liberty Island for €30 a month, with a monthly
+utility bill (text only, no Starlink logo), beside a photo of people on a treehouse on Liberty Island. Photos live
+in `assets/starlink/` and are listed in `starlink.photos`. The footer shows the registered office, Liberty Island 1.
+
 LiberCom is a gateway, not a network operator: sign-in, checkout, eSIM delivery and support are Atli's. The page
 collects nothing.
 
@@ -38,6 +42,9 @@ All codes, links and plan ids live in `config.js`. A test fails if one is copied
 | `widget.referral` | `LIBERLAND` | The panel's referral code, also used on its fallback link |
 | `widget.fallbackAfterMs` | `15000` | How long the panel may stay silent on screen before the fallback link shows |
 | `brand.*` | LiberCom, Atli, footer URLs | Wordmark and footer links |
+| `starlink.pricePerMonth`, `currency` | `30`, `EUR` | "€30 a month" in the Starlink note |
+| `starlink.photos` | treehouse photo | Up to 3 photos beside the note (`{ src, alt }`, files in this folder only) |
+| `brand.registeredOffice` | `Liberty Island 1, Liberland` | "Registered office:" line in the footer |
 | `site.canonicalUrl` | `null` | Set when libercom.ll.land serves this site |
 
 To add a plan (Atli also sells 15 GB for $54.99 and 200 GB for $259.99, both 365 days), copy its id from the
@@ -71,6 +78,7 @@ heyatli.com/esim-global-plus. Run it before editing prices, and after Atli annou
 | --- | --- |
 | `assets/shield-64.webp`, `shield-160.webp`, `favicon-32.png`, `apple-touch-icon.png` | Rasterised from the official [Liberland_Shield.svg](https://raw.githubusercontent.com/liberland/docs/master/media/Liberland_Shield.svg) (via the former `anniversary-2027/`) |
 | `assets/atli-logo-on-dark.svg` | Atli media kit (atlitravel.notion.site), "Atli Horizontal - Light.svg", unmodified |
+| `assets/starlink/treehouse.webp` | Liberland Christmas Introduction 2026 (slide "Physical presence on Liberty Island"), resized |
 | `assets/fonts/*` | Playfair Display and Archivo (SIL OFL 1.1) |
 
 Apart from the panel (Atli's script and iframe), the page makes no third-party requests.
