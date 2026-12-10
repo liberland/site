@@ -173,7 +173,7 @@ test.describe('page', () => {
     await page.goto('./');
     const note = page.locator('aside.side-note');
     await expect(note).toBeVisible();
-    await expect(note).toContainText('We provide Starlink Wi‑Fi on Liberty Island for €30\u00a0a\u00a0month, with a monthly utility bill.');
+    await expect(note).toContainText('LiberCom operates Starlink Wi‑Fi on Liberty Island, for €30\u00a0a\u00a0month, with a monthly utility bill.');
     const photo = note.getByRole('img', { name: 'People on a treehouse on Liberty Island, with the Liberland flag' });
     await expect(photo).toBeVisible();
     expect(await photo.evaluate(img => img.complete && img.naturalWidth)).toBeGreaterThan(0);
