@@ -213,9 +213,9 @@ test.describe('page', () => {
     await expect(page.locator('footer .footer-office')).toHaveText('Registered office: Test Office 9');
   });
 
-  test('registered office defaults to Liberty Island 1', async ({ page }) => {
+  test('registered office is LiberCom, Liberty Island 1, 1100 Liberland', async ({ page }) => {
     await page.goto('./');
-    await expect(page.locator('footer .footer-office')).toHaveText('Registered office: Liberty Island 1, Liberland');
+    await expect(page.locator('footer .footer-office')).toHaveText('Registered office: LiberCom, Liberty Island 1, 1100 Liberland');
   });
 
   test('no horizontal overflow, keyboard reaches every button', async ({ page }) => {
