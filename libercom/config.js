@@ -33,17 +33,22 @@ window.LIBERCOM_CONFIG = {
   // checkout with the plan selected:
   //   purchaseUrl + '?destination=' + plan.destination + '&referral=' + code
   // Plan ids come from heyatli.com/esim-global-plus (checked 7 Dec 2026).
-  // Prices are Atli's list prices from the same page. Atli can change them:
+  // price: Atli's list price from the same page. Atli can change it:
   // re-check before editing (README → "Prices"), and update pricesCheckedOn.
+  // discountedPrice: the price at Atli's checkout with the code (shown big on
+  // the button, list price struck through). Leave it out to show the list price.
+  //   30 GB: $52.00 seen in Atli's checkout with LIBERLANDGLOBAL (11 Dec 2026).
+  //   50 GB: $80.00 worked out the same way (20% off); not yet seen in checkout.
   globalPlan: {
     purchaseUrl: 'https://heyatli.com/my/purchase',
     code: 'LIBERLANDGLOBAL',
     destinations: 113,
     currency: 'USD',
+    discountPercent: 20,
     pricesCheckedOn: '2026-12-07',
     plans: [
-      { dataGb: 30, days: 365, price: 64.99, destination: '431da2e0-d5ee-4b51-bd43-cd2db5ae44c1' },
-      { dataGb: 50, days: 365, price: 99.99, destination: '34b2fe89-207f-45a2-a7d0-0dfd1429961c' }
+      { dataGb: 30, days: 365, price: 64.99, discountedPrice: 52.00, destination: '431da2e0-d5ee-4b51-bd43-cd2db5ae44c1' },
+      { dataGb: 50, days: 365, price: 99.99, discountedPrice: 80.00, destination: '34b2fe89-207f-45a2-a7d0-0dfd1429961c' }
     ]
   },
 

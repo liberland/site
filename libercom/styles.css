@@ -102,6 +102,8 @@ h1, h2, p { margin: 0; }
 .plan-size { width: 100%; font: 500 2rem/1 var(--serif); }
 .plan-price { width: 100%; font: 600 1.375rem/1.1 var(--sans); letter-spacing: -.01em; }
 .plan-days { font-size: .875rem; font-weight: 600; opacity: .7; }
+.plan-was { font-size: .875rem; font-weight: 600; opacity: .6; text-decoration-thickness: 1.5px; }
+.price-note strong { color: var(--gold-soft); font-weight: 600; letter-spacing: .02em; }
 .btn-plan .icon { width: .9em; height: .9em; opacity: .7; }
 .price-note { margin-top: 14px; color: var(--faint); font-size: .8125rem; text-align: center; }
 

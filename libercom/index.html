@@ -63,7 +63,7 @@
 
       <!-- app.js adds one big button per plan in config.globalPlan.plans -->
       <div class="plan-buttons" data-plan-buttons></div>
-      <p class="price-note" data-price-note>Prices in <span data-bind="globalPlan.currency"></span>, as listed by Atli. Checkout shows the final price.</p>
+      <p class="price-note" data-price-note><span data-price-deal hidden>Liberland price: <span data-bind="globalPlan.discountPercent"></span>% off with code <strong data-bind="globalPlan.code"></strong>, added by these buttons. Atli applies it at checkout.</span><span data-price-list>Prices in <span data-bind="globalPlan.currency"></span>, as listed by Atli. Checkout shows the final price.</span></p>
     </article>
 
     <!-- Option 2 — free data -->

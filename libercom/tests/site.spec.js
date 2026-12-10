@@ -26,7 +26,8 @@ async function stubWidget(page, body = '') {
 }
 
 const priceText = plan => `$${plan.price.toFixed(2)}`;
-const planName = plan => `Global plan: ${plan.dataGb} GB ${priceText(plan)} ${plan.days} days`;
+const dealText = plan => `$${plan.discountedPrice.toFixed(2)}`;
+const planName = plan => `Global plan: ${plan.dataGb} GB ${dealText(plan)} instead of ${priceText(plan)} ${plan.days} days`;
 
 function watchErrors(page) {
   const errors = [];
@@ -121,17 +122,16 @@ test.describe('page', () => {
     await expect(card).toContainText('One eSIM for 113 countries and territories.');
     for (const plan of G.plans) {
       const btn = card.getByRole('link', { name: planName(plan) });
-      await expect(btn.locator('.plan-price')).toHaveText(priceText(plan));
+      await expect(btn.locator('.plan-price')).toHaveText(dealText(plan));
+      await expect(btn.locator('.plan-was')).toHaveText(`instead of ${priceText(plan)}`);
       await expect(btn).toHaveAttribute('href', planUrl(plan));
       await expect(btn).toHaveAttribute('target', '_blank');
       await expect(btn).toHaveAttribute('rel', 'sponsored noopener');
     }
     expect(planUrl(G.plans[0])).toBe('https://heyatli.com/my/purchase?destination=431da2e0-d5ee-4b51-bd43-cd2db5ae44c1&referral=LIBERLANDGLOBAL');
-    await expect(card.getByText('$64.99', { exact: true })).toBeVisible();
-    await expect(card.getByText('$99.99', { exact: true })).toBeVisible();
-    await expect(card).toContainText('Prices in USD, as listed by Atli. Checkout shows the final price.');
-    // No discount promise anywhere.
-    expect(await page.locator('main').innerText()).not.toMatch(/% off|discount/i);
+    await expect(card.getByText('$52.00', { exact: true })).toBeVisible();
+    await expect(card.getByText('$80.00', { exact: true })).toBeVisible();
+    await expect(card.locator('.price-note')).toHaveText('Liberland price: 20% off with code LIBERLANDGLOBAL, added by these buttons. Atli applies it at checkout.');
   });
 
   test('plans and codes come from config', async ({ page }) => {
@@ -144,6 +144,9 @@ test.describe('page', () => {
     await expect(page.locator('[data-plan]')).toHaveCount(1);
     await expect(page.locator('[data-plan="15"]')).toHaveAttribute('href', 'https://heyatli.com/my/purchase?destination=abc&referral=LIBERLAND');
     await expect(page.locator('[data-plan="15"] .plan-price')).toHaveText('$54.99');
+    // No discounted price: list price only, and the list-price note.
+    await expect(page.locator('.plan-was')).toHaveCount(0);
+    await expect(page.locator('.price-note')).toHaveText('Prices in USD, as listed by Atli. Checkout shows the final price.');
     await expect(page.getByRole('link', { name: 'Claim 2 GB free' })).toBeVisible();
   });
 
