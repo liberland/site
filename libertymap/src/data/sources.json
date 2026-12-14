@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "wb-wgi",
+      "publisher": "World Bank",
+      "title": "Worldwide Governance Indicators (WGI), 2025 edition",
+      "datasetUrl": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+      "apiUrl": "https://api.worldbank.org/v2/source/3/indicator",
+      "methodologyUrl": "https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation",
+      "license": "CC BY 4.0 (World Bank open data terms). Attribution: World Bank, Worldwide Governance Indicators.",
+      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses",
+      "frequency": "annual",
+      "comparability": "Scores (0–100) come from an unobserved-components model over many perception-based sources. Compare only within the same WGI release; a 2025-edition value is not comparable with a score from an older release. Overlapping 90% confidence intervals mean the difference is not statistically meaningful.",
+      "version": "WGI database, World Bank API last updated 2026-09-25"
+    },
+    {
+      "id": "imf-weo",
+      "publisher": "International Monetary Fund",
+      "title": "World Economic Outlook database, October 2026",
+      "datasetUrl": "https://www.imf.org/en/Publications/WEO",
+      "apiUrl": "https://www.imf.org/external/datamapper/api/v1",
+      "methodologyUrl": "https://www.imf.org/en/Publications/WEO/weo-database",
+      "license": "IMF copyright; reuse with attribution under the IMF Copyright and Usage terms. Verify redistribution terms before scaling beyond a small attributed excerpt.",
+      "licenseUrl": "https://www.imf.org/external/terms.htm",
+      "frequency": "annual",
+      "comparability": "General government, GFSM 2014 basis, % of GDP. Country definitions of general government differ slightly; see WEO country notes. The latest year of a vintage may be an IMF staff estimate.",
+      "version": "WEO October 2026 (DataMapper)"
+    },
+    {
+      "id": "imf-fm",
+      "publisher": "International Monetary Fund",
+      "title": "Fiscal Monitor, October 2026",
+      "datasetUrl": "https://www.imf.org/en/Publications/FM",
+      "apiUrl": "https://www.imf.org/external/datamapper/api/v1",
+      "methodologyUrl": "https://www.imf.org/en/Publications/FM",
+      "license": "IMF copyright; reuse with attribution under the IMF Copyright and Usage terms.",
+      "licenseUrl": "https://www.imf.org/external/terms.htm",
+      "frequency": "annual",
+      "comparability": "General government total expenditure / revenue, % of GDP, consistent with WEO. The latest year may be an IMF staff estimate.",
+      "version": "Fiscal Monitor October 2026 (DataMapper)"
+    },
+    {
+      "id": "ne-110m",
+      "publisher": "Natural Earth",
+      "title": "Admin 0 – Countries, 1:110m",
+      "datasetUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/",
+      "apiUrl": "https://github.com/nvkelso/natural-earth-vector",
+      "methodologyUrl": "https://www.naturalearthdata.com/about/disputed-boundaries-policy/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "frequency": "static",
+      "comparability": "Generalised boundaries for display only. Boundaries and names do not imply any position on the status of any territory.",
+      "version": "natural-earth-vector master, see snapshot manifest"
+    },
+    {
+      "id": "cz-sz-283-2021",
+      "publisher": "Czech Republic (Collection of Laws)",
+      "title": "Act No. 283/2021 Coll., Building Act (stavební zákon), consolidated version 1 Dec 2026 – 31 Dec 2026 (version 15)",
+      "datasetUrl": "https://e-sbirka.gov.cz/sb/2021/283",
+      "apiUrl": "https://www.zakonyprolidi.cz/cs/2021-283",
+      "methodologyUrl": "https://e-sbirka.gov.cz/sb/2021/283",
+      "license": "Legal texts are not subject to copyright (Czech Copyright Act, § 3).",
+      "licenseUrl": "https://www.zakonyprolidi.cz/cs/2000-121#p3",
+      "frequency": "as amended",
+      "comparability": "Statutory maximum deadlines, not measured durations.",
+      "version": "Read 2026-12-14 from zakonyprolidi.cz (version 15, valid 2026-12-01 – 2026-12-31); official text is e-Sbírka."
+    },
+    {
+      "id": "cz-csu-permits",
+      "publisher": "Czech Statistical Office (ČSÚ)",
+      "title": "Building permits (Stavební povolení) — number of building permits, 2025",
+      "datasetUrl": "https://csu.gov.cz/stavebni-povoleni",
+      "apiUrl": "https://csu.gov.cz/stavebni-povoleni",
+      "methodologyUrl": "https://csu.gov.cz/stavebni-povoleni",
+      "license": "ČSÚ data may be reused with attribution (source: ČSÚ).",
+      "licenseUrl": "https://csu.gov.cz/podminky-uziti-udaju-csu",
+      "frequency": "annual (monthly/quarterly releases)",
+      "comparability": "Statistical count of permits issued by building authorities as defined by ČSÚ; not identical to the number of applications filed.",
+      "version": "Published 2026-06-08, read 2026-12-14"
+    }
+  ]
+}

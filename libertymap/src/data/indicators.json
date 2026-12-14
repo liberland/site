@@ -1,0 +1,42 @@
+{
+  "indicators": [
+    { "id": "fm-expenditure", "layer": "economic-freedom", "source": "imf-fm", "code": "G_X_G01_GDP_PT",
+      "name": "General government expenditure", "unit": "% of GDP", "scale": { "min": 30, "max": 55 },
+      "direction": "lower-is-smaller-state",
+      "description": "Total general government expenditure as a share of GDP. A measure of the state's share of the economy, not of service quality." },
+    { "id": "fm-revenue", "layer": "economic-freedom", "source": "imf-fm", "code": "GGR_G01_GDP_PT",
+      "name": "General government revenue", "unit": "% of GDP", "scale": { "min": 30, "max": 55 },
+      "direction": "lower-is-smaller-state",
+      "description": "Total general government revenue (taxes, social contributions, grants, other) as a share of GDP." },
+    { "id": "weo-balance", "layer": "economic-freedom", "source": "imf-weo", "code": "GGXCNL_NGDP",
+      "name": "General government net lending (+) / borrowing (−)", "unit": "% of GDP", "scale": { "min": -8, "max": 4 },
+      "direction": "higher-is-better",
+      "description": "Revenue minus total expenditure. Negative values are deficits." },
+    { "id": "weo-debt", "layer": "economic-freedom", "source": "imf-weo", "code": "GGXWDG_NGDP",
+      "name": "General government gross debt", "unit": "% of GDP", "scale": { "min": 0, "max": 120 },
+      "direction": "lower-is-better",
+      "description": "All liabilities requiring future payment of interest and/or principal (GFSM)." },
+    { "id": "wgi-rq", "layer": "economic-freedom", "source": "wb-wgi", "code": "GOV_WGI_RQ.SC", "ciCodes": ["GOV_WGI_RQ.SC_LB", "GOV_WGI_RQ.SC_UB"],
+      "name": "Regulatory Quality (WGI score)", "unit": "score 0–100", "scale": { "min": 0, "max": 100 },
+      "direction": "higher-is-better",
+      "description": "Perceptions of the government's ability to formulate and implement sound policies and regulations that permit and promote private-sector development." },
+
+    { "id": "wgi-rl", "layer": "rule-of-law", "source": "wb-wgi", "code": "GOV_WGI_RL.SC", "ciCodes": ["GOV_WGI_RL.SC_LB", "GOV_WGI_RL.SC_UB"],
+      "name": "Rule of Law (WGI score)", "unit": "score 0–100", "scale": { "min": 0, "max": 100 },
+      "direction": "higher-is-better",
+      "description": "Perceptions of the extent to which agents have confidence in and abide by the rules of society: contract enforcement, property rights, police and courts." },
+    { "id": "wgi-cc", "layer": "rule-of-law", "source": "wb-wgi", "code": "GOV_WGI_CC.SC", "ciCodes": ["GOV_WGI_CC.SC_LB", "GOV_WGI_CC.SC_UB"],
+      "name": "Control of Corruption (WGI score)", "unit": "score 0–100", "scale": { "min": 0, "max": 100 },
+      "direction": "higher-is-better",
+      "description": "Perceptions of the extent to which public power is exercised for private gain, including petty and grand corruption and state capture." },
+    { "id": "wgi-ge", "layer": "rule-of-law", "source": "wb-wgi", "code": "GOV_WGI_GE.SC", "ciCodes": ["GOV_WGI_GE.SC_LB", "GOV_WGI_GE.SC_UB"],
+      "name": "Government Effectiveness (WGI score)", "unit": "score 0–100", "scale": { "min": 0, "max": 100 },
+      "direction": "higher-is-better",
+      "description": "Perceptions of the quality of public services, the civil service and policy implementation." },
+
+    { "id": "wgi-va", "layer": "personal-freedoms", "source": "wb-wgi", "code": "GOV_WGI_VA.SC", "ciCodes": ["GOV_WGI_VA.SC_LB", "GOV_WGI_VA.SC_UB"],
+      "name": "Voice and Accountability (WGI score)", "unit": "score 0–100", "scale": { "min": 0, "max": 100 },
+      "direction": "higher-is-better",
+      "description": "Perceptions of citizens' ability to participate in selecting their government, and of freedom of expression, association and a free media. Used here as a proxy: it does not measure lifestyle or economic personal freedoms." }
+  ]
+}
