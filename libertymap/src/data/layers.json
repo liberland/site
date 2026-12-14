@@ -1,0 +1,14 @@
+{
+  "layers": [
+    { "id": "economic-freedom", "primaryIndicator": "fm-expenditure", "status": "pilot",
+      "note": "Fiscal size of the state (IMF) plus regulatory-quality perceptions (WGI). Not a composite index." },
+    { "id": "rule-of-law", "primaryIndicator": "wgi-rl", "status": "pilot",
+      "note": "Three WGI dimensions shown separately with 90% confidence intervals." },
+    { "id": "personal-freedoms", "primaryIndicator": "wgi-va", "status": "partial",
+      "note": "Only one proxy (WGI Voice and Accountability) is verified so far. Civil-liberty and lifestyle datasets are pending licence review." },
+    { "id": "ai-blockchain", "primaryIndicator": null, "status": "no-verified-data",
+      "note": "No dataset has yet passed methodology and licence review for this layer. Nothing is shown rather than an unverified score." },
+    { "id": "liberland-footprint", "primaryIndicator": null, "status": "records",
+      "note": "Documented records only. State recognition, official contact and event participation are separate categories and are never merged." }
+  ]
+}

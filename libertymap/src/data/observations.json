@@ -1,0 +1,1348 @@
+{
+ "observations": [
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2019,
+   "value": 40.37,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2020,
+   "value": 46.25,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2021,
+   "value": 45.02,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2022,
+   "value": 43.22,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2023,
+   "value": 43.98,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2024,
+   "value": 43.14,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-expenditure",
+   "year": 2025,
+   "value": 43.11,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2019,
+   "value": 40.2,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2020,
+   "value": 46.03,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2021,
+   "value": 44.4,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2022,
+   "value": 41.37,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2023,
+   "value": 40.6,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2024,
+   "value": 42.19,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-expenditure",
+   "year": 2025,
+   "value": 43.17,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2019,
+   "value": 40.66,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2020,
+   "value": 40.6,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2021,
+   "value": 40.07,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2022,
+   "value": 40.15,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2023,
+   "value": 40.26,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2024,
+   "value": 41.11,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "fm-revenue",
+   "year": 2025,
+   "value": 40.97,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CZE"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2019,
+   "value": 40.19,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2020,
+   "value": 39.12,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2021,
+   "value": 41.24,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2022,
+   "value": 41.23,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2023,
+   "value": 39.39,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2024,
+   "value": 40.46,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "fm-revenue",
+   "year": 2025,
+   "value": 40.96,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/SRB"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2019,
+   "value": 0.3,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2020,
+   "value": -5.6,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2021,
+   "value": -5,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2022,
+   "value": -3.1,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2023,
+   "value": -3.7,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2024,
+   "value": -2,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-balance",
+   "year": 2025,
+   "value": -2.1,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2019,
+   "value": 0,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2020,
+   "value": -6.9,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2021,
+   "value": -3.2,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2022,
+   "value": -0.1,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2023,
+   "value": -1.2,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2024,
+   "value": -1.7,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-balance",
+   "year": 2025,
+   "value": -2.2,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2019,
+   "value": 29.6,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2020,
+   "value": 36.9,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2021,
+   "value": 40.7,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2022,
+   "value": 42.5,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2023,
+   "value": 42.2,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2024,
+   "value": 43.2,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "weo-debt",
+   "year": 2025,
+   "value": 44.2,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CZE"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2019,
+   "value": 49.5,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2020,
+   "value": 54.3,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2021,
+   "value": 53.6,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2022,
+   "value": 50.9,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2023,
+   "value": 45.7,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2024,
+   "value": 44.1,
+   "ci90": null,
+   "status": "observed",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "weo-debt",
+   "year": 2025,
+   "value": 42.2,
+   "ci90": null,
+   "status": "estimate",
+   "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SRB"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2019,
+   "value": 75.29,
+   "ci90": {
+    "lower": 69.73,
+    "upper": 80.86
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2020,
+   "value": 74.74,
+   "ci90": {
+    "lower": 69.18,
+    "upper": 80.31
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2021,
+   "value": 76.96,
+   "ci90": {
+    "lower": 71.4,
+    "upper": 82.53
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2022,
+   "value": 78.35,
+   "ci90": {
+    "lower": 72.79,
+    "upper": 83.92
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2023,
+   "value": 75.12,
+   "ci90": {
+    "lower": 69.55,
+    "upper": 80.68
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2024,
+   "value": 74.99,
+   "ci90": {
+    "lower": 69.43,
+    "upper": 80.56
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rq",
+   "year": 2025,
+   "value": 73.97,
+   "ci90": {
+    "lower": 68.41,
+    "upper": 79.53
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RQ.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2019,
+   "value": 57.62,
+   "ci90": {
+    "lower": 51.78,
+    "upper": 63.45
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2020,
+   "value": 57.62,
+   "ci90": {
+    "lower": 51.79,
+    "upper": 63.46
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2021,
+   "value": 57.48,
+   "ci90": {
+    "lower": 51.64,
+    "upper": 63.31
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2022,
+   "value": 58.03,
+   "ci90": {
+    "lower": 52.2,
+    "upper": 63.87
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2023,
+   "value": 57.15,
+   "ci90": {
+    "lower": 51.31,
+    "upper": 62.99
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2024,
+   "value": 56.65,
+   "ci90": {
+    "lower": 50.82,
+    "upper": 62.48
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rq",
+   "year": 2025,
+   "value": 56.48,
+   "ci90": {
+    "lower": 50.65,
+    "upper": 62.31
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RQ.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2019,
+   "value": 76.89,
+   "ci90": {
+    "lower": 72.9,
+    "upper": 80.87
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2020,
+   "value": 76.46,
+   "ci90": {
+    "lower": 72.33,
+    "upper": 80.59
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2021,
+   "value": 77.71,
+   "ci90": {
+    "lower": 73.58,
+    "upper": 81.84
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2022,
+   "value": 77.11,
+   "ci90": {
+    "lower": 73.06,
+    "upper": 81.16
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2023,
+   "value": 76.81,
+   "ci90": {
+    "lower": 72.75,
+    "upper": 80.86
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2024,
+   "value": 77.48,
+   "ci90": {
+    "lower": 73.42,
+    "upper": 81.53
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-rl",
+   "year": 2025,
+   "value": 77.91,
+   "ci90": {
+    "lower": 73.88,
+    "upper": 81.95
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_RL.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2019,
+   "value": 57.98,
+   "ci90": {
+    "lower": 53.8,
+    "upper": 62.16
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2020,
+   "value": 56.84,
+   "ci90": {
+    "lower": 52.49,
+    "upper": 61.19
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2021,
+   "value": 55.93,
+   "ci90": {
+    "lower": 51.58,
+    "upper": 60.28
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2022,
+   "value": 56.53,
+   "ci90": {
+    "lower": 52.28,
+    "upper": 60.79
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2023,
+   "value": 55.67,
+   "ci90": {
+    "lower": 51.41,
+    "upper": 59.92
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2024,
+   "value": 55.17,
+   "ci90": {
+    "lower": 50.94,
+    "upper": 59.41
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-rl",
+   "year": 2025,
+   "value": 53.34,
+   "ci90": {
+    "lower": 49.1,
+    "upper": 57.58
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_RL.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2019,
+   "value": 60.45,
+   "ci90": {
+    "lower": 55.41,
+    "upper": 65.48
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2020,
+   "value": 59.87,
+   "ci90": {
+    "lower": 54.83,
+    "upper": 64.9
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2021,
+   "value": 63.08,
+   "ci90": {
+    "lower": 58.05,
+    "upper": 68.12
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2022,
+   "value": 64.5,
+   "ci90": {
+    "lower": 59.46,
+    "upper": 69.54
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2023,
+   "value": 65.68,
+   "ci90": {
+    "lower": 60.65,
+    "upper": 70.72
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2024,
+   "value": 66.41,
+   "ci90": {
+    "lower": 61.38,
+    "upper": 71.45
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-cc",
+   "year": 2025,
+   "value": 63.81,
+   "ci90": {
+    "lower": 58.8,
+    "upper": 68.82
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_CC.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2019,
+   "value": 40.66,
+   "ci90": {
+    "lower": 34.96,
+    "upper": 46.35
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2020,
+   "value": 40.56,
+   "ci90": {
+    "lower": 34.87,
+    "upper": 46.26
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2021,
+   "value": 38.49,
+   "ci90": {
+    "lower": 32.78,
+    "upper": 44.2
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2022,
+   "value": 38.19,
+   "ci90": {
+    "lower": 32.48,
+    "upper": 43.9
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2023,
+   "value": 37.96,
+   "ci90": {
+    "lower": 32.25,
+    "upper": 43.67
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2024,
+   "value": 36.84,
+   "ci90": {
+    "lower": 31.18,
+    "upper": 42.49
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-cc",
+   "year": 2025,
+   "value": 35.9,
+   "ci90": {
+    "lower": 30.25,
+    "upper": 41.55
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_CC.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2019,
+   "value": 73.35,
+   "ci90": {
+    "lower": 66.08,
+    "upper": 80.61
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2020,
+   "value": 73.48,
+   "ci90": {
+    "lower": 66.21,
+    "upper": 80.75
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2021,
+   "value": 74.07,
+   "ci90": {
+    "lower": 66.8,
+    "upper": 81.34
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2022,
+   "value": 75.77,
+   "ci90": {
+    "lower": 68.77,
+    "upper": 82.77
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2023,
+   "value": 77.27,
+   "ci90": {
+    "lower": 70.27,
+    "upper": 84.28
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2024,
+   "value": 75.6,
+   "ci90": {
+    "lower": 68.59,
+    "upper": 82.6
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-ge",
+   "year": 2025,
+   "value": 77.75,
+   "ci90": {
+    "lower": 70.78,
+    "upper": 84.72
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_GE.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2019,
+   "value": 55.42,
+   "ci90": {
+    "lower": 47.36,
+    "upper": 63.49
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2020,
+   "value": 53.17,
+   "ci90": {
+    "lower": 45.1,
+    "upper": 61.24
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2021,
+   "value": 54.07,
+   "ci90": {
+    "lower": 46.01,
+    "upper": 62.14
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2022,
+   "value": 56.26,
+   "ci90": {
+    "lower": 48.55,
+    "upper": 63.96
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2023,
+   "value": 55.32,
+   "ci90": {
+    "lower": 47.61,
+    "upper": 63.02
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2024,
+   "value": 54.04,
+   "ci90": {
+    "lower": 46.38,
+    "upper": 61.7
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-ge",
+   "year": 2025,
+   "value": 53.02,
+   "ci90": {
+    "lower": 45.35,
+    "upper": 60.68
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_GE.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2019,
+   "value": 74.69,
+   "ci90": {
+    "lower": 70.26,
+    "upper": 79.11
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2020,
+   "value": 74.8,
+   "ci90": {
+    "lower": 70.37,
+    "upper": 79.22
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2021,
+   "value": 77.07,
+   "ci90": {
+    "lower": 72.64,
+    "upper": 81.49
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2022,
+   "value": 77.92,
+   "ci90": {
+    "lower": 73.5,
+    "upper": 82.34
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2023,
+   "value": 78.7,
+   "ci90": {
+    "lower": 74.25,
+    "upper": 83.15
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2024,
+   "value": 80.01,
+   "ci90": {
+    "lower": 75.56,
+    "upper": 84.46
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "CZE",
+   "indicatorId": "wgi-va",
+   "year": 2025,
+   "value": 79.33,
+   "ci90": {
+    "lower": 74.88,
+    "upper": 83.78
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/CZE/indicator/GOV_WGI_VA.SC?source=3&date=2025&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2019,
+   "value": 55.66,
+   "ci90": {
+    "lower": 51.24,
+    "upper": 60.08
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2019&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2020,
+   "value": 55.48,
+   "ci90": {
+    "lower": 51.06,
+    "upper": 59.89
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2020&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2021,
+   "value": 54.14,
+   "ci90": {
+    "lower": 49.72,
+    "upper": 58.56
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2021&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2022,
+   "value": 53.71,
+   "ci90": {
+    "lower": 49.29,
+    "upper": 58.13
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2022&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2023,
+   "value": 52.29,
+   "ci90": {
+    "lower": 47.85,
+    "upper": 56.74
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2023&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2024,
+   "value": 50.23,
+   "ci90": {
+    "lower": 45.79,
+    "upper": 54.68
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2024&format=json"
+  },
+  {
+   "iso3": "SRB",
+   "indicatorId": "wgi-va",
+   "year": 2025,
+   "value": 50.12,
+   "ci90": {
+    "lower": 45.5,
+    "upper": 54.74
+   },
+   "status": "observed",
+   "sourceUrl": "https://api.worldbank.org/v2/country/SRB/indicator/GOV_WGI_VA.SC?source=3&date=2025&format=json"
+  }
+ ]
+}

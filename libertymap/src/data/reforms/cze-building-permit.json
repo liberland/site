@@ -1,0 +1,50 @@
+{
+  "id": "cze-building-permit-precheck",
+  "iso3": "CZE",
+  "title": "Building permits: catch every defect before the clock starts",
+  "status": "draft-for-review",
+  "lastReviewed": "2026-12-14",
+  "sourceIds": ["cz-sz-283-2021", "cz-csu-permits"],
+  "currentProcess": [
+    { "text": "The applicant files the permit application on the prescribed form, electronically through the Builder Portal (portál stavebníka) or on paper.", "cite": "§ 172(2) Act 283/2021 Coll.", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p172" },
+    { "text": "The application must include the permit documentation, owner's consent and the statements or binding opinions of the affected authorities required by law, among other attachments.", "cite": "§ 184(1)–(2)", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p184" },
+    { "text": "Each affected authority has 30 days to issue its statement or binding opinion, extendable by up to 30 days; if it stays silent the opinion is deemed to be consent without conditions (except EIA and listed nature-protection acts).", "cite": "§ 178(1)–(4)", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p178" },
+    { "text": "If the application is defective, the building authority must call for all defects at once where possible, within 10 days of the start of proceedings, and interrupts the proceedings.", "cite": "§ 185(1)–(2)", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p185" },
+    { "text": "The authority decides within 30 days (simple structures) or 60 days (other cases), extendable by up to 30 or 60 days.", "cite": "§ 196(1)–(2)", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p196" }
+  ],
+  "problem": [
+    { "text": "When proceedings are interrupted for defects in the application, the decision deadline does not merely pause: it starts again from the beginning once the defects are removed. A single missing attachment can therefore cost the full 30 or 60 days a second time.", "cite": "§ 196(4)", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p196" },
+    { "text": "Completeness is checked by the authority after filing, so defects that a structured form could detect (a missing attachment from the § 184(2) list, an expired coordinated binding opinion) are found only once proceedings have started.", "cite": "§ 184(2), § 185(2), § 176(5)", "url": "https://www.zakonyprolidi.cz/cs/2021-283#p185" }
+  ],
+  "proposal": [
+    "Add a machine-readable completeness check to the Builder Portal that runs before submission and lists every missing or expired item from the § 184(2) attachment list in one report, mirroring the authority's own duty under § 185(1).",
+    "The check is advisory: it never blocks filing and never replaces the official's assessment. The applicant can still file and the authority still decides.",
+    "Publish anonymised counts of interruptions for defects per authority, so the effect can be measured instead of assumed."
+  ],
+  "assumptions": [
+    "A meaningful share of applications is interrupted at least once for defects that a form-level check can detect.",
+    "Removing one interruption cycle saves time for the applicant and the authority; the calculator values that time at an hourly rate.",
+    "The Builder Portal can host the check without a change of law (§ 172 already provides for electronic filing through the portal)."
+  ],
+  "humanChecks": [
+    "The actual share of applications interrupted for defects, and which defects dominate. No official statistic is in this snapshot.",
+    "Whether the current Builder Portal already performs some or all of these checks.",
+    "The IT cost and the operator's estimate for building and running the check.",
+    "Whether ČSÚ's count of building permits is the right base for applications under the permit procedure (permits issued ≠ applications filed).",
+    "Legal review of the advisory status of the check and of data-protection implications of publishing interruption statistics."
+  ],
+  "notClaimed": [
+    "This is not a budget saving: hours saved are valued time, not cash removed from a budget.",
+    "This is not a GDP forecast.",
+    "This is not a ranking: it is one worked example, not a 'Top 10'."
+  ],
+  "inputs": [
+    { "id": "cases", "label": "Building permits per year", "unit": "permits / year", "default": 61613, "min": 0, "max": 200000, "step": 1, "provenance": "verified", "sourceId": "cz-csu-permits", "sourceUrl": "https://csu.gov.cz/stavebni-povoleni", "note": "ČSÚ, number of building permits in 2025 (published 8 Jun 2026). Permits issued, not applications filed." },
+    { "id": "affectedShare", "label": "Share interrupted for a detectable defect", "unit": "%", "default": 30, "min": 0, "max": 100, "step": 1, "provenance": "illustrative", "note": "Illustrative. No official statistic in this snapshot; must be measured." },
+    { "id": "hoursSaved", "label": "Hours saved per avoided interruption", "unit": "hours / case", "default": 6, "min": 0, "max": 200, "step": 0.5, "provenance": "illustrative", "note": "Illustrative. Applicant + authority time for one defect notice, resubmission and re-review." },
+    { "id": "costPerHour", "label": "Value of one hour", "unit": "CZK / hour", "default": 500, "min": 0, "max": 5000, "step": 10, "provenance": "illustrative", "note": "Illustrative blended cost of applicant and official time." },
+    { "id": "adoptionYear1", "label": "Cases using the check in year 1", "unit": "%", "default": 50, "min": 0, "max": 100, "step": 5, "provenance": "illustrative", "note": "Illustrative ramp-up in the first year." },
+    { "id": "implementationCost", "label": "One-off implementation cost", "unit": "CZK", "default": 25000000, "min": 0, "max": 1000000000, "step": 100000, "provenance": "illustrative", "note": "Illustrative. Replace with the portal operator's estimate." },
+    { "id": "operatingCost", "label": "Annual operating cost", "unit": "CZK / year", "default": 4000000, "min": 0, "max": 500000000, "step": 100000, "provenance": "illustrative", "note": "Illustrative. Hosting, maintenance and rule updates when the law changes." }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "id": "state-recognition", "definition": "Formal recognition of Liberland as a state by the government of the country, documented by an official act or published government statement." },
+    { "id": "official-contact", "definition": "A documented meeting or correspondence between Liberland representatives and officials of the country's government or parliament. Does not imply recognition." },
+    { "id": "event-participation", "definition": "Liberland representatives attended an event in the country, or officials of the country attended a Liberland event. Does not imply recognition or official contact." },
+    { "id": "representative-office", "definition": "A Liberland representative or office operating in the country, documented by Liberland. Does not imply host-state accreditation." }
+  ],
+  "records": [],
+  "reviewNote": "No record has yet passed source review for the pilot countries. The register stays empty until each entry has a primary source and a reviewer; an empty register is not a statement that no contact exists."
+}

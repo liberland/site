@@ -1,0 +1,3684 @@
+{
+ "G_X_G01_GDP_PT:CZE": {
+  "1995": 52.826247472149,
+  "1996": 41.42666672462,
+  "1997": 41.334821075018,
+  "1998": 41.630949373042,
+  "1999": 40.884850756966,
+  "2000": 40.593157478018,
+  "2001": 43.101836953141,
+  "2002": 44.435537366711,
+  "2003": 48.950355375923,
+  "2004": 42.206577741851,
+  "2005": 42.332521309913,
+  "2006": 41.467889544429,
+  "2007": 40.469306225722,
+  "2008": 40.922199623337,
+  "2009": 44.456362366795,
+  "2010": 43.196373276944,
+  "2011": 42.839314296319,
+  "2012": 44.368109254451,
+  "2013": 42.382138113812,
+  "2014": 42.308332748971,
+  "2015": 41.697011466282,
+  "2016": 39.374441207261,
+  "2017": 38.46738119731,
+  "2018": 40.115377317504,
+  "2019": 40.372489182558,
+  "2020": 46.252675300147,
+  "2021": 45.024465915369,
+  "2022": 43.220642871246,
+  "2023": 43.983704226887,
+  "2024": 43.138671061251,
+  "2025": 43.10927285301,
+  "2026": 42.947696408358,
+  "2027": 43.011283388884,
+  "2028": 43.146355287976,
+  "2029": 43.322685340335,
+  "2030": 43.541179569878,
+  "2031": 43.758570349902
+ },
+ "G_X_G01_GDP_PT:SRB": {
+  "2000": 27.999797446591,
+  "2001": 30.498024934895,
+  "2002": 38.562339113822,
+  "2003": 37.630065522977,
+  "2004": 37.808583230116,
+  "2005": 38.901612602317,
+  "2006": 41.31976269945,
+  "2007": 40.582789127544,
+  "2008": 43.684921325128,
+  "2009": 41.143611894264,
+  "2010": 41.166732859367,
+  "2011": 40.016902597272,
+  "2012": 43.335594258816,
+  "2013": 40.582280921415,
+  "2014": 42.935873227547,
+  "2015": 40.961591917849,
+  "2016": 40.293998275797,
+  "2017": 38.517919215995,
+  "2018": 39.033566350449,
+  "2019": 40.195463726267,
+  "2020": 46.033514599111,
+  "2021": 44.395308437326,
+  "2022": 41.370615366618,
+  "2023": 40.600135234107,
+  "2024": 42.190732157949,
+  "2025": 43.170232168325,
+  "2026": 44.43418904306,
+  "2027": 43.364508737635,
+  "2028": 43.214755633426,
+  "2029": 43.150637656003,
+  "2030": 42.68652326529,
+  "2031": 42.666030040017
+ },
+ "GGR_G01_GDP_PT:CZE": {
+  "1995": 40.548497721124,
+  "1996": 38.450555158332,
+  "1997": 38.198356253938,
+  "1998": 37.492323240893,
+  "1999": 37.804412786274,
+  "2000": 37.046214110097,
+  "2001": 37.344602160695,
+  "2002": 38.090624914493,
+  "2003": 42.075542223149,
+  "2004": 39.801578935266,
+  "2005": 39.271362292698,
+  "2006": 39.282068248952,
+  "2007": 39.791408507274,
+  "2008": 38.923345859038,
+  "2009": 39.000102648457,
+  "2010": 39.052212870374,
+  "2011": 40.127485895606,
+  "2012": 40.450603707375,
+  "2013": 41.083628707144,
+  "2014": 40.214861108668,
+  "2015": 41.031271033466,
+  "2016": 40.05932236637,
+  "2017": 39.927681961268,
+  "2018": 40.996878431593,
+  "2019": 40.655242967707,
+  "2020": 40.602932098077,
+  "2021": 40.073290734976,
+  "2022": 40.148530356296,
+  "2023": 40.257687846254,
+  "2024": 41.114970444867,
+  "2025": 40.966481175322,
+  "2026": 40.259051690016,
+  "2027": 40.050128108236,
+  "2028": 39.971925586351,
+  "2029": 39.965060772828,
+  "2030": 39.97961936429,
+  "2031": 39.980020998133
+ },
+ "GGR_G01_GDP_PT:SRB": {
+  "2000": 27.851513362103,
+  "2001": 30.822965598303,
+  "2002": 36.234240241206,
+  "2003": 35.245044894381,
+  "2004": 37.869643386545,
+  "2005": 39.922140623378,
+  "2006": 40.414766220818,
+  "2007": 39.78078759543,
+  "2008": 39.430396539732,
+  "2009": 37.841524902547,
+  "2010": 37.819247179358,
+  "2011": 36.263698363996,
+  "2012": 37.228909619795,
+  "2013": 35.793668119824,
+  "2014": 37.327499394201,
+  "2015": 37.716422862547,
+  "2016": 39.215551719458,
+  "2017": 39.834230290804,
+  "2018": 39.811742640261,
+  "2019": 40.191100166031,
+  "2020": 39.120408359346,
+  "2021": 41.239660362345,
+  "2022": 41.229472061373,
+  "2023": 39.389442017603,
+  "2024": 40.45708287736,
+  "2025": 40.955660630359,
+  "2026": 41.068400016279,
+  "2027": 40.720055605517,
+  "2028": 40.795436326963,
+  "2029": 40.774121169866,
+  "2030": 40.774827425864,
+  "2031": 40.733608045685
+ },
+ "GGXCNL_NGDP:CZE": {
+  "1995": -12.3,
+  "1996": -3,
+  "1997": -3.1,
+  "1998": -4.1,
+  "1999": -3.1,
+  "2000": -3.5,
+  "2001": -5.8,
+  "2002": -6.3,
+  "2003": -6.9,
+  "2004": -2.4,
+  "2005": -3.1,
+  "2006": -2.2,
+  "2007": -0.7,
+  "2008": -2,
+  "2009": -5.5,
+  "2010": -4.1,
+  "2011": -2.7,
+  "2012": -3.9,
+  "2013": -1.3,
+  "2014": -2.1,
+  "2015": -0.7,
+  "2016": 0.7,
+  "2017": 1.5,
+  "2018": 0.9,
+  "2019": 0.3,
+  "2020": -5.6,
+  "2021": -5,
+  "2022": -3.1,
+  "2023": -3.7,
+  "2024": -2,
+  "2025": -2.1,
+  "2026": -2.7,
+  "2027": -3,
+  "2028": -3.2,
+  "2029": -3.4,
+  "2030": -3.6,
+  "2031": -3.8
+ },
+ "GGXCNL_NGDP:SRB": {
+  "2000": -0.1,
+  "2001": 0.3,
+  "2002": -2.3,
+  "2003": -2.4,
+  "2004": 0.1,
+  "2005": 1,
+  "2006": -0.9,
+  "2007": -0.8,
+  "2008": -4.3,
+  "2009": -3.3,
+  "2010": -3.3,
+  "2011": -3.8,
+  "2012": -6.1,
+  "2013": -4.8,
+  "2014": -5.6,
+  "2015": -3.2,
+  "2016": -1.1,
+  "2017": 1.3,
+  "2018": 0.8,
+  "2019": 0,
+  "2020": -6.9,
+  "2021": -3.2,
+  "2022": -0.1,
+  "2023": -1.2,
+  "2024": -1.7,
+  "2025": -2.2,
+  "2026": -3.4,
+  "2027": -2.6,
+  "2028": -2.4,
+  "2029": -2.4,
+  "2030": -1.9,
+  "2031": -1.9
+ },
+ "GGXWDG_NGDP:CZE": {
+  "1995": 13.5,
+  "1996": 11.5,
+  "1997": 12.1,
+  "1998": 13.9,
+  "1999": 15.1,
+  "2000": 16.9,
+  "2001": 22.6,
+  "2002": 25.7,
+  "2003": 28.1,
+  "2004": 28.3,
+  "2005": 27.7,
+  "2006": 27.6,
+  "2007": 27.3,
+  "2008": 28.2,
+  "2009": 33.4,
+  "2010": 36.7,
+  "2011": 39.4,
+  "2012": 43.8,
+  "2013": 44.1,
+  "2014": 41.5,
+  "2015": 39.5,
+  "2016": 36.2,
+  "2017": 33.8,
+  "2018": 31.7,
+  "2019": 29.6,
+  "2020": 36.9,
+  "2021": 40.7,
+  "2022": 42.5,
+  "2023": 42.2,
+  "2024": 43.2,
+  "2025": 44.2,
+  "2026": 45.8,
+  "2027": 47.4,
+  "2028": 49,
+  "2029": 50.9,
+  "2030": 52.9,
+  "2031": 55.3
+ },
+ "GGXWDG_NGDP:SRB": {
+  "2000": 200.6,
+  "2001": 95.9,
+  "2002": 68.4,
+  "2003": 64.4,
+  "2004": 57.6,
+  "2005": 50.1,
+  "2006": 37,
+  "2007": 30,
+  "2008": 29.4,
+  "2009": 35.3,
+  "2010": 42.4,
+  "2011": 46,
+  "2012": 58,
+  "2013": 61.2,
+  "2014": 63.5,
+  "2015": 67.1,
+  "2016": 65,
+  "2017": 55.3,
+  "2018": 51.1,
+  "2019": 49.5,
+  "2020": 54.3,
+  "2021": 53.6,
+  "2022": 50.9,
+  "2023": 45.7,
+  "2024": 44.1,
+  "2025": 42.2,
+  "2026": 42.9,
+  "2027": 42.9,
+  "2028": 42.8,
+  "2029": 42.2,
+  "2030": 41.6,
+  "2031": 40.9
+ },
+ "GOV_WGI_RQ.SC": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 73.9665808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 74.991706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 75.115719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 78.3532536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 76.964986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 74.7418053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 75.2924348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 56.4806572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 56.65309,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 57.1505467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 58.0338245,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 57.4770029,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 57.6231213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC",
+    "value": "Regulatory Quality - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 57.6168172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_RQ.SC_LB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 68.4062611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 69.4252476,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 69.5492606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 72.7867952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 71.3985276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 69.1753469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 69.7259764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 50.6512339,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 50.8236667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 51.3140516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 52.1973294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 51.6405078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 51.7866262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_LB",
+    "value": "Regulatory Quality - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 51.7803221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_RQ.SC_UB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 79.5269004,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 80.5581643,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 80.6821773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 83.919712,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 82.5314444,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 80.3082637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 80.8588931,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 62.3100805,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 62.4825133,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 62.9870418,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 63.8703196,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 63.313498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 63.4596164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RQ.SC_UB",
+    "value": "Regulatory Quality - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 63.4533123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_RL.SC": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 77.9128317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 77.4751298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 76.8054408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 77.1089182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 77.7087382,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 76.4632737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 76.8876517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 53.3377991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 55.1726548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 55.6664124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 56.5348527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 55.9276903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 56.8391392,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC",
+    "value": "Rule of Law - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 57.9821104,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_RL.SC_LB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 73.8781397,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 73.4235662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 72.7538773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 73.0573547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 73.5786795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 72.333215,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 72.9009989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 49.1003846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 50.9352403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 51.4094404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 52.2778807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 51.579392,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 52.4908409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_LB",
+    "value": "Rule of Law - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 53.8002457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_RL.SC_UB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 81.9475237,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 81.5266933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 80.8570044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 81.1604818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 81.8387968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 80.5933323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 80.8743044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 57.5752137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 59.4100693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 59.9233844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 60.7918247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 60.2759886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 61.1874374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_RL.SC_UB",
+    "value": "Rule of Law - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 62.1639751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_CC.SC": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 63.8108891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 66.4145509,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 65.6831132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 64.4998294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 63.0829553,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 59.8659965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 60.4479793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 35.9004362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 36.8374075,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 37.9610421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 38.1899325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 38.4922411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 40.5634512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC",
+    "value": "Control of Corruption - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 40.6576623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_CC.SC_LB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 58.8016521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 61.377586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 60.6461484,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 59.4628646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 58.0459905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 54.8290317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 55.4110145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 30.247318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 31.1842894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 32.2529687,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 32.481859,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 32.7841676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 34.8703874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_LB",
+    "value": "Control of Corruption - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 34.9645985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_CC.SC_UB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 68.8201262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 71.4515157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 70.720078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 69.5367942,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 68.1199201,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 64.9029614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 65.4849441,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 41.5535543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 42.4905257,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 43.6691156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 43.8980059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 44.2003145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 46.256515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_CC.SC_UB",
+    "value": "Control of Corruption - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 46.3507261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_GE.SC": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 77.7539861,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 75.5955291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 77.2734884,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 75.7731771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 74.0675259,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 73.4818939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 73.345932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 53.0155493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 54.0387771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 55.3163565,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 56.2572764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 54.0742776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 53.1692001,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC",
+    "value": "Government Effectiveness - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 55.4244731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_GE.SC_LB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 70.7843235,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 68.5937084,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 70.2716678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 68.7713564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 66.7986017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 66.2129697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 66.0770078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 45.3526846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 46.3759124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 47.6106881,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 48.551608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 46.0081735,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 45.103096,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_LB",
+    "value": "Government Effectiveness - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 47.358369,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_GE.SC_UB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 84.7236487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 82.5973497,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 84.2753091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 82.7749977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 81.3364501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 80.750818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 80.6148561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 60.678414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 61.7016418,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 63.0220249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 63.9629448,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 62.1403818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 61.2353042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_GE.SC_UB",
+    "value": "Government Effectiveness - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 63.4905772,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_VA.SC": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 79.3320206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 80.0125288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 78.6975173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 77.9208296,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 77.065165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 74.7962854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 74.6850891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 50.1164723,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 50.2331447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 52.2911142,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 53.71031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 54.1414914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 55.4754287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC",
+    "value": "Voice and Accountability - Governance score (0-100)"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 55.6619059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_VA.SC_LB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 74.8812044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 75.5617127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 74.2467011,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 73.4981736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 72.642509,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 70.3736294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 70.2624331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 45.4966476,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 45.7874926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 47.8454621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 49.2927263,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 49.7239077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 51.057845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_LB",
+    "value": "Voice and Accountability - Lower bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 51.2443222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ],
+ "GOV_WGI_VA.SC_UB": [
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2025",
+   "value": 83.7828367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2024",
+   "value": 84.463345,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2023",
+   "value": 83.1483334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2022",
+   "value": 82.3434856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2021",
+   "value": 81.4878211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2020",
+   "value": 79.2189414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "CZ",
+    "value": "Czechia"
+   },
+   "countryiso3code": "CZE",
+   "date": "2019",
+   "value": 79.1077451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2025",
+   "value": 54.736297,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2024",
+   "value": 54.6787968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2023",
+   "value": 56.7367662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2022",
+   "value": 58.1278937,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2021",
+   "value": 58.5590751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2020",
+   "value": 59.8930124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "GOV_WGI_VA.SC_UB",
+    "value": "Voice and Accountability - Upper bound of the 90% confidence interval for the governance score"
+   },
+   "country": {
+    "id": "RS",
+    "value": "Serbia"
+   },
+   "countryiso3code": "SRB",
+   "date": "2019",
+   "value": 60.0794896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ]
+}

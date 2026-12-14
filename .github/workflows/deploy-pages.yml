@@ -27,9 +27,18 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: ceska-motorova-pila/package-lock.json
+          cache-dependency-path: |
+            ceska-motorova-pila/package-lock.json
+            libertymap/package-lock.json
       - name: Build Česká motorová pila (/saw)
         working-directory: ceska-motorova-pila
+        run: |
+          npm ci
+          npm run validate:data
+          npm test
+          npm run build
+      - name: Build LibertyMap (/libertymap)
+        working-directory: libertymap
         run: |
           npm ci
           npm run validate:data
@@ -67,6 +76,8 @@ jobs:
           cp -r liberland-sign _site/form
           # Česká motorová pila (Vite build, relative base + hash routing) at /saw.
           cp -r ceska-motorova-pila/dist _site/saw
+          # LibertyMap (Vite build, relative base + hash routing) at /libertymap.
+          cp -r libertymap/dist _site/libertymap
           rm -rf _site/form/tests _site/form/tools _site/form/lib _site/form/package.json _site/form/playwright.config.js
           # Test preview of the reformy.cz /o-spolku/ page (noindex; production is reformy.cz).
           python3 reformy-cz/build_test_page.py _site/reformy

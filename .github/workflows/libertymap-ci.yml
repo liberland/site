@@ -1,0 +1,27 @@
+name: LibertyMap — CI
+
+# Full checks (incl. e2e) on PRs. Deployment happens in deploy-pages.yml on merge to master.
+on:
+  pull_request:
+    paths: ['libertymap/**', '.github/workflows/libertymap-ci.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: libertymap
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: libertymap/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run check

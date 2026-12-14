@@ -1,0 +1,164 @@
+{
+  "importerVersion": "0.1.0",
+  "retrievedAt": "2026-12-14T15:02:15.222Z",
+  "requests": [
+    {
+      "url": "https://www.imf.org/external/datamapper/api/v1/indicators",
+      "sha256": "0237c9006063522f2828e7ea8675ba74aea83b18fe6e7e0347c500a0414ec0a5",
+      "bytes": 48417
+    },
+    {
+      "url": "https://www.imf.org/external/datamapper/api/v1/G_X_G01_GDP_PT/CZE/SRB",
+      "sha256": "a132615a21b360fa7b4704fdb165770c4cb1cea52c0d61a19a486f1fbdb78fd0",
+      "bytes": 183849
+    },
+    {
+      "url": "https://www.imf.org/external/datamapper/api/v1/GGR_G01_GDP_PT/CZE/SRB",
+      "sha256": "dd32c18ee259ca87a7b776b76a9496418eccfd183ba620c8acf0493b737988bd",
+      "bytes": 185175
+    },
+    {
+      "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/CZE/SRB",
+      "sha256": "3998423e86939c0537536abb1705e2a5407624b8d8e1f963b5d75f31f45543e2",
+      "bytes": 104392
+    },
+    {
+      "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/CZE/SRB",
+      "sha256": "bacd0d83be00b655c74c0953f1e72c4cbd7fcd24a9625d03993786b660bdf6a0",
+      "bytes": 97769
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_RQ.SC?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "72c1ca29cacd50e95242fd43cb2144bc9f5e8c15a0fa6399281d382c2187e58f",
+      "bytes": 3272,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_RQ.SC_LB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "001a9dff37bbf10c53ac2847358fc048e347361536b30ac42f016d2fabe0c853",
+      "bytes": 3921,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_RQ.SC_UB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "341a4abeb78e42f85d315e7f0e0bd530e3fc55f242985729b2b23cdfdff95196",
+      "bytes": 3919,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_RL.SC?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "d937836f59a10921a897596a978a543e7aef6f337f0427f82e2e5ac6b2e47849",
+      "bytes": 3179,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_RL.SC_LB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "5f843a63f835ddb356c41004144b2784885d6fdabcbbff4ab261994f6a8834b5",
+      "bytes": 3821,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_RL.SC_UB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "da171a0b42a4a5aa6d1ac96461d57088960489058287f57ab004460cc641e198",
+      "bytes": 3823,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_CC.SC?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "286a7396676266b09457b3fb9cd92472cf6280e33fe005dca49a91efa5157c1c",
+      "bytes": 3319,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_CC.SC_LB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "16723be4de86e433a0e94bb0597d2e8a9005d06813e4184ca5061e355cb632d4",
+      "bytes": 3960,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_CC.SC_UB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "3322053cd9cec3b675e3537ec7b64b165cfe14f59c851447db6521deb285abfc",
+      "bytes": 3961,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_GE.SC?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "0cf8bb644f7e79707b55d48cab300a339929d54b4e250d88a2304668fa226df5",
+      "bytes": 3360,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_GE.SC_LB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "947d1d20eed2c57143b1cebebdd01c72328f0a3265b9371da2410f9c2fca1653",
+      "bytes": 4002,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_GE.SC_UB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "bd7a8ca907ee7b1def7f1210b12af8268d08d5e3b172848d4bccb1021a60d9d6",
+      "bytes": 4003,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_VA.SC?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "8d3e5d68287ca4594c18cd84aec517f64270cf01a60956440a4c307589985e49",
+      "bytes": 3358,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_VA.SC_LB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "f6cb115894dabc3f4c4c3c37bf2c5662e3938ef75f158e77dec65d5e9cd8c631",
+      "bytes": 4003,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    },
+    {
+      "url": "https://api.worldbank.org/v2/country/CZE;SRB/indicator/GOV_WGI_VA.SC_UB?format=json&source=3&date=2019:2025&per_page=500",
+      "sha256": "36bbf8eeae5282f924df5338c863390490964ed5b282106911af7cc9e641b81a",
+      "bytes": 4003,
+      "meta": {
+        "lastupdated": "2026-09-25"
+      }
+    }
+  ],
+  "imfVintages": {
+    "G_X_G01_GDP_PT": "Fiscal Monitor (October 2026) (last modified 2026-10-13 16:10:09)",
+    "GGR_G01_GDP_PT": "Fiscal Monitor (October 2026) (last modified 2026-10-13 16:10:09)",
+    "GGXCNL_NGDP": "World Economic Outlook (October 2026) (last modified 2026-10-08 14:43:40)",
+    "GGXWDG_NGDP": "World Economic Outlook (October 2026) (last modified 2026-10-08 14:43:40)"
+  },
+  "geometry": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "bytes": 815562,
+    "retrievedAt": "2026-12-14T15:08:18.699Z",
+    "features": 176
+  }
+}
