@@ -1,6 +1,6 @@
 name: LibertyMap — CI
 
-# Checks only. LibertyMap is not deployed from this repository (see libertymap/docs/DEPLOYMENT.md).
+# Full checks (incl. e2e) on PRs. Deployment happens in deploy-pages.yml on merge to master.
 on:
   pull_request:
     paths: ['libertymap/**', '.github/workflows/libertymap-ci.yml']
