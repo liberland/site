@@ -2,7 +2,7 @@
 
 Monorepo containing independent static sites, each deployed as its own Netlify site.
 
-- `liberland-limited/` — Liberland Limited landing page and pitch deck.
+- `liberland-limited/` — Liberland Limited, https://liberlandlimited.com, in English and Chinese. See `liberland-limited/README.md`.
 - `new-site/` — placeholder for a second site (rename when its purpose is decided).
 - Votula, Fasto, the Christmas Gala and the 12th Anniversary moved to their own repositories, with their history: [liberland/votula](https://github.com/liberland/votula) → https://votula.ll.land, [liberland/fasto](https://github.com/liberland/fasto) → https://fasto.ll.land, [liberland/christmas](https://github.com/liberland/christmas) → https://christmas.ll.land, [liberland/anniversary](https://github.com/liberland/anniversary) → https://anniversary.ll.land. Each builds and deploys itself on push to `main`. Fasto news (issues labelled `novinka`) are filed in liberland/fasto. Only redirects remain here, at `/votula`, `/fasto`, `/christmas` and `/anniversary`.
 - `reformy-cz/` — not a site deployed from here: an install package (WordPress plugin + page content) for the new `/o-spolku/` page on the separate WordPress site reformy.cz, plus a security finding. See `reformy-cz/README.md`.

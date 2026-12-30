@@ -1,5 +1,8 @@
 // Events — publicly announced events by named organisers, linked to the organiser's own page.
 // We never sell tickets, quote prices or claim to organise someone else's event.
+// Which events are shown, and until when, is decided by upcomingEvents in data.jsx.
+
+// One event. Dates, photo and link come from data.jsx, the wording from the texts.
 function EventCard({ event }) {
   const t = window.LL_T.events;
   const { Link } = window.LL_UI;
@@ -40,7 +43,7 @@ function Events() {
 
         {events.length > 0 ? (
           <div className="grid-2">
-            {events.map(e => <EventCard key={e.id} event={e} />)}
+            {events.map(event => <EventCard key={event.id} event={event} />)}
           </div>
         ) : (
           <p className="body" style={{ margin: 0 }}>{t.none}</p>

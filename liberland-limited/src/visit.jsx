@@ -4,7 +4,8 @@ function Visit() {
   const t = window.LL_T.visit;
   const { Link, SectionHead } = window.LL_UI;
   const { LINKS, PHOTOS } = window.LL_DATA;
-  const photos = [PHOTOS.experience, PHOTOS.contact];
+  // In the order of t.cards: plan an experience, contact Ark Village.
+  const cardPhotos = [PHOTOS.experience, PHOTOS.contact];
 
   return (
     <section id="visit" className="section section--warm" data-screen-label="Visit">
@@ -19,6 +20,7 @@ function Visit() {
             </figure>
             <div className="label">{t.locationLabel}</div>
             <address style={{ fontStyle: "normal" }}>
+              {/* The first line is the name of the place, the rest is its address. */}
               {t.location.map((line, i) => (
                 <div key={i} className={i === 0 ? "h3" : "body"} style={i === 0 ? { marginBottom: 6 } : { color: "var(--ink)" }}>{line}</div>
               ))}
@@ -26,16 +28,16 @@ function Visit() {
             <Link href={LINKS.arkMap} className="text-link small">{t.map}</Link>
           </div>
 
-          {t.cards.map((c, i) => (
-            <article key={c.title} className="card offer has-photo">
+          {t.cards.map((card, i) => (
+            <article key={card.title} className="card offer has-photo">
               <figure className="card-photo" style={{ margin: 0 }}>
-                <img src={window.LL_ROOT + photos[i]} alt={c.alt} loading="lazy" width="1200" height="800" />
+                <img src={window.LL_ROOT + cardPhotos[i]} alt={card.alt} loading="lazy" width="1200" height="800" />
                 <figcaption className="photo-caption photo-caption--sm">{t.credit}</figcaption>
               </figure>
               <div className="offer-body">
-                <h3 className="h3" style={{ margin: 0 }}>{c.title}</h3>
-                <p className="body" style={{ margin: 0 }}>{c.text}</p>
-                <Link href={c.href} className="btn btn--sm" style={{ alignSelf: "flex-start" }}>{c.button}</Link>
+                <h3 className="h3" style={{ margin: 0 }}>{card.title}</h3>
+                <p className="body" style={{ margin: 0 }}>{card.text}</p>
+                <Link href={card.href} className="btn btn--sm" style={{ alignSelf: "flex-start" }}>{card.button}</Link>
                 <div className="provider small">{t.operator}</div>
               </div>
             </article>

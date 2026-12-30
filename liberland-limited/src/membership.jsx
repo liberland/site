@@ -12,11 +12,11 @@ function Membership() {
 
         <div className="label" style={{ marginBottom: 8 }}>{t.stepsLabel}</div>
         <ol className="grid-3 steps" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-          {t.steps.map(s => (
-            <li key={s.n} className="step">
-              <span className="n" aria-hidden="true">{s.n}</span>
-              <h3 className="h3" style={{ margin: 0 }}>{s.title}</h3>
-              <p className="body" style={{ margin: 0 }}>{s.text}</p>
+          {t.steps.map(step => (
+            <li key={step.n} className="step">
+              <span className="n" aria-hidden="true">{step.n}</span>
+              <h3 className="h3" style={{ margin: 0 }}>{step.title}</h3>
+              <p className="body" style={{ margin: 0 }}>{step.text}</p>
             </li>
           ))}
         </ol>

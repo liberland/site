@@ -1,4 +1,5 @@
-// Footer — identification, navigation and independent resources
+// Footer — identification, navigation and independent resources.
+// The company particulars and the disclaimer have to stay visible on the page.
 function Footer() {
   const t = window.LL_T.footer;
   const { Link } = window.LL_UI;
@@ -22,14 +23,14 @@ function Footer() {
           <nav aria-label={t.navLabel}>
             <div className="label">{t.navLabel}</div>
             <ul className="footer-list">
-              {t.nav.map(l => <li key={l.href}><a href={l.href}>{l.label}</a></li>)}
+              {t.nav.map(link => <li key={link.href}><a href={link.href}>{link.label}</a></li>)}
             </ul>
           </nav>
 
           <div>
             <div className="label">{t.resourcesLabel}</div>
             <ul className="footer-list">
-              {t.resources.map(l => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}
+              {t.resources.map(link => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}
             </ul>
           </div>
         </div>

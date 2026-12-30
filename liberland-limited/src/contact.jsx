@@ -1,15 +1,19 @@
-// Company identification and contact. The Hong Kong address is the registered office only.
+// Two sections: Company (who we are, how to verify it) and Contact.
+// The Hong Kong address is the registered office only, not a place to visit.
+
+// A list of "name: value" rows. A list of plain texts, such as an address, is shown one
+// text per line. Anything else is rich text (see ui.jsx).
 function Facts({ rows }) {
   const { Rich } = window.LL_UI;
   return (
     <dl className="facts">
-      {rows.map(([k, v]) => (
-        <React.Fragment key={k}>
-          <dt className="label">{k}</dt>
+      {rows.map(([name, value]) => (
+        <React.Fragment key={name}>
+          <dt className="label">{name}</dt>
           <dd>
-            {Array.isArray(v) && v.every(s => typeof s === "string")
-              ? v.map((line, i) => <div key={i}>{line}</div>)
-              : <Rich value={v} />}
+            {Array.isArray(value) && value.every(part => typeof part === "string")
+              ? value.map((line, i) => <div key={i}>{line}</div>)
+              : <Rich value={value} />}
           </dd>
         </React.Fragment>
       ))}
@@ -33,6 +37,7 @@ function Company() {
           </div>
 
           <div className="stack-4" style={{ gap: 20 }}>
+            {/* The registry has a page in each language, so the address is in the texts. */}
             <Link href={window.LL_T.registry} className="btn btn--solid" style={{ alignSelf: "flex-start", whiteSpace: "normal" }}>
               {t.verify}
             </Link>
