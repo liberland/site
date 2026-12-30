@@ -1,51 +1,106 @@
-// Sticky nav with theme toggle
+// Sticky nav: logo, links, language switch, light/dark switch, and a menu for small screens.
 const { useState, useEffect } = React;
+
+/* ── What the browser remembers ──────────────────────────────
+   Two choices of the visitor: "ll-theme" (light or dark) and "ll-lang" (en or zh).
+   The privacy and terms pages and the redirect in index.html read them too.
+
+   Reading or writing can throw when the visitor blocks storage. The site then simply
+   forgets the choice, which is no reason to stop working.
+------------------------------------------------------------- */
+function recall(key) {
+  try { return localStorage.getItem(key); } catch (e) { return null; }
+}
+
+function remember(key, value) {
+  try { localStorage.setItem(key, value); } catch (e) {}
+}
+
+/* ── Light and dark ──────────────────────────────────────── */
+
+// assets/site.css changes its colours when <html> has data-theme="dark". Light is what
+// it does without the attribute.
+function applyTheme(isDark) {
+  if (isDark) document.documentElement.dataset.theme = "dark";
+  else delete document.documentElement.dataset.theme;
+}
 
 function ThemeToggle() {
   const [dark, setDark] = useState(false);
+
   useEffect(() => {
-    let t = null;
-    try { t = localStorage.getItem("ll-theme"); } catch (e) {}
-    if (t === "dark") { document.documentElement.dataset.theme = "dark"; setDark(true); }
+    if (recall("ll-theme") === "dark") { applyTheme(true); setDark(true); }
   }, []);
+
   function flip() {
     const next = !dark;
     setDark(next);
-    if (next) document.documentElement.dataset.theme = "dark";
-    else delete document.documentElement.dataset.theme;
-    try { localStorage.setItem("ll-theme", next ? "dark" : "light"); } catch (e) {}
+    applyTheme(next);
+    remember("ll-theme", next ? "dark" : "light");
   }
+
   const label = window.LL_T.nav.theme;
   return (
     <button className="toggle" aria-label={label} aria-pressed={dark} onClick={flip} title={label} />
   );
 }
 
-// English lives at the site root, Simplified Chinese under zh/. An explicit choice is
-// remembered, and the root page only auto-redirects visitors who have not chosen yet.
+/* ── Language ────────────────────────────────────────────────
+   English lives at the site root, Simplified Chinese under zh/. An explicit choice is
+   remembered, and the root page only auto-redirects visitors who have not chosen yet.
+------------------------------------------------------------- */
 const LANGS = [
   { code: "en", hreflang: "en", label: "EN", name: "English", flag: "gb.svg", path: "" },
   { code: "zh", hreflang: "zh-Hans", label: "中文", name: "简体中文", flag: "cn.svg", path: "zh/" },
 ];
 
 function LangSwitch() {
-  function choose(e, code, href) {
-    try { localStorage.setItem("ll-lang", code); } catch (err) {}
-    e.currentTarget.href = href + location.hash; // stay on the same section
+  function choose(event, code, href) {
+    remember("ll-lang", code);
+    // Stay on the same section. Changed at the last moment, because the visitor may
+    // have moved to another section since the link was drawn.
+    event.currentTarget.href = href + location.hash;
   }
+
   return (
     <div className="lang-switch" role="group" aria-label="Language · 语言">
-      {LANGS.map(l => {
-        const href = window.LL_ROOT + l.path || "./";
+      {LANGS.map(lang => {
+        // From the English page to itself the address would be empty; "./" says the same.
+        const href = window.LL_ROOT + lang.path || "./";
         return (
-          <a key={l.code} href={href} hrefLang={l.hreflang} lang={l.hreflang} title={l.name}
-             aria-current={l.code === window.LL_LANG ? "true" : undefined}
-             onClick={e => choose(e, l.code, href)}>
-            <img src={`${window.LL_ROOT}assets/flags/${l.flag}`} alt="" width="18" height="12" />
-            <span className="lang-label">{l.label}</span>
+          <a key={lang.code} href={href} hrefLang={lang.hreflang} lang={lang.hreflang} title={lang.name}
+             aria-current={lang.code === window.LL_LANG ? "true" : undefined}
+             onClick={event => choose(event, lang.code, href)}>
+            <img src={`${window.LL_ROOT}assets/flags/${lang.flag}`} alt="" width="18" height="12" />
+            <span className="lang-label">{lang.label}</span>
           </a>
         );
       })}
+    </div>
+  );
+}
+
+/* ── The bar and the menu ────────────────────────────────── */
+
+// After this many pixels of scrolling the bar gets its background and becomes lower.
+const SCROLLED_AFTER = 12;
+
+// The links as a list under the bar, for screens too narrow to show them in a row.
+// onChoose closes the menu again: the links lead to this same page, so nothing reloads.
+function MobileMenu({ onChoose }) {
+  const t = window.LL_T.nav;
+  return (
+    <div id="mobile-menu" className="mob-menu">
+      <div className="container" style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+        {t.links.map(link => (
+          <a key={link.href} href={link.href} onClick={onChoose}>{link.label}</a>
+        ))}
+        {/* Shown only on phones, where the bar has no room for the switch. */}
+        <div className="mob-theme">
+          <span className="small">{t.theme}</span>
+          <ThemeToggle />
+        </div>
+      </div>
     </div>
   );
 }
@@ -54,16 +109,21 @@ function Nav() {
   const t = window.LL_T.nav;
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => setScrolled(window.scrollY > SCROLLED_AFTER);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // With no background the bar sits on the hero photo and its text has to be light. The
+  // open menu needs a background as well.
+  const overPhoto = !scrolled && !open;
+
   const navStyle = {
     position: "fixed", top: 0, left: 0, right: 0, zIndex: 50,
     transition: "background 220ms ease, border-color 220ms ease, padding 220ms ease",
-    background: scrolled || open ? "color-mix(in oklab, var(--paper) 92%, transparent)" : "transparent",
+    background: overPhoto ? "transparent" : "color-mix(in oklab, var(--paper) 92%, transparent)",
     backdropFilter: scrolled ? "blur(12px)" : "none",
     WebkitBackdropFilter: scrolled ? "blur(12px)" : "none",
     borderBottom: `1px solid ${scrolled ? "var(--rule)" : "transparent"}`,
@@ -71,7 +131,7 @@ function Nav() {
   };
 
   return (
-    <nav style={navStyle} aria-label="Main" className={!scrolled && !open ? "over-photo" : ""}>
+    <nav style={navStyle} aria-label="Main" className={overPhoto ? "over-photo" : ""}>
       <a className="skip-link" href="#main">{t.skip}</a>
       <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
         <a href="#hero" className="brand">
@@ -83,8 +143,8 @@ function Nav() {
         </a>
 
         <div className="nav-links" style={{ display: "flex", alignItems: "center", gap: 26 }}>
-          {t.links.map(l => (
-            <a key={l.href} href={l.href} className="nav-link">{l.label}</a>
+          {t.links.map(link => (
+            <a key={link.href} href={link.href} className="nav-link">{link.label}</a>
           ))}
         </div>
 
@@ -99,19 +159,7 @@ function Nav() {
         </div>
       </div>
 
-      {open && (
-        <div id="mobile-menu" className="mob-menu">
-          <div className="container" style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-            {t.links.map(l => (
-              <a key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</a>
-            ))}
-            <div className="mob-theme">
-              <span className="small">{t.theme}</span>
-              <ThemeToggle />
-            </div>
-          </div>
-        </div>
-      )}
+      {open && <MobileMenu onChoose={() => setOpen(false)} />}
 
       <style>{`
         .nav-link { font-size: 14px; color: var(--ink-soft); transition: color 160ms; white-space: nowrap; }

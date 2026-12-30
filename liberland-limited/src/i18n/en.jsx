@@ -1,20 +1,26 @@
-// English copy. Rich text is an array of strings and { href, text } links.
+// English copy. One block per section, in the order of the page.
+//
+// Most texts are plain. Titles and a few sentences are rich text: a list of strings,
+// { em } and { href, text }, see Rich in ui.jsx.
+//
+// zh.jsx is a translation of this file and has to have the same structure. The unit tests
+// compare the two.
 const { COMPANY: C_EN, MAIL: M_EN, LINKS: L_EN } = window.LL_DATA;
 
 const MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 window.LL_I18N = window.LL_I18N || {};
 window.LL_I18N.en = {
-  lang: "en",
   registry: L_EN.registryInfo,
 
+  // Dates of an event, given as "2026-11-21".
   // "21–22 November 2026"; spans across months or years are spelled out in full.
   formatRange(start, end) {
-    const [y1, m1, d1] = start.split("-").map(Number);
-    const [y2, m2, d2] = end.split("-").map(Number);
-    if (y1 === y2 && m1 === m2) return `${d1}–${d2} ${MONTHS_EN[m1 - 1]} ${y1}`;
-    if (y1 === y2) return `${d1} ${MONTHS_EN[m1 - 1]} – ${d2} ${MONTHS_EN[m2 - 1]} ${y1}`;
-    return `${d1} ${MONTHS_EN[m1 - 1]} ${y1} – ${d2} ${MONTHS_EN[m2 - 1]} ${y2}`;
+    const [startYear, startMonth, startDay] = start.split("-").map(Number);
+    const [endYear, endMonth, endDay] = end.split("-").map(Number);
+    if (startYear === endYear && startMonth === endMonth) return `${startDay}–${endDay} ${MONTHS_EN[startMonth - 1]} ${startYear}`;
+    if (startYear === endYear) return `${startDay} ${MONTHS_EN[startMonth - 1]} – ${endDay} ${MONTHS_EN[endMonth - 1]} ${startYear}`;
+    return `${startDay} ${MONTHS_EN[startMonth - 1]} ${startYear} – ${endDay} ${MONTHS_EN[endMonth - 1]} ${endYear}`;
   },
 
   nav: {
@@ -114,7 +120,7 @@ window.LL_I18N.en = {
     ctaHint: ["Opens your email app, addressed to ", { href: M_EN.membership, text: C_EN.email }, "."],
     clarification: [
       "Private membership arranged through Liberland Limited is separate from ",
-      { href: L_EN.liberlandFaq, text: "Liberland E-Residency and citizenship", external: true },
+      { href: L_EN.liberlandFaq, text: "Liberland E-Residency and citizenship" },
       ". It does not, by itself, provide a passport, immigration status, political rights, property ownership or a right to enter any territory.",
     ],
   },
@@ -192,12 +198,12 @@ window.LL_I18N.en = {
       ["Business Registration Certificate", C_EN.brc],
       ["Registered office", C_EN.office.join(", ")],
       ["Contact", { href: `mailto:${C_EN.email}`, text: C_EN.email }],
-      ["Registry", { href: L_EN.registryInfo, text: "Verify through the Hong Kong Companies Registry", external: true }],
+      ["Registry", { href: L_EN.registryInfo, text: "Verify through the Hong Kong Companies Registry" }],
     ],
     verify: "Verify our company registration",
     verifyHint: [
       "Use the Registry's ",
-      { href: L_EN.registrySearch, text: "electronic search service", external: true },
+      { href: L_EN.registrySearch, text: "electronic search service" },
       " and search for “Liberland Limited” or BRN “64816138”.",
     ],
     disambiguation: "A separately registered company in the United Kingdom, LIBERLAND LIMITED (company number 15671292), is a different legal entity. Its number does not identify this Hong Kong company.",
@@ -231,12 +237,12 @@ window.LL_I18N.en = {
       {
         q: "Is membership in Liberland Limited the same as Liberland citizenship?",
         a: "No. Private membership through a company is distinct from Liberland E-Residency and citizenship. For official applications, visit liberland.org.",
-        link: { href: L_EN.application, text: "liberland.org/application", external: true },
+        link: { href: L_EN.application, text: "liberland.org/application" },
       },
       {
         q: "Can I visit the Liberland region?",
         a: "Yes, visitors can explore locations in the Danube region, including Ark Village in Apatin, Serbia. Travel to particular locations remains subject to applicable laws, border procedures and local conditions.",
-        link: { href: L_EN.arkExperience, text: "Experience Liberland at Ark Village", external: true },
+        link: { href: L_EN.arkExperience, text: "Experience Liberland at Ark Village" },
       },
       {
         q: "Does membership guarantee access to events or accommodation?",
@@ -250,7 +256,7 @@ window.LL_I18N.en = {
       {
         q: "Can I verify the company?",
         a: "Yes. Liberland Limited is registered in Hong Kong under Business Registration Number 64816138. You can search the company's details through the Hong Kong Companies Registry.",
-        link: { href: L_EN.registryInfo, text: "Hong Kong Companies Registry", external: true },
+        link: { href: L_EN.registryInfo, text: "Hong Kong Companies Registry" },
       },
       {
         q: "Are the events on this website operated by Liberland Limited?",

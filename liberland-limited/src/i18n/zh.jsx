@@ -7,16 +7,16 @@ const OFFICE_ZH = "（香港干诺道中111号永安中心16楼1601室）";
 
 window.LL_I18N = window.LL_I18N || {};
 window.LL_I18N.zh = {
-  lang: "zh-Hans",
   registry: REGISTRY_ZH,
 
+  // Dates of an event, given as "2026-11-21".
   // "2026年11月21日至22日"
   formatRange(start, end) {
-    const [y1, m1, d1] = start.split("-").map(Number);
-    const [y2, m2, d2] = end.split("-").map(Number);
-    if (y1 === y2 && m1 === m2) return `${y1}年${m1}月${d1}日至${d2}日`;
-    if (y1 === y2) return `${y1}年${m1}月${d1}日至${m2}月${d2}日`;
-    return `${y1}年${m1}月${d1}日至${y2}年${m2}月${d2}日`;
+    const [startYear, startMonth, startDay] = start.split("-").map(Number);
+    const [endYear, endMonth, endDay] = end.split("-").map(Number);
+    if (startYear === endYear && startMonth === endMonth) return `${startYear}年${startMonth}月${startDay}日至${endDay}日`;
+    if (startYear === endYear) return `${startYear}年${startMonth}月${startDay}日至${endMonth}月${endDay}日`;
+    return `${startYear}年${startMonth}月${startDay}日至${endYear}年${endMonth}月${endDay}日`;
   },
 
   nav: {
@@ -116,7 +116,7 @@ window.LL_I18N.zh = {
     ctaHint: ["将打开您的电子邮件应用，收件人为 ", { href: M_ZH.membership, text: C_ZH.email }, "。"],
     clarification: [
       "通过 Liberland Limited 安排的私人会员资格，与",
-      { href: L_ZH.liberlandFaq, text: "利伯兰电子居民身份及公民身份", external: true },
+      { href: L_ZH.liberlandFaq, text: "利伯兰电子居民身份及公民身份" },
       "相互独立。会员资格本身并不提供护照、移民身份、政治权利、财产所有权或进入任何领土的权利。",
     ],
   },
@@ -194,12 +194,12 @@ window.LL_I18N.zh = {
       ["商业登记证号码", C_ZH.brc],
       ["注册办事处", [C_ZH.office.join(", "), OFFICE_ZH]],
       ["联系方式", { href: `mailto:${C_ZH.email}`, text: C_ZH.email }],
-      ["注册处", { href: REGISTRY_ZH, text: "通过香港公司注册处核实", external: true }],
+      ["注册处", { href: REGISTRY_ZH, text: "通过香港公司注册处核实" }],
     ],
     verify: "核实我们的公司注册信息",
     verifyHint: [
       "请使用公司注册处的",
-      { href: L_ZH.registrySearch, text: "电子服务网站", external: true },
+      { href: L_ZH.registrySearch, text: "电子服务网站" },
       "进行电子查册，搜索 “Liberland Limited” 或商业登记号码 “64816138”。",
     ],
     disambiguation: "另有一家在英国注册的公司 LIBERLAND LIMITED（公司编号 15671292），属于不同的法律实体，其编号并不代表本香港公司。",
@@ -233,12 +233,12 @@ window.LL_I18N.zh = {
       {
         q: "Liberland Limited 的会员资格等同于利伯兰公民身份吗？",
         a: "不是。通过公司获得的私人会员资格，与利伯兰电子居民身份及公民身份不同。如需办理官方申请，请访问 liberland.org。",
-        link: { href: L_ZH.application, text: "liberland.org/application", external: true },
+        link: { href: L_ZH.application, text: "liberland.org/application" },
       },
       {
         q: "我可以探访利伯兰所在的地区吗？",
         a: "可以。访客可以探访多瑙河地区的地点，包括位于塞尔维亚阿帕廷的 Ark Village。前往特定地点仍须遵守适用法律、边境程序及当地情况。",
-        link: { href: L_ZH.arkExperience, text: "在 Ark Village 体验利伯兰", external: true },
+        link: { href: L_ZH.arkExperience, text: "在 Ark Village 体验利伯兰" },
       },
       {
         q: "会员资格是否保证可以参加活动或获得住宿？",
@@ -252,7 +252,7 @@ window.LL_I18N.zh = {
       {
         q: "我可以核实这家公司吗？",
         a: "可以。Liberland Limited 在香港注册，商业登记号码为 64816138。您可以通过香港公司注册处查询本公司的资料。",
-        link: { href: REGISTRY_ZH, text: "香港公司注册处", external: true },
+        link: { href: REGISTRY_ZH, text: "香港公司注册处" },
       },
       {
         q: "本网站上的活动是由 Liberland Limited 运营的吗？",
