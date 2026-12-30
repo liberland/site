@@ -1,0 +1,26 @@
+name: Unit tests
+
+# Unit tests of liberlandlimited.com, on every pull request and every push to master.
+# They need nothing but Node, so there is no install step. The browser tests (npm test)
+# are not run here. Deployment is in deploy-pages.yml and does not wait for this.
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: liberland-limited
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run test:unit
