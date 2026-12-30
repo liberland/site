@@ -23,18 +23,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: ceska-motorova-pila/package-lock.json
-      - name: Build Česká motorová pila (/saw)
-        working-directory: ceska-motorova-pila
-        run: |
-          npm ci
-          npm run validate:data
-          npm test
-          npm run build
       - name: Assemble site
         run: |
           mkdir -p _site
@@ -65,8 +53,6 @@ jobs:
           EOF
           # Liberland eSignature for xNotary (static, no build step; vendor/sign-lib.js is committed).
           cp -r liberland-sign _site/form
-          # Česká motorová pila (Vite build, relative base + hash routing) at /saw.
-          cp -r ceska-motorova-pila/dist _site/saw
           # LibertyMap lives at https://libertymap.ai (liberland/libertymap); /libertymap only redirects there.
           mkdir -p _site/libertymap
           cat > _site/libertymap/index.html <<'EOF'

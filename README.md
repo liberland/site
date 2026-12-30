@@ -129,7 +129,7 @@ npx serve .               # any static server; do not use -s, it would hide miss
 
 A push to `master` publishes the site on GitHub Pages through `.github/workflows/deploy-pages.yml`: the
 contents of `liberland-limited/` become the root of the domain. The other projects below are published by the
-same workflow, so when the build of one of them fails, the company site is not updated either.
+same workflow, so when a step for one of them fails, the company site is not updated either.
 
 Old addresses of sites that have moved away only redirect: `/votula`, `/fasto`, `/christmas`, `/anniversary`,
 `/mobile` (to libercom.ll.land) and `/libertymap` (to libertymap.ai). The redirects are written in the same
@@ -142,10 +142,8 @@ They have nothing to do with the company site and share no code with it. Each ha
 | Folder | What it is | Address |
 |---|---|---|
 | `build-what-was-removed/` | Gornja Siga Settlement Campaign. Read its README before changing anything: it makes allegations against named authorities under strict rules. Its legal checklist is open. | `/fund` |
-| `ceska-motorova-pila/` | Česká motorová pila, a simulator of a Czech state reform | `/saw` |
 | `liberland-sign/` | Liberland eSignature for xNotary, a proposal with a demo | `/form` |
 | `new-site/` | "Stand for Congress", a design sample with no README | `/candidate` |
 | `reformy-cz/` | Package for the WordPress site reformy.cz, with a test page | `/reformy` |
 
-To remove one: delete its folder, its lines in `deploy-pages.yml`, `saw-ci.yml` in the case of `/saw`, and its
-row here.
+To remove one: delete its folder, its lines in `deploy-pages.yml` and its row here.
