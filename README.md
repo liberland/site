@@ -131,21 +131,21 @@ A push to `master` publishes the site on GitHub Pages through `.github/workflows
 contents of `liberland-limited/` become the root of the domain. The other projects below are published by the
 same workflow, so when the build of one of them fails, the company site is not updated either.
 
-Old addresses of sites that have moved away only redirect: `/votula`, `/fasto`, `/christmas`, `/anniversary`
-and `/mobile` (to libercom.ll.land). The redirects are written in the same workflow.
+Old addresses of sites that have moved away only redirect: `/votula`, `/fasto`, `/christmas`, `/anniversary`,
+`/mobile` (to libercom.ll.land) and `/libertymap` (to libertymap.ai). The redirects are written in the same
+workflow.
 
 ## Other projects in this repository
 
-They have nothing to do with the company site and share no code with it. Each is documented in its own README.
+They have nothing to do with the company site and share no code with it. Each has its own README unless noted.
 
 | Folder | What it is | Address |
 |---|---|---|
 | `build-what-was-removed/` | Gornja Siga Settlement Campaign. Read its README before changing anything: it makes allegations against named authorities under strict rules. Its legal checklist is open. | `/fund` |
 | `ceska-motorova-pila/` | Česká motorová pila, a simulator of a Czech state reform | `/saw` |
 | `liberland-sign/` | Liberland eSignature for xNotary, a proposal with a demo | `/form` |
-| `libertymap/` | LibertyMap, a country explorer | `/libertymap` |
 | `new-site/` | "Stand for Congress", a design sample with no README | `/candidate` |
 | `reformy-cz/` | Package for the WordPress site reformy.cz, with a test page | `/reformy` |
 
-To remove one: delete its folder, its lines in `deploy-pages.yml`, its own workflow if it has one
-(`saw-ci.yml`, `libertymap-ci.yml`), and its row here.
+To remove one: delete its folder, its lines in `deploy-pages.yml`, `saw-ci.yml` in the case of `/saw`, and its
+row here.
