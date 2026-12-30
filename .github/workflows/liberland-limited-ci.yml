@@ -1,0 +1,28 @@
+name: Liberland Limited — CI
+
+# Unit tests of liberland-limited/ on PRs and after a merge. They need nothing but Node,
+# so there is no install step. The browser tests (npm test) are not run here.
+# Deployment happens in deploy-pages.yml on merge to master and does not wait for this.
+on:
+  push:
+    branches: [master]
+    paths: ['liberland-limited/**', '.github/workflows/liberland-limited-ci.yml']
+  pull_request:
+    paths: ['liberland-limited/**', '.github/workflows/liberland-limited-ci.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: liberland-limited
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run test:unit

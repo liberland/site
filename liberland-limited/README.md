@@ -88,11 +88,34 @@ and the remembered choices, but none of `src/`.
 | Change a text | `src/i18n/en.jsx` and `src/i18n/zh.jsx` |
 | Change the address, e-mail or registration number | `COMPANY` in `src/data.jsx`, then search the folder for the old value |
 
+## Tests
+
+```
+npm run test:unit         # unit tests: about a second, needs only Node 22, nothing to install
+npm install && npm test   # browser tests (Playwright): about half a minute
+```
+
+GitHub runs the unit tests on every pull request that touches this folder
+(`.github/workflows/liberland-limited-ci.yml`). A failed test does not stop the deployment.
+
+| File | What it checks |
+|---|---|
+| `unit-tests/data.test.js` | When an event disappears, photos exist, and the HTML files give the same company facts as `data.jsx`. |
+| `unit-tests/texts.test.js` | Dates in both languages, no text missing in either, both lead to the same places. |
+| `unit-tests/ui.test.js` | Links out of the site, text with links in it, lists of company details. |
+| `unit-tests/nav.test.js` | Language switch, light and dark, blocked storage, headline in both languages. |
+| `unit-tests/page.test.js` | Order of the sections, links to them including the old names, fading in, no events, and which language the home page opens in. |
+| `tests/*.spec.js` | The same site in a real browser, on a desktop and on a phone. |
+
+`unit-tests/load-site.js` is the helper that runs the browser files in Node. Its header says what is faked.
+
+**Not covered:** whether the facts and the translation are right, how the page looks, and the privacy and
+terms pages (only the browser tests open those).
+
 ## Development
 
 ```
 npx serve .               # any static server; do not use -s, it would hide missing pages
-npm install && npm test   # browser tests (Playwright)
 ```
 
 ## Deployment

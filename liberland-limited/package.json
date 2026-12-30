@@ -2,7 +2,8 @@
   "name": "liberland-limited",
   "private": true,
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:unit": "node --test unit-tests/*.test.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.1"
